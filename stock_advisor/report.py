@@ -48,6 +48,14 @@ def to_markdown(r: dict) -> str:
                 f"| {_f(s['ret_20d'])} | {_f(s['rsi14'], '{:.0f}')} | {s['theme_score']:+.2f} | {s['score']:+.2f} | **{s['rating']}** "
                 f"| {s['confidence']} | {'；'.join(s['reasons'][:3]) or '—'} |"
             )
+        lines += ["", "### 盤整預估", "", "| 代號 | 名稱 | 目前狀態 | 預估 | 約略日期 | 信心 |", "|---|---|---|---|---|---|"]
+        for s in m["stocks"]:
+            c = s.get("consolidation")
+            if not c:
+                continue
+            what = "進入盤整" if c["kind"] == "trend" else "脫離盤整"
+            lines.append(f"| {s['symbol']} | {s['name']} | {c['state']}（{c['days_in_state']} 天） "
+                         f"| {c['eta_days'][0]}～{c['eta_days'][1]} 個交易日後{what} | {c['eta_dates'][0]}～{c['eta_dates'][1]} | {c['confidence']} |")
         lines += ["", "### 時事主題", "", "| 主題 | 訊號 | 熱度 | 相關個股 |", "|---|---:|---:|---|"]
         for t in m.get("themes", []):
             stocks = "、".join(f"{x['name']}{'(反向)' if x['exposure'] < 0 else ''}" for x in t["stocks"][:5])

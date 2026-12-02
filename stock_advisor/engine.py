@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-from . import config, fx as fxmod, indicators, market_clock, news
+from . import config, consolidation, fx as fxmod, indicators, market_clock, news
 from .themes import THEMES
 
 
@@ -142,6 +142,7 @@ def analyze(prices: dict | None = None, news_fetcher=news.fetch, fx_fetcher=fxmo
                 "reasons": reasons[:6],
                 "news": sorted(s_items, key=lambda x: x["age_hours"])[:5],
                 "spark": [round(float(x), 2) for x in df["Close"].iloc[-60:]],
+                "consolidation": _safe_outlook(sym, df),
             })
         mk["stocks"].sort(key=lambda s: s["score"], reverse=True)
         names = {s["symbol"]: s["name"] for s in mk["stocks"]}
@@ -190,6 +191,14 @@ def theme_score(symbol: str, themes: list[dict]) -> tuple[float, list[dict]]:
             hits.append({"id": t["id"], "name": t["name"], "impact": round(impact, 3)})
     hits.sort(key=lambda h: -abs(h["impact"]))
     return (float(np.clip(num / den, -1, 1)) if den else 0.0), hits
+
+
+def _safe_outlook(sym: str, df) -> dict | None:
+    try:
+        return consolidation.outlook(df)
+    except Exception as e:  # 預估失敗不影響其他資料
+        print(f"[consolidation] {sym} 預估失敗: {e}")
+        return None
 
 
 def _r(v, n):
