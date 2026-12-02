@@ -56,6 +56,12 @@ jobs:
           git add docs/data reports
           git diff --cached --quiet || git commit -m "chore: 更新投資建議 $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase --autostash && git push
+      # 依網頁內容產生版本號（只在網頁程式改變時才會變），讓已開啟或暫存的舊網頁自動換成新版
+      - name: 標記網頁版本
+        run: |
+          v=$(sha256sum docs/index.html | cut -c1-10)
+          sed -i "s/<meta name=\"build\" content=\"dev\">/<meta name=\"build\" content=\"$v\">/" docs/index.html
+          grep -o '<meta name="build"[^>]*>' docs/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
