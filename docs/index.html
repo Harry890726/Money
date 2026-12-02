@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="build" content="dev">
 <title>台美股投資建議</title>
 <style>
 :root{
@@ -240,9 +241,9 @@ function render(data,code){
   v.querySelectorAll("details[data-k]").forEach(d=>{d.open=openDetails.has(d.dataset.k);d.ontoggle=()=>d.open?openDetails.add(d.dataset.k):openDetails.delete(d.dataset.k);});
 }
 const openDetails=new Set();
-let DATA=null,lastLoad=0,timer=null,nextAt=0,pageHash=null,checks=0;
+let DATA=null,lastLoad=0,timer=null,nextAt=0,checks=0;
+const BUILD=document.querySelector('meta[name="build"]')?.content||"dev";
 const store={get:(k,d)=>{try{return localStorage.getItem(k)??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
-const hash=t=>{let h=0;for(let i=0;i<t.length;i++)h=(h*31+t.charCodeAt(i))|0;return h};
 function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("show"),2600);}
 function showTime(){
   if(!DATA)return;
@@ -274,16 +275,21 @@ async function load(manual){
       if(!first){window.scrollTo(0,y);document.getElementById("view").classList.remove("flash");void document.body.offsetWidth;document.getElementById("view").classList.add("flash");toast("已更新為最新資料");}
     }else if(manual)toast("目前已是最新資料");
     showTime();
-    if(++checks%10===0)checkNewVersion();
+    if(++checks%5===0)checkNewVersion();
   }catch(e){
     if(!DATA)document.getElementById("ts").textContent="資料載入失敗："+e.message;
     else if(manual)toast("刷新失敗，稍後會自動再試");
   }finally{btn.disabled=false;schedule();}
 }
-// 網站程式有更新時（例如新增功能），自動重新整理整個頁面
+// 網站程式有更新時自動換成新版：比對「目前這頁的版本號」與伺服器上最新 index.html 的版本號
+// （版本號由 GitHub Actions 發布時依網頁內容產生；舊版暫存的網頁也能因此被換掉）
 async function checkNewVersion(){
-  try{const h=hash(await (await fetch("index.html?t="+Date.now(),{cache:"no-store"})).text());
-    if(pageHash===null)pageHash=h;else if(h!==pageHash){toast("網站已更新，重新載入中…");setTimeout(()=>location.reload(),1200);}}catch{}
+  if(BUILD==="dev")return;
+  try{
+    const html=await (await fetch("index.html?t="+Date.now(),{cache:"no-store"})).text();
+    const latest=(html.match(/<meta name="build" content="([^"]+)"/)||[])[1];
+    if(latest&&latest!=="dev"&&latest!==BUILD){toast("網站已更新，重新載入中…");setTimeout(()=>location.replace(location.pathname+"?v="+latest),1200);}
+  }catch{}
 }
 function schedule(){
   clearTimeout(timer);nextAt=0;
@@ -304,7 +310,7 @@ setInterval(()=>{  // 倒數顯示 + 「幾分鐘前」持續更新
   every.onchange=()=>{store.set("every",every.value);schedule();};
   document.getElementById("now").onclick=()=>load(true);
   // 切到其他 App 時暫停，切回來立即檢查一次
-  const back=()=>{if(document.visibilityState==="visible"){if(auto.checked&&Date.now()-lastLoad>15000)load(false);else schedule();}else{clearTimeout(timer);nextAt=0;}};
+  const back=()=>{if(document.visibilityState==="visible"){checkNewVersion();if(auto.checked&&Date.now()-lastLoad>15000)load(false);else schedule();}else{clearTimeout(timer);nextAt=0;}};
   document.addEventListener("visibilitychange",back);
   window.addEventListener("pageshow",e=>{if(e.persisted)back();});
   document.getElementById("backdrop").onclick=closeSide;
