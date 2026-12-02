@@ -140,3 +140,31 @@ def test_market_status():
     d = describe("US", wed(16, 0, ny), wed(18, 0, ny))
     assert d["time_local"] == "11/25 16:00" and d["time_taipei"] == "11/26 05:00"
     assert describe("TW", None, wed(10, 0, tp))["time"] is None
+
+
+def _ohlc(close):
+    idx = pd.bdate_range("2025-01-01", periods=len(close))
+    close = np.asarray(close, dtype=float)
+    return pd.DataFrame({"Close": close, "High": close * 1.005, "Low": close * 0.995, "Volume": 1e6}, index=idx)
+
+
+def test_consolidation_trend_vs_range():
+    from stock_advisor import consolidation
+    rng = np.random.default_rng(1)
+    # 先盤整再強勢上漲：應判定上漲趨勢並給出進入盤整的預估
+    flat = 100 + rng.normal(0, 0.3, 200)
+    up = flat[-1] * np.exp(np.cumsum(np.full(40, 0.012)))
+    o = consolidation.outlook(_ohlc(np.r_[flat, up]))
+    assert o["state"] == "上漲趨勢" and o["kind"] == "trend"
+    lo, hi = o["eta_days"]
+    assert 1 <= lo < hi and len(o["eta_dates"]) == 2
+    # 長期橫盤：應判定盤整中並給出區間
+    o2 = consolidation.outlook(_ohlc(100 + rng.normal(0, 0.3, 250)))
+    assert o2["state"] == "盤整中" and o2["support"] < o2["resistance"]
+    assert consolidation.outlook(_ohlc(np.ones(30) * 100)) is None
+
+
+def test_consolidation_in_pipeline():
+    r = engine.analyze(prices=demo_prices(), news_fetcher=demo_news, fx_fetcher=demo_fx, quote_time_fetcher=demo_quote_time)
+    cs = [s["consolidation"] for m in r["markets"].values() for s in m["stocks"]]
+    assert all(c and c["state"] in ("上漲趨勢", "下跌趨勢", "盤整中") for c in cs)

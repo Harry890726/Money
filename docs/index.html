@@ -62,6 +62,10 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px;margin-top:6px}
 #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @keyframes flash{from{background:color-mix(in srgb,var(--accent) 18%,transparent)}to{background:transparent}}
 .flash{animation:flash 1.6s ease-out}
+.detail td>div{position:sticky;left:8px;max-width:min(1100px,calc(100vw - 56px))}
+.cons{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;background:var(--card)}
+.cons-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.cons-eta{margin:2px 0 4px}
 .warn{background:#fef0c7;color:#7a2e0e;padding:8px 12px;border-radius:8px;margin-top:10px;font-size:13px}
 </style>
 </head>
@@ -142,6 +146,17 @@ function quoteLine(q){
   let t=q.time_taipei?`股價時間 ${esc(q.time_taipei)}`+(q.time_local&&q.time_local!==q.time_taipei?`<br><span style="font-size:12px">（當地 ${esc(q.time_local)}）</span>`:""):q.date_only?`股價日期 ${esc(q.date_only)}`:"股價時間 —";
   return `<div class="muted" style="margin-top:6px;font-size:13px">${st} ${t}</div>`;
 }
+function consBlock(c){
+  if(!c)return"";
+  const col=c.kind==="range"?"var(--muted)":c.state==="上漲趨勢"?"var(--up)":"var(--down)";
+  const eta=c.kind==="trend"?"預估進入盤整":"預估脫離盤整";
+  return `<div class="cons"><div class="cons-h"><b>盤整預估</b><span class="badge" style="background:${col}">${esc(c.state)}</span><span class="muted">信心 ${esc(c.confidence)}</span></div>
+    <div class="cons-eta">${eta}：<b>${c.eta_days[0]}～${c.eta_days[1]} 個交易日</b>（約 ${esc(c.eta_dates[0])}～${esc(c.eta_dates[1])}）</div>
+    <div class="muted">${esc(c.summary)}</div>
+    ${c.kind==="range"?`<div class="muted">盤整區間：支撐 ${num(c.support)} · 壓力 ${num(c.resistance)}</div>`:""}
+    ${c.signals.length?`<ul>${c.signals.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+    <div class="muted" style="font-size:12px">依 ADX 趨勢強度與這檔股票過去一年的趨勢／盤整長度估算（ADX ${c.adx}，典型趨勢 ${c.typical_trend_days} 天、盤整 ${c.typical_range_days} 天），僅供參考</div></div>`;
+}
 function render(data,code){
   const m=data.markets[code],ix=m.index;
   const counts={};m.stocks.forEach(s=>counts[s.rating]=(counts[s.rating]||0)+1);
@@ -160,6 +175,7 @@ function render(data,code){
       <div><b>判斷理由</b><ul>${s.reasons.map(r=>`<li>${esc(r)}</li>`).join("")||"<li>訊號中性</li>"}</ul>
       ${(s.themes||[]).length?`<div style="margin-bottom:6px">${s.themes.map(h=>`<span class="chip">${esc(h.name)} ${sc(h.impact)}</span>`).join("")}</div>`:""}
       ${s.price_twd?`<div class="muted">約 NT$ ${num(s.price_twd,0)} / 股（國泰即期賣出匯率換算）</div>`:""}
+      ${consBlock(s.consolidation)}
       <span class="muted">20MA ${num(s.sma20)} · 50MA ${num(s.sma50)} · 年化波動 ${s.volatility??"—"}%</span></div>
       <div><b>相關新聞</b>${newsList(s.news)}</div></div></td></tr>`;
   });

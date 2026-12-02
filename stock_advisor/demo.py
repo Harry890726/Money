@@ -25,7 +25,9 @@ def demo_prices(seed: int = 7) -> dict[str, pd.DataFrame]:
             rets = rng.normal(drift, 0.018, len(idx))
             close = 100 * np.exp(np.cumsum(rets))
             vol = rng.integers(1_000_000, 5_000_000, len(idx)).astype(float)
-            out[sym] = pd.DataFrame({"Close": close, "Volume": vol}, index=idx)
+            spread = np.abs(rng.normal(0, 0.008, len(idx))) * close
+            out[sym] = pd.DataFrame({"Close": close, "High": close + spread, "Low": close - spread,
+                                     "Volume": vol}, index=idx)
     return out
 
 
