@@ -1,36 +1,72 @@
 {
- "generated_at": "2026-12-03T04:21:00+00:00",
+ "generated_at": "2026-12-03T05:18:51+00:00",
  "markets": {
   "TW": {
    "name": "台灣股市",
    "currency": "TWD",
    "quote": {
     "status": "交易中",
-    "time": "2026-12-03T04:02+00:00",
-    "time_taipei": "12/03 12:02",
-    "time_local": "12/03 12:02"
+    "time": "2026-12-03T04:59+00:00",
+    "time_taipei": "12/03 12:59",
+    "time_local": "12/03 12:59"
    },
    "index": {
     "symbol": "^TWII",
     "name": "加權指數",
-    "price": 41875.75,
-    "change_pct": 1.5120190634642316,
-    "ret_20d": 0.7240728477567959,
-    "trend_score": 0.034,
+    "price": 42133.5703125,
+    "change_pct": 2.137007522833878,
+    "ret_20d": 1.344210085606412,
+    "trend_score": 0.247,
     "reasons": [
-     "位於 200 日均線之下（長空）"
+     "位於 200 日均線之上（長多）"
     ]
    },
-   "macro_sentiment": 0.097,
-   "market_score": 0.06,
+   "macro_sentiment": 0.056,
+   "market_score": 0.171,
    "market_view": "中性偏多：逢回分批布局",
    "headlines": [
+    {
+     "title": "台日經貿協定傳下周簽署 行政院：日本是重要經貿夥伴 - UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zQTlGTGNmdjRUWDIxUUVjVGhPMndIZTlxR1NkbEllcEZubS1vRDNLYkY2RUdfYUxmVGg0VTE2VmR3U2FPOE5CREFKR05rRU1l0gFWQVVfeXFMTTE0WHUtTV9LYTZzTTd4cW5tSTJoZU5EU29lUUZOMHNIWE5XVHRHMGFXRGxEMFdIcC0tWXhKOGRsaFdCLWVwQmpuY201ZFhYM0NPMi1pUlE?oc=5",
+     "source": "UDN",
+     "published": "2026-12-03 04:44 UTC",
+     "age_hours": 0.6,
+     "ts": 1796273043,
+     "sentiment": 0.0
+    },
+    {
+     "title": "台股飆754點叩關4萬2！「瑤池金母」上揚4.7%噴23.8萬 00406A收復7元關卡炸48.4萬張 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUHAzRDhyNVZjcU5sOEdiMDFUSVJiaGtqWTRDYnRiWFdvazJudkQ0M1hySEVkc2VZZ2FQazJ3b1JtVkh2dW1uTGJ6REhJQ3pfMHRKcWl3Q2xxYlVOTGFYemxZU2lzYWhaMmVoZG1zdzNxLXdpTTExUjBJM0p3OTdVWDVyenpTRFNfa3hTb2J1RTZFTWpKVWJ5SUNwT09tTHQ3eXNkMHY1Y0ZoWk1pQ3BJbDc3UURGbE5tenhRNFV0UElCUlNnY1pLOWx1UlZYcXdpYVAxYWVCeTU0MGJuQ3JXWE5KaG1pWlVEczA3WnBRQjdwZm9oV0NDbFpMU2dGelhNcFduZmxhZVhKZ1V6cHZFcWRyTVg?oc=5",
+     "source": "Yahoo股市",
+     "published": "2026-12-03 04:34 UTC",
+     "age_hours": 0.7,
+     "ts": 1796272495,
+     "sentiment": 0.0
+    },
+    {
+     "title": "【1201台股盤前】外資回頭大買343億且融資狂減34.2%！漲價股止穩領攻月線，外本比鎖定【華經】、【事欣科】、【泰金寶-DR】 - 永豐金證券",
+     "link": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxNbnBIUTNLWnI0SHBjZlBoVnlPQ1k0Qk5wcWF0bjhoZEYzU3M2TWRoZi1QLW9icUVpU2dtMVZCVGNsaHRrbG81RmlnNldTQ1JOS3dHN1FLTjFFZzV1Mkhrbk1YTGVGNnpMWno2WW01SFVwb1FUZFJndDctazAwN2RuYUVLRDBVMk53X0lpVjRuYU5IdVMyNklBRzFNbjNkMWlVSjY4QXJqeEhuMmtacDRzQ2tGZThZcmZKejBzUUFJTjlmVkJWVWd1SzBKVHZPekxBTm1SdnU2OS1nR252S1hYODllMlB6MjRsVnBaR3RBSnR1MDBIa1VDNFFQUWM5c01CTG5vZHBSc0xYMkR4WFpiQlUtSHRNc2pNMXczVzFPQmhjaUpESU16b2p5Rm9xeDhVRWs1U05MbWJ1MVZsTzNKZ21lMHQ5VTZSeVk0c3VCdHN6cFpvUHNVUmRpSmpDX1EtMUhFSWtPVGpUODRKMmdaam42U1Y2T3pWSUpYTF9veFdkNllvcTBLOVBBSk1xVGxoaW1MeTlLaG5feXZLMGRMX3R0bngteTNDc3oybnYtQnV6SV9zbUhZN3FvYkwyc0IxZmZrY25kU2lzWTE2NWZienlYNnoxVm1CUVRXSkh4T3RjRXhjZzN5alpoMnVBYW1OZnBJeTFyTWpMODJpR2lPZTMxSG1qOVpoYjByZ2tKT0ZGNFdab2ZKTTZmLVF0dy0ySXNmRUlmcnlOLUY3cndsTUV5R2VXaTVwY0JVUERqRlpFVG50SG14WmFDbEJVeXMyUmJmdU05NjRVUWxlWVhYRG5raEw4Y3hvVGlwQkhR?oc=5",
+     "source": "永豐金證券",
+     "published": "2026-12-03 04:23 UTC",
+     "age_hours": 0.9,
+     "ts": 1796271799,
+     "sentiment": 0.0
+    },
+    {
+     "title": "全球經濟指標 - 鉅亨網",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
+     "source": "鉅亨網",
+     "published": "2026-12-03 03:41 UTC",
+     "age_hours": 1.6,
+     "ts": 1796269310,
+     "sentiment": 0.0
+    },
     {
      "title": "【Hot台股】台達電衝漲停紅燈卻鎖不緊...網笑「又又又鎖住了」 分析師曝一關鍵：後續還有戲 - Yahoo股市",
      "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxQUTYtdVBpZ0F5SmdzWHJiZU05RDhyT05fUUZLUW5RTkJoMjdJYjBpanZOeGswOXFzNGZ6dGlHSDR2UERwcS1Hck5VVkhJZXFEM0lOQUpMcDhmbFZxUk9HMEdLcmtMUTZCQ1Z2UlZUb1FwWmxEYURXSmw4dGhBX2FIaEJQZ1h3UWZGdEFRaXlmNHZrOGkwREpDOW9OLTVINW54QXVRZkdGVmZVbG9jZkd3aWkyNXFVdEcyaVFuZmYyOUowalZEdzJWRGdoUEhFamlxUjRhWXlrN1lCTWJLSUstLVJlR21Edm5WUEt2MUdPOExzQnhhNjdWRHdySS1KWmozVDlUc0N3NXJobm1iNTZjZHU3SjZYNUwzVkd3ODNTcllPYk5yNFZtTzJxNVBlRklwUGx4S1Fzc2NrQ2lMZDVYeDRBQmhiYi1tX1BjLXdlVjlWT1VYS2dwT1RhcUhOeDB1VHZDbVRJV2JVcXRLSzFYY21wSHVXZWxudmZ1b0wtUDlwYUxEcVI5dXJ0cTFfa2ozSC00bnNFRmsyYnJzTDdsQWJnM2otRHJ4c2RaN2sxQldRZ2ZoUTItX3NMNGNNSnhsWkRfUUpiRVFCTWEzMThKSlRRUDI2S0FsaUJJQWZ0S013dTJjc1h3TFpHTU41dlRMUG0tM0FJdmRQMEtmR3ZXNEtjT0JfeWVRYU9hcUdEbmNyUjN3bkhfdzRZVEFvdkllYm1WZFZTZHBWWWV1ZVl2RVVlNWw?oc=5",
      "source": "Yahoo股市",
      "published": "2026-12-03 03:29 UTC",
-     "age_hours": 0.9,
+     "age_hours": 1.8,
      "ts": 1796268543,
      "sentiment": 0.667
     },
@@ -39,7 +75,7 @@
      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNMlFJUXN0VTRwNGJxZ1EweGNLVHA0V3I4MU5LaDNOVmxqRnpyQUl0VTBkcDBqa0ptMDNZUG5nUXFKZjdNTjR2N2xsS2FHMjFkREtpb1BoMU1qaWt1dEtfTUZBcHlyN2o4YzFoY2VvdGhfcERoSmJCSXdfVTdyY3A2VS01MTJNbC1vcDRQYWtTYmx4VzdYYVpETjdNTlVmajVkOXJLUlA0MHRmdDRsVHZaUEpEdUlFeWVLUDhVakhkTG1VTlk0dFFfNHNQd1lDemhkRlMxUWl5Y0VZdXF6cDhkVWtoeEdEUW5UeGkxOHZLMHdZLVM2aHNuTWZwUWhldEVqMDdxOEhCSHo0MklmaUN0dWprMUE2ZW1OQW1ua2J2YUNUR1lWeDdDeXlvVnY5ZS1aa3huaGwwS0FvUFFxM0ItV3ZUSXk3UGxiOTNYSEFGV1NWX1lfc29hZThjZHhoanJUMHNUMjV6Ti1UUnBa?oc=5",
      "source": "Yahoo股市",
      "published": "2026-12-03 03:16 UTC",
-     "age_hours": 1.1,
+     "age_hours": 2.0,
      "ts": 1796267774,
      "sentiment": 0.667
     },
@@ -48,7 +84,7 @@
      "link": "https://news.google.com/rss/articles/CBMizANBVV95cUxNazQwNzkzdkJIb1V1M1ZiclFPWEpkbVBpeEJnVENZZmxUTF8tRjFLb2lFSzBwWTNjYTdVb01udG92T0xEZU9pTlFURG5MbkN5V3M1T2dITUwzMDQxdGRwUnRPa3ZaXzFiYU9icEhWQjVvNGg1a1p4bGgyajhIOThSNzZaZlNPc0wzckh0VGhWT2FSRGdodXBLZTd6cGlzLXcxZVhrTkdHU3ZSejB4UTBDT1RDLXI1eHBwMERQZkVPYlB5SDkwWlhIcDFwRXVFQ25YZ0dFZGdIYU1hSUdyd2psa2l6UXV5U3hkT3JZM09XRE0tZzYwU0piR2ZjanNIeGFsQy05QURSWXZ5VFA5Q2JZenFNVTloV3pobTBtbUZBc25MVlFzbVgtTTRzVUJHLV9YZDhIVjZ1ajRGZGtTblZZdWFXNVNjYmFGbVVPcU80Vzk0VEtGbXJrVnFsZ3lXT2N4OXZrMTYxeU5BeXBwSWpZVkNoMzNHNnpQZDMwdVhsMlFfaUVCcmtHN3NjTUQxUnByOFdnRk16Z3RKUWtoTUZDM3hHRVJ3MkpqODBLeG5qRTByM2p3SXh2TkQ5YmU0NF9nYlRGUlA4LW5SS0V3?oc=5",
      "source": "Yahoo股市",
      "published": "2026-12-03 02:53 UTC",
-     "age_hours": 1.5,
+     "age_hours": 2.4,
      "ts": 1796266436,
      "sentiment": -0.5
     },
@@ -57,35 +93,26 @@
      "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNSU9Ddy1zV0lpdXhwOFlfN0R6aXIwMElEaThtVXVPNTFPbGZxWUVkNXBUNzl4Yjdkd2FlZVczR1lOY3dlTnBjTUkyMjhTeC1SRDQ5b2NCY1hZRTdKUmpWXzR5ZTFMOUQtTFZYRTg3MnYyeTZNVGRvTXdRdmZac0pfQXp3Ry1BUUhqeGNoc2xEUnV2R2dFNy15Vk56VDh2cFBCRGo3em1xQW54OFR4eE50Z2c5Mndlb3drT3MyUlBuUGVRcG9uLUlVc1lkQUZQNTJjMDhwREYwc214UDk3VndxT0ppeVZ4eEoxd2k0Tk1BZEJHZTNhUDFTeGl0OW9jcDQ3QXQ2UjhCN0Uxa1FLSzdPUnotMFVKZ0dIRkZwYWY4YVdyR3poQ3lxSHRvU0JQaGxUZV90enZRZS1JRUpPdUdvS19HUWwzTk9PbjU1UnMwdG9CSGJJSm5famZkSklCUThtY3Y0WFNHVFBGai0yWUdZQlRlSExEazlfdTBEV0lVWGd6X29JOGI4ZmNMUk9tWXF4M1dBZ3ZJUlNKdWlRczhkTHZfTThicTZoVC1nUDNaZnBKTTliQi1TVVFGaHkxM21sd2dUdDhPMzFOZWx2NDV5RFh1X1lEMW1PX3VZTGxFMTBVZw?oc=5",
      "source": "Yahoo股市",
      "published": "2026-12-03 02:41 UTC",
-     "age_hours": 1.7,
+     "age_hours": 2.6,
      "ts": 1796265719,
      "sentiment": 0.5
-    },
-    {
-     "title": "【Yahoo早盤】台股翻紅一度漲逾600點！分析師李永年揭上檔壓力：建議暫時觀望 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOdjdrMUU4UWRhZ3k2UzN5cHRITG55SjR4Y1EwTFItOUNvcjBIOWFGRFgzWFdiMUNteF9xQUN1M0ZESFpVc1ZPdjVSOW9jLXd6d3ZScWtPRnJXTWwtYXFfakQ3dVZKN1dSdF8taF9LRU5MSm96cHVLN09XMDBFTi1pNW1GdWwzVG5xUTBsbVZqcEhDRV93dEFpSXQzd3MxVjVZNnYwNk1ETGhDVm83dkF4amlHUzl2WXVCRmZWaUNwdWVsQWw1Zm44UGZCN3g1VVdiY3pUNExJN09MOEpFem4xMEZBSGJKV0owUVp0UXVGckh6RXhrRHZZbzZucm4wd0RCSVd0R2lQMllvajhNVC04QWlIMlZ3LTlpSUV4Ym5rQ1lmODNLUkg2XzhZOU5qWTE0enpHNTJWSW1CTU5lSTFrR0VOa19lNkV4QXNxMkdVN3JEakU1MFhBODEtMEdXYmpDckJMQkRyV0w4Ykl3aXFWbjRwbUJRbjhEYVZEako0bVRpdFdPQzRIWG5xUlRTWEgtbVpoYzc4ZmpiSHlueUFDdzZ1WGtDQVBtbVlrQThlcGRhUkdJYTBIbW1TM05PajlTa1dzNlMtN3d2OG1lekh6UGpUSWxJS05BbHVVTElsYUc1elY4NXc?oc=5",
-     "source": "Yahoo股市",
-     "published": "2026-12-03 02:13 UTC",
-     "age_hours": 2.1,
-     "ts": 1796263994,
-     "sentiment": 0.0
-    },
-    {
-     "title": "台股翻紅邁向42K！AI股紅通通、台光電等4檔亮燈漲停 CCL大廠、ABF載板都回神 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOMDFrMnh3dGJscjRMd3QySlRreFMtX0NROTRqS0lTMG5wa0VLUUtxS3Nva3FSN09OU2liQ091T0lwNnhnSDVmbkhLY01XLURuN05SOVc2X1NFbmhxUEhuS1FqZlcyNUlWcVVZSWd3U2lCWUNCTlhNWFpiRWVRMERIakI2Z2VQWlp6cHZrQnkwQmN1eEpGNngtYzh5VnRGN2x0Q01wSnZGbHFVSldzNTlxaVgyUlpvR0ZlR3pvZ0pHeEtGLV9Ra2pSWGtaQ2MybDd4MExWWWZJRm9weFFYODM0aGRWd0Y1OU1PVXV1OVNFaG1DOFUyQk1iOEdZeTJFZGl6ZjJaQ0FzeGk3R2dtcTRIZGN2VXFTb1JqbUlFQTZJT1JNWGxZMGgzalJ2UTMxQkgtVDBLUzNNcXVhWnJ3S0dRQVFpdUZfSWVkVmtiWnlGYldJd0lDdGxveC1vX01aTmdBMHRLRTE0ZmltVmJoOE1majVNS290Y1NCdFBWUzhRcDlOcGg3Sl91aDFRS013SGItY19XREdIbmcxLUtqVkdUdHNrb2RuTjU3?oc=5",
-     "source": "Yahoo股市",
-     "published": "2026-12-03 02:12 UTC",
-     "age_hours": 2.1,
-     "ts": 1796263947,
-     "sentiment": 0.667
     },
     {
      "title": "台股11月崩4千點誰在偷買？MSCI新兵法人籌碼曝光「這檔」獲外資、自營商聯手敲進- 證券 - 工商時報",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WT3VHLW91Tll1NGxoeEFhMFUzMXZFNjlDT1I4TjJ3R2w0V0FWOXB4SzRXYklTNmtDR09Dc1JrWHNRbzI2SXpLbkszQ195N1liQU5mcUQwOURrMVpnXzFN?oc=5",
      "source": "工商時報",
      "published": "2026-12-03 02:16 UTC",
-     "age_hours": 2.1,
+     "age_hours": 3.0,
      "ts": 1796264160,
+     "sentiment": 0.0
+    },
+    {
+     "title": "【Yahoo早盤】台股翻紅一度漲逾600點！分析師李永年揭上檔壓力：建議暫時觀望 - Yahoo股市",
+     "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOdjdrMUU4UWRhZ3k2UzN5cHRITG55SjR4Y1EwTFItOUNvcjBIOWFGRFgzWFdiMUNteF9xQUN1M0ZESFpVc1ZPdjVSOW9jLXd6d3ZScWtPRnJXTWwtYXFfakQ3dVZKN1dSdF8taF9LRU5MSm96cHVLN09XMDBFTi1pNW1GdWwzVG5xUTBsbVZqcEhDRV93dEFpSXQzd3MxVjVZNnYwNk1ETGhDVm83dkF4amlHUzl2WXVCRmZWaUNwdWVsQWw1Zm44UGZCN3g1VVdiY3pUNExJN09MOEpFem4xMEZBSGJKV0owUVp0UXVGckh6RXhrRHZZbzZucm4wd0RCSVd0R2lQMllvajhNVC04QWlIMlZ3LTlpSUV4Ym5rQ1lmODNLUkg2XzhZOU5qWTE0enpHNTJWSW1CTU5lSTFrR0VOa19lNkV4QXNxMkdVN3JEakU1MFhBODEtMEdXYmpDckJMQkRyV0w4Ykl3aXFWbjRwbUJRbjhEYVZEako0bVRpdFdPQzRIWG5xUlRTWEgtbVpoYzc4ZmpiSHlueUFDdzZ1WGtDQVBtbVlrQThlcGRhUkdJYTBIbW1TM05PajlTa1dzNlMtN3d2OG1lekh6UGpUSWxJS05BbHVVTElsYUc1elY4NXc?oc=5",
+     "source": "Yahoo股市",
+     "published": "2026-12-03 02:13 UTC",
+     "age_hours": 3.1,
+     "ts": 1796263994,
      "sentiment": 0.0
     },
     {
@@ -93,7 +120,7 @@
      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOb25paHczUmhva0kya2xkUENhZjJtaE5BbHBjVTJiYjlETFZZSnFQcTNkSmRrbENpWC1SUnRFY1k2UlFnR25wbkQ3T0lzd1dtaTl1NVZLaWtQQzNVWXl3dEVONEpTb25ncklUcUF6bzJmUFQ2R1B5aDc0dlhZQmM1aC1DY1BSTEV2MlBkRXdSUWNiNUtoeWlQYmNxQTYyOHJFcUtPM2pWN3VmT05qdGd0Qm0ySDh4dXhRMEF4YjlCOW91eTJET29LMzVkcFg3ai1iX2F1WFN0ZTVmWE1DcHE1UEdGd0ducFJoZTQzMXNqbjBEUEszaEQ5MkFrYzZFQk1oTkRFZWFWVnpRNGl2UTNsMkZBdEFicHBvejM5b2stV2NuMmwxd21mVHFhSlkwSFc0emRsZ2p6U1FRTGtOTU9GYU9jZkJmMERzNnRGenNNWG0zRHhVdWM4MXo3RXZFd2lRY0ZZeU9VbFZseFZYTmRxSGJzR21Oa1duNnF0bGV2WG45c3E3WE9F?oc=5",
      "source": "Yahoo股市",
      "published": "2026-12-03 01:44 UTC",
-     "age_hours": 2.6,
+     "age_hours": 3.6,
      "ts": 1796262281,
      "sentiment": -0.667
     },
@@ -102,36 +129,9 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtVU5YY09NQUJMWTBOakFIM09sX0hqVE9sWE81bVV2NDh1SGVHZFR6SnRST0hzbDJENXdOdTluYUFqdTBwNWE0b21LaHFQV3QtU2tuT3hNd0FwRFV5OVMxdU8tOWE?oc=5",
      "source": "台灣房屋",
      "published": "2026-12-03 01:36 UTC",
-     "age_hours": 2.7,
+     "age_hours": 3.7,
      "ts": 1796261810,
      "sentiment": -0.333
-    },
-    {
-     "title": "台股小漲132點！被動元件開飆漲勢擴大 禾伸堂、華新科全亮燈 - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNYUpZVWx5VVVhSWM2YThSWGRUZ2tOcnNZRURVQllaTF9iT2k4NVk2RXQ2a05JQXpyTEtmNHVHUWNqWDJqMG1QandhU2dDSlBhRUR5TTdyVWxxYlVxTXZOUlRFTlVnb2lLMF9OeW41VVF0YXN3dFZ2cERkdVhxY0tnUmtpSTV0ZVpvQ1NzYTRtbTlUdzduZFloWmFJZzF1LXZBZXJHLXp4X01OMTdPUkRoaGZ3dDFkMVd1UzNPaTg5OExyZGdqd05xT1dxRzFOLTZDak00NFg0MktaWFV3eUlCT2lwVTV6dWdvLTFyb1BqQU51b2pUODJMdlRLT3BuLWZSaERJLVJOM2lvVV81UVlFTHBkcWd6ejU1cDEydzBlcTliMTFPZXN0ZzVEcDlCZnZVQUYyV0xqTGVHQUtDVS1WTk9xbXphZkhBVTZ4ZWVKbnlyN05kNDRyaDVwOTBYQ1BiZVQ4NmpRSGNTemx6YjVZTFh2S3RjSWlvTjFfMmNaaFpob2s?oc=5",
-     "source": "Yahoo股市",
-     "published": "2026-12-03 01:33 UTC",
-     "age_hours": 2.8,
-     "ts": 1796261627,
-     "sentiment": 0.667
-    },
-    {
-     "title": "台股陷41K保衛戰！台積電失守2300元、聯發科同走弱 台達電獨強飆近4% - Yahoo股市",
-     "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNSlNqLVM1Z2xXWHVocXdTbTVLT0R0VlhOXzBDeUxhdTlQTVYxazgzRUtCWmIxTHhqcUJHNWg2LXQ0V0pkQ0xfTEUtT1QwNlA4RUV4am9pWXRoYlhuS1RKNXJ1a0loZEM2Q2VRUGFRTXZzaU02YTlvYzZEeFV6eXNrUjhPNUpEZnRtdmc4Z19kOWlnU3QzVnZFMlptaWdyYnRaekt5RjFWYUZERFFBMGFGWE9PMWhqZUdWNml4N1lmbkh5YXJhUXp5WGdrRXl6VjlianlMTTh6VF9ZdXRNTFdWd1Y2RmJONG1pd1Jsemx2d2FnQTZfZjNlSF90Ym1aV3VrUG8yTTJid3A3d3RvZEZxVjhfVnZscWltYk9RNGF2R0c4dG9QaHNKZVdGTEUxSENuUjVZeGhpNGNWQWpObVRXc1Zhci14RWxKWGtPRWNWNmZkdEFTbmtIQllGc1RTTmMwQmprZVN6cW0yT05sdVpKaWNxZDJUbk4wVTAycnljTFVmMzJiSmxVSGl6V1dKT2UxVUJGZ3lR?oc=5",
-     "source": "Yahoo股市",
-     "published": "2026-12-03 01:23 UTC",
-     "age_hours": 3.0,
-     "ts": 1796261033,
-     "sentiment": -0.333
-    },
-    {
-     "title": "投資雷達》外資大賣台股，該停扣還是繼續投資？歷史回測告訴你！ - 鉅亨網",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzelI4SlRQM1FlaDJMUmZhNFhVOS1vcGJ4aXJmOU5fcFJxOUJBakxEcTRSdzRpZ2FOSHZvczlhQ1lMVkJGM1hsZW5hLW50NlU?oc=5",
-     "source": "鉅亨網",
-     "published": "2026-12-03 01:17 UTC",
-     "age_hours": 3.1,
-     "ts": 1796260668,
-     "sentiment": 0.0
     }
    ],
    "stocks": [
@@ -148,61 +148,70 @@
      "sma20": 1123.25,
      "sma50": 1462.8,
      "technical_score": 0.206,
-     "news_score": 0.725,
-     "theme_score": -0.075,
+     "news_score": 0.718,
+     "theme_score": -0.062,
      "themes": [
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
-       "impact": -0.216
+       "impact": -0.235
       },
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.139
+       "impact": 0.151
       },
       {
        "id": "geo",
        "name": "兩岸與地緣政治",
-       "impact": -0.1
+       "impact": -0.09
       }
      ],
-     "score": 0.24,
+     "score": 0.257,
      "rating": "買進",
      "confidence": "中",
      "reasons": [
       "位於 200 日均線之下（長空）",
       "近 20 日上漲 9.3%",
       "個股新聞偏正面（+0.72）",
-      "受壓主題：關稅與貿易戰（-0.22）",
-      "受惠主題：AI 伺服器與算力（+0.14）"
+      "受壓主題：關稅與貿易戰（-0.23）",
+      "受惠主題：AI 伺服器與算力（+0.15）"
      ],
      "news": [
+      {
+       "title": "焦點股：AI需求持續，台達電(2308)Q4營運有望優於Q3，盤中股價強攻漲停 - 富聯網",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmsyTThLQlcwbGFSdC1WaFNTaHk0WnJXVmhMNTN2RjFpYmd3aVVPUnEzOVY4STQ3UVdrOUctbE1TczZtTUdld2JwNm5jdGpBVmdWYTFPQnVpNnZrTUt2WDBCUGFXcXlWQTFHU3p5UFJQRXBvaE51VGJ5R1p5b2w4cUdISS0yZGpk?oc=5",
+       "source": "富聯網",
+       "published": "2026-12-03 04:54 UTC",
+       "age_hours": 0.4,
+       "ts": 1796273640,
+       "sentiment": 0.667
+      },
       {
        "title": "【Hot台股】台達電衝漲停紅燈卻鎖不緊...網笑「又又又鎖住了」 分析師曝一關鍵：後續還有戲 - Yahoo股市",
        "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxQUTYtdVBpZ0F5SmdzWHJiZU05RDhyT05fUUZLUW5RTkJoMjdJYjBpanZOeGswOXFzNGZ6dGlHSDR2UERwcS1Hck5VVkhJZXFEM0lOQUpMcDhmbFZxUk9HMEdLcmtMUTZCQ1Z2UlZUb1FwWmxEYURXSmw4dGhBX2FIaEJQZ1h3UWZGdEFRaXlmNHZrOGkwREpDOW9OLTVINW54QXVRZkdGVmZVbG9jZkd3aWkyNXFVdEcyaVFuZmYyOUowalZEdzJWRGdoUEhFamlxUjRhWXlrN1lCTWJLSUstLVJlR21Edm5WUEt2MUdPOExzQnhhNjdWRHdySS1KWmozVDlUc0N3NXJobm1iNTZjZHU3SjZYNUwzVkd3ODNTcllPYk5yNFZtTzJxNVBlRklwUGx4S1Fzc2NrQ2lMZDVYeDRBQmhiYi1tX1BjLXdlVjlWT1VYS2dwT1RhcUhOeDB1VHZDbVRJV2JVcXRLSzFYY21wSHVXZWxudmZ1b0wtUDlwYUxEcVI5dXJ0cTFfa2ozSC00bnNFRmsyYnJzTDdsQWJnM2otRHJ4c2RaN2sxQldRZ2ZoUTItX3NMNGNNSnhsWkRfUUpiRVFCTWEzMThKSlRRUDI2S0FsaUJJQWZ0S013dTJjc1h3TFpHTU41dlRMUG0tM0FJdmRQMEtmR3ZXNEtjT0JfeWVRYU9hcUdEbmNyUjN3bkhfdzRZVEFvdkllYm1WZFZTZHBWWWV1ZVl2RVVlNWw?oc=5",
        "source": "Yahoo股市",
        "published": "2026-12-03 03:29 UTC",
-       "age_hours": 0.9,
+       "age_hours": 1.8,
        "ts": 1796268543,
        "sentiment": 0.667
-      },
-      {
-       "title": "盤中速報 - 台達電(2308)股價拉至漲停，漲停價1235.0元，成交10,768張 - TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qWUpyWHVKdjJpRjQwTWQ2WUtuSm1rZ0Q0elVSYVAtWG9MWGxreThEZjVfLWluU3RrNHlGc0ZzWGU3NnFXSGw0MjI2YUE1WE92U1NuZS14LWw2SFVyVm95M2Z0WnI?oc=5",
-       "source": "TradingView",
-       "published": "2026-12-03 03:18 UTC",
-       "age_hours": 1.0,
-       "ts": 1796267909,
-       "sentiment": 1.0
       },
       {
        "title": "台達電漲停原因找到了！小摩「1原因」喊加碼 最新目標價曝光：再漲74％？ - 旺得富理財網",
        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZZTk3bDVsbEl2MTBrUGxOVkN6eU9jU1o3X3JJWUx4X1JwbGZoUG12WmJ6bElTSkdOckhBYzNaWGN2cnlkZGtTTHhFRjBJbW1RN3Y0a3E2OW9aQXhpZ0t5REt3VTVDX29KWHc?oc=5",
        "source": "旺得富理財網",
        "published": "2026-12-03 03:16 UTC",
-       "age_hours": 1.1,
+       "age_hours": 2.0,
        "ts": 1796267762,
+       "sentiment": 1.0
+      },
+      {
+       "title": "盤中速報 - 台達電(2308)股價拉至漲停，漲停價1235.0元，成交10,768張 - TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qWUpyWHVKdjJpRjQwTWQ2WUtuSm1rZ0Q0elVSYVAtWG9MWGxreThEZjVfLWluU3RrNHlGc0ZzWGU3NnFXSGw0MjI2YUE1WE92U1NuZS14LWw2SFVyVm95M2Z0WnI?oc=5",
+       "source": "TradingView",
+       "published": "2026-12-03 03:18 UTC",
+       "age_hours": 2.0,
+       "ts": 1796267909,
        "sentiment": 1.0
       },
       {
@@ -210,18 +219,9 @@
        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tU1F3dUNnYms0Skg3a19uV2c4TXJsakQtZ1FKeXJYZE5wazJpQWozTDhETDBuWFFHbnREN0drTm8zLTRMUEFHYzc5NmxKSUJLLVhtLVA2cjRtREUySUk0?oc=5",
        "source": "工商時報",
        "published": "2026-12-03 03:03 UTC",
-       "age_hours": 1.3,
+       "age_hours": 2.3,
        "ts": 1796266980,
        "sentiment": 1.0
-      },
-      {
-       "title": "【10:57 即時新聞】台達電(2308)亮燈漲停，盤中成為電子權值焦點 - CMoney投資網誌",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTUJDWHVoOXdCdmhQVUN6RnUxb0d1M1ZlV0JMRExhWHlFaDl1YnhIWVFOUjFRVE13VFFtaGJyOHhzb0hmdkdFeGs5ZW42ZmZCcE9kVHpXZHZEZFk3SFFXMFgtS19IRDFLS0VzbmFTMzl3cVRDekhFSV9lMEZiYW4xU3JQSnp0QnB5T1ZyNjdR?oc=5",
-       "source": "CMoney投資網誌",
-       "published": "2026-12-03 02:57 UTC",
-       "age_hours": 1.4,
-       "ts": 1796266646,
-       "sentiment": 0.667
       }
      ],
      "spark": [
@@ -309,261 +309,90 @@
      }
     },
     {
-     "symbol": "2330.TW",
-     "name": "台積電",
-     "price": 2310.0,
-     "change_pct": 0.0,
-     "price_twd": null,
-     "ret_5d": 7.69,
-     "ret_20d": 3.12,
-     "rsi14": 54.0,
-     "volatility": 61.6,
-     "sma20": 2215.75,
-     "sma50": 2352.4,
-     "technical_score": 0.283,
-     "news_score": 0.201,
-     "theme_score": -0.056,
-     "themes": [
-      {
-       "id": "tariff",
-       "name": "關稅與貿易戰",
-       "impact": -0.216
-      },
-      {
-       "id": "geo",
-       "name": "兩岸與地緣政治",
-       "impact": -0.199
-      },
-      {
-       "id": "ai",
-       "name": "AI 伺服器與算力",
-       "impact": 0.178
-      }
-     ],
-     "score": 0.172,
-     "rating": "買進",
-     "confidence": "中",
-     "reasons": [
-      "位於 200 日均線之上（長多）",
-      "受壓主題：關稅與貿易戰（-0.22）",
-      "受壓主題：兩岸與地緣政治（-0.20）"
-     ],
-     "news": [
-      {
-       "title": "【即時新聞】台積電(2330)回測均線震盪，這「3檔概念股」獲資金點火逆勢大漲！ - CMoney投資網誌",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU3dEUjE2aTIxT2xUY1Zkb2VsdkZJOTROaVVnMDV1UGd4dGdEaHJhTHpkV0FZcGd0akZRSVl2NVFDVWotdjFKY1lhUmNWZi1xQS1wQTBNNTh4Umw5c0VpUGtQdWJsVnZ5WlJ4NVY5WGd6Mkd0eEpMSF9Kb3hwTU1OcVY2NDJYZzVoY19aUmdzSHI?oc=5",
-       "source": "CMoney投資網誌",
-       "published": "2026-12-03 03:09 UTC",
-       "age_hours": 1.2,
-       "ts": 1796267383,
-       "sentiment": 0.667
-      },
-      {
-       "title": "台積電(2330) 個股概覽 | 個股 - 股市 - CMoney",
-       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVkxvYUp1Tnk1ZXpiVjE5NnVGN01xajlQOE9obFZzT1hRLTV3OV94MWxlQWpwNkRQenlmVUJXb1ZScEtlc2xUYWs4WjNnRHhpNzlJ?oc=5",
-       "source": "CMoney",
-       "published": "2026-12-03 02:30 UTC",
-       "age_hours": 1.8,
-       "ts": 1796265013,
-       "sentiment": 0.0
-      },
-      {
-       "title": "台積電熄火台股3日開低震盪走高 欣興反彈10時前攻上漲停 - 台灣好新聞",
-       "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZzM5blNQVkhITG5BZlpOZGtQeXdsRXdadmQ5U0lPdnRfcGxVN3pVSDkyQVZJckFicDZWcmpma2t4Y05mbG5SLXNMWDgtLVhzbkF4eFJMMlpqQ244TWQzVXhXS2xWbVpzdDhadlNhbU1QODFlUU1UQnh0dExlSFQ2bm5EdkZaQXRCcnZ2UnltazVZdEdkTm5lcU9qWVNhNHdaajVkdkZnUFlXeTJxYkJ6Nmt5WnVQMWRqcHBvSm1IbHpGR0FvSUhjTDlQWHlrNnZGejI2Z240YnY1cktqYTZfYkNYVDdEVVZXNUJBVWRrTDQ5Qzh2ZFVSR0U1ekJjcE5zVFpVQTg5eW9QRTh4TEVjVmFKdFQwazVYcHpCcExYb2RYNXdkb3c2ZF9CRHdTSDZaVXBpQW83c0ItTEtlUjZPQ0VDQ0hpRjhjZDdBbHA3Uk96Z0FzRFJJZGhIbnNOWktHdHZkREJPVklxYXlYNkh2WjdKcXpXeFk?oc=5",
-       "source": "台灣好新聞",
-       "published": "2026-12-03 02:32 UTC",
-       "age_hours": 1.8,
-       "ts": 1796265175,
-       "sentiment": 1.0
-      },
-      {
-       "title": "【即時新聞】台積電最新回測5日均線，外資狂掃6千張還能追嗎？ - CMoney投資網誌",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1Z4WmZUalFUN1VBVFliV203anlPRk14RFRGRjduMXNVT0szaVp2SUFGb1NmZktTR2lRUUVqV0NESEtGZ1BpMGxnMzVFd1Q0WXE0b0xES0d5SUoydzFCMVlyYTNJcmNHTllNYmtsR2paSDlxa1E0eXZRaU9RWEdVWURnY0h2U181am50czdUUlc?oc=5",
-       "source": "CMoney投資網誌",
-       "published": "2026-12-03 02:24 UTC",
-       "age_hours": 1.9,
-       "ts": 1796264654,
-       "sentiment": 0.0
-      },
-      {
-       "title": "2330 台積電 - 台積電動土典禮，美媒：川普與黃仁勳擬同台亮相- 股市爆料同學會 - CMoney",
-       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hc1pPdjluYzFfQVk0OXRNeUF2QVQ0ZVNyMEVJQTJieWFKRjE5OHVpcEpBSnpjdXRjemVfdnBNSkpIeGZiZ2ZGTkdrTWJQWDYxXzNlUzlvbG8?oc=5",
-       "source": "CMoney",
-       "published": "2026-12-03 01:52 UTC",
-       "age_hours": 2.5,
-       "ts": 1796262763,
-       "sentiment": 0.0
-      }
-     ],
-     "spark": [
-      2452.78,
-      2462.75,
-      2457.77,
-      2442.81,
-      2402.93,
-      2373.01,
-      2378.0,
-      2380.0,
-      2425.0,
-      2460.0,
-      2480.0,
-      2460.0,
-      2500.0,
-      2475.0,
-      2475.0,
-      2480.0,
-      2510.0,
-      2500.0,
-      2575.0,
-      2585.0,
-      2585.0,
-      2550.0,
-      2540.0,
-      2490.0,
-      2490.0,
-      2440.0,
-      2420.0,
-      2420.0,
-      2405.0,
-      2420.0,
-      2385.0,
-      2385.0,
-      2400.0,
-      2425.0,
-      2415.0,
-      2370.0,
-      2330.0,
-      2295.0,
-      2260.0,
-      2240.0,
-      2135.0,
-      2235.0,
-      2285.0,
-      2395.0,
-      2340.0,
-      2350.0,
-      2215.0,
-      2170.0,
-      2175.0,
-      2100.0,
-      2000.0,
-      2030.0,
-      2230.0,
-      2150.0,
-      2145.0,
-      2180.0,
-      2280.0,
-      2280.0,
-      2310.0,
-      2310.0
-     ],
-     "consolidation": {
-      "adx": 26.1,
-      "days_in_state": 19,
-      "typical_trend_days": 45,
-      "typical_range_days": 14,
-      "state": "下跌趨勢",
-      "kind": "trend",
-      "eta_days": [
-       12,
-       27
-      ],
-      "eta_dates": [
-       "12/21",
-       "01/11"
-      ],
-      "signals": [
-       "ADX 從高點回落，趨勢動能減弱"
-      ],
-      "summary": "下跌趨勢已持續 19 個交易日，預估約 12～27 個交易日後進入盤整",
-      "confidence": "中"
-     }
-    },
-    {
      "symbol": "2454.TW",
      "name": "聯發科",
-     "price": 3985.0,
-     "change_pct": 1.53,
+     "price": 4005.0,
+     "change_pct": 2.04,
      "price_twd": null,
-     "ret_5d": 7.56,
-     "ret_20d": 15.17,
-     "rsi14": 51.3,
-     "volatility": 102.9,
-     "sma20": 3819.0,
-     "sma50": 4198.8,
-     "technical_score": 0.36,
-     "news_score": -0.035,
-     "theme_score": -0.073,
+     "ret_5d": 8.1,
+     "ret_20d": 15.75,
+     "rsi14": 51.7,
+     "volatility": 103.0,
+     "sma20": 3820.0,
+     "sma50": 4199.2,
+     "technical_score": 0.42,
+     "news_score": -0.025,
+     "theme_score": -0.078,
      "themes": [
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
-       "impact": -0.18
+       "impact": -0.196
       },
       {
        "id": "geo",
        "name": "兩岸與地緣政治",
-       "impact": -0.119
+       "impact": -0.108
       },
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.079
+       "impact": 0.086
       }
      ],
-     "score": 0.157,
+     "score": 0.203,
      "rating": "買進",
-     "confidence": "中",
+     "confidence": "高",
      "reasons": [
       "位於 200 日均線之上（長多）",
-      "近 20 日上漲 15.2%",
-      "受壓主題：關稅與貿易戰（-0.18）",
-      "受壓主題：兩岸與地緣政治（-0.12）"
+      "近 20 日上漲 15.8%",
+      "受壓主題：關稅與貿易戰（-0.20）",
+      "受壓主題：兩岸與地緣政治（-0.11）"
      ],
      "news": [
       {
-       "title": "聯發科、愛立信、T-Mobile 攜手 完成全球首例跨供應商Pre-6G實地測試 - UDN",
-       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tUE44cHZxdjRhZWlpVGxHWXVyNV9KdjQ0QkRqVDEyc3ZuWXJ4SURUWi1ZX21WMGloWmN3UmllUGIzN2RJLWVBc3lGRHpyLVhx0gFWQVVfeXFMUFR5R1lMeTgzY1FxYXV3TEZOdU5pT3BTSnF6MUpzUVJMLXdYMXpoUXpvSnVBV1k0WUplcFZPYVU1bzlPRjZPTXVTMGNGS3lpUllVYlhmY0E?oc=5",
-       "source": "UDN",
-       "published": "2026-12-03 03:43 UTC",
-       "age_hours": 0.6,
-       "ts": 1796269437,
+       "title": "聯發科攜手Ayar Labs，完成多款光學引擎設計定案 - 台視全球資訊網",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaEp0WW5CN0N2dDYwNVhxdVFpU01mUl9SUEVwMWhxOWZXM1N1czV5NUdOR3M3SUtNbENHcWFTQ2gwNWhGNjFJNkg1aUlkRWw1MFMyTEY1S3V2Mi1uVFJoOTI5Tllha1Q0SmNHdUlnYy0tdi1rZUY4YnY1b3JOUnptMVdjSWs5XzJkbHptTkhpZWdHUQ?oc=5",
+       "source": "台視全球資訊網",
+       "published": "2026-12-03 04:49 UTC",
+       "age_hours": 0.5,
+       "ts": 1796273351,
        "sentiment": 0.0
       },
       {
-       "title": "輝達2028年營收恐衰退18％！專家揭AI洗牌劇本點名台股4大族群、聯發科等受惠股- 上市櫃 - 旺得富理財網",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96YXJNY2lhdXlKOXdEOTFCRk1HU0Rwclk5OXNlX1JtSVlvMlVodlRuQXNsT2F4WmtRWE1ES0dXM1hndE90VkMyNlE5NVljUmlQMGxUajBtSHJNS29Fc2NHMGxpdjVKcnpzVnc?oc=5",
-       "source": "旺得富理財網",
-       "published": "2026-12-03 03:11 UTC",
+       "title": "聯發科攜 Ayar Labs 完成光學引擎 Tape Out！台積電 COUPE 成關鍵 - 鏈新聞 ABMedia",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xX3Bhd0djZ2laV0phMEFjd3RYX1l3SnNmTzhOb1kzc2tPTDI2X1FueUE3dUJJdzhPTjduOU1vMzMtUkRqQmFTUXRhdGsydnZLVmFBNU9xR2pqR0FsUFJCOFRKN2hRbWpzbVlheWhjbFZNTzdsOWc?oc=5",
+       "source": "鏈新聞 ABMedia",
+       "published": "2026-12-03 04:50 UTC",
+       "age_hours": 0.5,
+       "ts": 1796273435,
+       "sentiment": 0.0
+      },
+      {
+       "title": "愛立信攜聯發科/T-Mobile 完成跨供應商Pre-6G測試 - 台視全球資訊網",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEVYZVFBcHJ1emM2azNyUlNOMGYxdDg1YS0zRFNqUlJUOGhWT25Sc2NXNGdQLTRvVlhCSk9vQ28xZUM5S183WFc5OGlRQjExTFJSdVYzdzNUTTRUREVPXzU2ZHRwTEwwamRjc2toSGR1Q0ljdTlfWXZQMFJVMU9iaE9mdzB5UDNUdlE5eVlhWkJoQQ?oc=5",
+       "source": "台視全球資訊網",
+       "published": "2026-12-03 04:18 UTC",
+       "age_hours": 1.0,
+       "ts": 1796271525,
+       "sentiment": 0.0
+      },
+      {
+       "title": "2454 聯發科 - 愛立信攜聯發科、T-Mobile，完成全球首例Pre-6G 聯合實地測試- 股市爆料同學會 - CMoney",
+       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhUTRXZ3FId0tOQ0xVanJXSURvMFhRQlpnYTFLTFZpbk9sQUpVUjVXNzNsYVh0d2lEV0Q3QU1HMnVDMmR6WFlWLTdaMWZkRFJobTFnbVVWd2o?oc=5",
+       "source": "CMoney",
+       "published": "2026-12-03 04:04 UTC",
        "age_hours": 1.2,
-       "ts": 1796267475,
-       "sentiment": -0.5
-      },
-      {
-       "title": "2454 聯發科 - 上上週我融資沒斷，差點畢業- 股市爆料同學會 - CMoney",
-       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wXzZUN1VscGlGY1ZQMDFPdzRRUUp1Z2dzSHJsS0dKRXpzUW5RcU44aGt4dzhMTHNqMV9PNlExUGNvWnRnc1EzN1k4dVVncExJTkJzbUhqdGU?oc=5",
-       "source": "CMoney",
-       "published": "2026-12-03 00:00 UTC",
-       "age_hours": 4.3,
-       "ts": 1796256050,
+       "ts": 1796270686,
        "sentiment": 0.0
       },
       {
-       "title": "2454 聯發科 - 【00405A】12/02 操作日報｜趁回檔大敲世芯與創意！ - 股市爆料同學會 - CMoney",
-       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PZHo4WWJiMUNQVmlGcHF5YU56UWJSbjBGNFRJaXkyMC0wcVl5ZlZwcjQ2c2h3dU5wZzgyaFJIMDk5dkxGMXplRWpWM1FYbS0yZWVoaGVwczQ?oc=5",
-       "source": "CMoney",
-       "published": "2026-12-02 14:21 UTC",
-       "age_hours": 14.0,
-       "ts": 1796221318,
-       "sentiment": 0.0
-      },
-      {
-       "title": "聯發科（2454）5000到6800落差－熱門話題｜股市爆料同學會 - CMoney",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGcU5MVnREbzFpd1RRaGZPa3AxOUc3MEFXdWNRRE9RNFhmQUF3NVgtanYyT1ltOUhWSVlaaW1FSGhybzRXY0VWRzdEcGpHOHBMaHdQbnVyVHpXMnlzQmlRS0gzUXp6U2tHODZ0QlpiQXkwdmh6WldFUUloeW8?oc=5",
-       "source": "CMoney",
-       "published": "2026-12-02 13:57 UTC",
-       "age_hours": 14.4,
-       "ts": 1796219870,
+       "title": "聯發科、愛立信、T-Mobile 攜手 完成全球首例跨供應商Pre-6G實地測試 - 經濟日報",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GU0JjTUE1ODg2ZkE5OHJWRUVxVTVTa0IxWVp3U0ZIcDdadkJXRHJFdk01R0VOdzZlZm1zNVNlTDNJWW5sNmVneVlReS1Bbld3VUFON3FLVDRRZ9IBX0FVX3lxTFB0ZHRqdXBlbnV4d3lTNDdvTnZuUnp0VXF6Q3ZoLVJaN1B2TDlhMDVyZ094WTNxRlR0emthbjZ6Vi1RSnVFLWFoRjhreExsV201Z1VKZFFaa2VRZXBDNUFn?oc=5",
+       "source": "經濟日報",
+       "published": "2026-12-03 03:49 UTC",
+       "age_hours": 1.5,
+       "ts": 1796269796,
        "sentiment": 0.0
       }
      ],
@@ -627,7 +456,7 @@
       3995.0,
       4160.0,
       3925.0,
-      3985.0
+      4005.0
      ],
      "consolidation": {
       "adx": 14.1,
@@ -652,52 +481,241 @@
      }
     },
     {
-     "symbol": "0050.TW",
-     "name": "元大台灣50",
-     "price": 98.9,
-     "change_pct": 1.02,
+     "symbol": "2330.TW",
+     "name": "台積電",
+     "price": 2325.0,
+     "change_pct": 0.65,
      "price_twd": null,
-     "ret_5d": 9.52,
-     "ret_20d": -0.95,
-     "rsi14": 51.7,
-     "volatility": 68.9,
-     "sma20": 95.23,
-     "sma50": 104.05,
-     "technical_score": 0.201,
-     "news_score": 0.173,
-     "theme_score": -0.076,
+     "ret_5d": 8.39,
+     "ret_20d": 3.79,
+     "rsi14": 55.0,
+     "volatility": 61.6,
+     "sma20": 2216.5,
+     "sma50": 2352.7,
+     "technical_score": 0.296,
+     "news_score": 0.201,
+     "theme_score": -0.055,
      "themes": [
-      {
-       "id": "geo",
-       "name": "兩岸與地緣政治",
-       "impact": -0.199
-      },
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
+       "impact": -0.235
+      },
+      {
+       "id": "ai",
+       "name": "AI 伺服器與算力",
+       "impact": 0.194
+      },
+      {
+       "id": "geo",
+       "name": "兩岸與地緣政治",
+       "impact": -0.18
+      }
+     ],
+     "score": 0.195,
+     "rating": "買進",
+     "confidence": "中",
+     "reasons": [
+      "位於 200 日均線之上（長多）",
+      "受壓主題：關稅與貿易戰（-0.23）",
+      "受惠主題：AI 伺服器與算力（+0.19）"
+     ],
+     "news": [
+      {
+       "title": "【即時新聞】台積電(2330)回測均線震盪，這「3檔概念股」獲資金點火逆勢大漲！ - CMoney投資網誌",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU3dEUjE2aTIxT2xUY1Zkb2VsdkZJOTROaVVnMDV1UGd4dGdEaHJhTHpkV0FZcGd0akZRSVl2NVFDVWotdjFKY1lhUmNWZi1xQS1wQTBNNTh4Umw5c0VpUGtQdWJsVnZ5WlJ4NVY5WGd6Mkd0eEpMSF9Kb3hwTU1OcVY2NDJYZzVoY19aUmdzSHI?oc=5",
+       "source": "CMoney投資網誌",
+       "published": "2026-12-03 03:09 UTC",
+       "age_hours": 2.2,
+       "ts": 1796267383,
+       "sentiment": 0.667
+      },
+      {
+       "title": "台積電熄火台股3日開低震盪走高 欣興反彈10時前攻上漲停 - 台灣好新聞",
+       "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZzM5blNQVkhITG5BZlpOZGtQeXdsRXdadmQ5U0lPdnRfcGxVN3pVSDkyQVZJckFicDZWcmpma2t4Y05mbG5SLXNMWDgtLVhzbkF4eFJMMlpqQ244TWQzVXhXS2xWbVpzdDhadlNhbU1QODFlUU1UQnh0dExlSFQ2bm5EdkZaQXRCcnZ2UnltazVZdEdkTm5lcU9qWVNhNHdaajVkdkZnUFlXeTJxYkJ6Nmt5WnVQMWRqcHBvSm1IbHpGR0FvSUhjTDlQWHlrNnZGejI2Z240YnY1cktqYTZfYkNYVDdEVVZXNUJBVWRrTDQ5Qzh2ZFVSR0U1ekJjcE5zVFpVQTg5eW9QRTh4TEVjVmFKdFQwazVYcHpCcExYb2RYNXdkb3c2ZF9CRHdTSDZaVXBpQW83c0ItTEtlUjZPQ0VDQ0hpRjhjZDdBbHA3Uk96Z0FzRFJJZGhIbnNOWktHdHZkREJPVklxYXlYNkh2WjdKcXpXeFk?oc=5",
+       "source": "台灣好新聞",
+       "published": "2026-12-03 02:32 UTC",
+       "age_hours": 2.8,
+       "ts": 1796265175,
+       "sentiment": 1.0
+      },
+      {
+       "title": "【即時新聞】台積電最新回測5日均線，外資狂掃6千張還能追嗎？ - CMoney投資網誌",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1Z4WmZUalFUN1VBVFliV203anlPRk14RFRGRjduMXNVT0szaVp2SUFGb1NmZktTR2lRUUVqV0NESEtGZ1BpMGxnMzVFd1Q0WXE0b0xES0d5SUoydzFCMVlyYTNJcmNHTllNYmtsR2paSDlxa1E0eXZRaU9RWEdVWURnY0h2U181am50czdUUlc?oc=5",
+       "source": "CMoney投資網誌",
+       "published": "2026-12-03 02:24 UTC",
+       "age_hours": 2.9,
+       "ts": 1796264654,
+       "sentiment": 0.0
+      },
+      {
+       "title": "2330 台積電 - 台積電動土典禮，美媒：川普與黃仁勳擬同台亮相- 股市爆料同學會 - CMoney",
+       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hc1pPdjluYzFfQVk0OXRNeUF2QVQ0ZVNyMEVJQTJieWFKRjE5OHVpcEpBSnpjdXRjemVfdnBNSkpIeGZiZ2ZGTkdrTWJQWDYxXzNlUzlvbG8?oc=5",
+       "source": "CMoney",
+       "published": "2026-12-03 01:52 UTC",
+       "age_hours": 3.4,
+       "ts": 1796262763,
+       "sentiment": 0.0
+      },
+      {
+       "title": "台股開低走低！早盤一度跌逾200點 台積電開盤跌10元 - Yahoo股市",
+       "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPbmlSSmxROVRhWXNNMXMwQ09NM0pXQ2VIZE9DM0dXTDNWVnBkRVdwM3FhTmRzeWdPcEhhT2xmcUtDT0lzcVpqWTJsZEQ3ZVFraEZfanQ2aG5ZWUtTR1VvY2czMjUzVUt6c0lqNGhveTVLYklmT2Y1VHk0X3NwNEhaa042V09xUDBLQlFVUlBkLWw0UjZNZmR6Wl9razV5alpKcHlDcXFoZ0UxYV9VSmdKbDVYZEk3S19DSllYcXM3anM3TGVuVDZuNDVsQjJ4MlRxaXNOZWlPbFctR1pwS0dpTDhpMU51VDNUeWJoUHpBSWhfRHhBTFVVSXVJUjZtUUYtelg5OFdzWlYyWFhvekdrWDFpOG1Cc1d3SjZYRUdhSXBwN0dKcGY4V1djQ19ScWJUdDh3S0NYSGhzeG84TXZnQTVBS09TWDQ2bkE?oc=5",
+       "source": "Yahoo股市",
+       "published": "2026-12-03 01:26 UTC",
+       "age_hours": 3.9,
+       "ts": 1796261178,
+       "sentiment": 0.0
+      }
+     ],
+     "spark": [
+      2452.78,
+      2462.75,
+      2457.77,
+      2442.81,
+      2402.93,
+      2373.01,
+      2378.0,
+      2380.0,
+      2425.0,
+      2460.0,
+      2480.0,
+      2460.0,
+      2500.0,
+      2475.0,
+      2475.0,
+      2480.0,
+      2510.0,
+      2500.0,
+      2575.0,
+      2585.0,
+      2585.0,
+      2550.0,
+      2540.0,
+      2490.0,
+      2490.0,
+      2440.0,
+      2420.0,
+      2420.0,
+      2405.0,
+      2420.0,
+      2385.0,
+      2385.0,
+      2400.0,
+      2425.0,
+      2415.0,
+      2370.0,
+      2330.0,
+      2295.0,
+      2260.0,
+      2240.0,
+      2135.0,
+      2235.0,
+      2285.0,
+      2395.0,
+      2340.0,
+      2350.0,
+      2215.0,
+      2170.0,
+      2175.0,
+      2100.0,
+      2000.0,
+      2030.0,
+      2230.0,
+      2150.0,
+      2145.0,
+      2180.0,
+      2280.0,
+      2280.0,
+      2310.0,
+      2325.0
+     ],
+     "consolidation": {
+      "adx": 26.1,
+      "days_in_state": 19,
+      "typical_trend_days": 45,
+      "typical_range_days": 14,
+      "state": "下跌趨勢",
+      "kind": "trend",
+      "eta_days": [
+       12,
+       27
+      ],
+      "eta_dates": [
+       "12/21",
+       "01/11"
+      ],
+      "signals": [
+       "ADX 從高點回落，趨勢動能減弱"
+      ],
+      "summary": "下跌趨勢已持續 19 個交易日，預估約 12～27 個交易日後進入盤整",
+      "confidence": "中"
+     }
+    },
+    {
+     "symbol": "0050.TW",
+     "name": "元大台灣50",
+     "price": 99.3,
+     "change_pct": 1.43,
+     "price_twd": null,
+     "ret_5d": 9.97,
+     "ret_20d": -0.55,
+     "rsi14": 52.2,
+     "volatility": 69.0,
+     "sma20": 95.25,
+     "sma50": 104.06,
+     "technical_score": 0.209,
+     "news_score": 0.13,
+     "theme_score": -0.073,
+     "themes": [
+      {
+       "id": "tariff",
+       "name": "關稅與貿易戰",
+       "impact": -0.196
+      },
+      {
+       "id": "geo",
+       "name": "兩岸與地緣政治",
        "impact": -0.18
       },
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.099
+       "impact": 0.108
       }
      ],
-     "score": 0.127,
+     "score": 0.139,
      "rating": "持有觀望",
      "confidence": "中",
      "reasons": [
       "位於 200 日均線之上（長多）",
-      "受壓主題：兩岸與地緣政治（-0.20）",
-      "受壓主題：關稅與貿易戰（-0.18）"
+      "受壓主題：關稅與貿易戰（-0.20）",
+      "受壓主題：兩岸與地緣政治（-0.18）"
      ],
      "news": [
+      {
+       "title": "0050快摸回100元！周冠男曝「6年前歷史價」喊下跌就是買 網點頭：長期耍廢就能贏 - FTNN新聞",
+       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wdnJWNDZQV2hUVWZFTXVRcEJKZUtHNWtKYjFGVENIUnNtdHl5N1JZTTVYcHhBUWtSX0tLSTQyS1lQbzlxN1BGcWtrbw?oc=5",
+       "source": "FTNN新聞",
+       "published": "2026-12-03 04:50 UTC",
+       "age_hours": 0.5,
+       "ts": 1796273400,
+       "sentiment": -0.333
+      },
+      {
+       "title": "009816、0050今年成績差一截 阮慕驊分析曝3原因 - 鏡週刊Mirror Media",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pVDNNa0JrVm9UOFRUMnpjZ3RCaDBia3ZLSmpJdS1MQzI4YzdNZWROaDctYUxyWTF3NWVYUjFLMWtzODZtdkV2OTBNRE1PWUhiZ1RLM1Z1M2VrQU0?oc=5",
+       "source": "鏡週刊Mirror Media",
+       "published": "2026-12-03 03:44 UTC",
+       "age_hours": 1.6,
+       "ts": 1796269440,
+       "sentiment": 0.0
+      },
       {
        "title": "台積電少押17%還多賺？009816贏0050近5個百分點阮慕驊曝2優勢：金額大的人很有感| 張庭維 | 新聞 - 風傳媒",
        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxTjZPX2VMRVpJblRxME16UVhmOGl4MWZKeElJUnU5bUhBdmxsSktibngyWFBMS3dHNy1aRDVCc1I5WVlrNnZUYnlCVmNwdw?oc=5",
        "source": "風傳媒",
        "published": "2026-12-03 03:20 UTC",
-       "age_hours": 1.0,
+       "age_hours": 2.0,
        "ts": 1796268000,
        "sentiment": 0.0
       },
@@ -706,7 +724,7 @@
        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwREV2dUw2RzZCZEc1QlplV3ZuUndHc3Z5OVpRWk5CbnMyRDZ5V3JpNlZ0U0U1RHVsaWN0Ykx5elZpYTdvZkNfMDlkNlNLZXFRVVHSAVBBVV95cUxPODR2VGRldHdjdGI4X0JTNXU5Y2hQNlk4Y2R5R0UxMXBtUWhyZUwweFlwS3BpZ2hjYW1hRUdXSl9PcEtuRXdMZ0IzVVFhTzdrMw?oc=5",
        "source": "ETtoday財經雲",
        "published": "2026-12-03 02:42 UTC",
-       "age_hours": 1.7,
+       "age_hours": 2.6,
        "ts": 1796265720,
        "sentiment": 0.0
       },
@@ -715,27 +733,9 @@
        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zejJUVnowUHYyTFFWMm5XWG03RTEtU2ZQbnBLOEp5bHJLMDg3NEhUTzdmWWZaUUt5OHV4RVNwb1hGNlVUQ1hoMG1iV3daWnhQMEZiNklxVkPSAVhBVV95cUxPc3oyVFZ6MFB2MkxRVjJuV1htN0UxLVNmUG5wSzhKeWxySzA4NzRIVE83ZllmWlFLeTh1eEVTcG9YRjZVVENYaDBtYld3Wlp4UDBGYjZJcVZD?oc=5",
        "source": "UDN",
        "published": "2026-12-03 01:30 UTC",
-       "age_hours": 2.8,
+       "age_hours": 3.8,
        "ts": 1796261449,
        "sentiment": 0.833
-      },
-      {
-       "title": "個股賣飛秒漲停！他轉抱0050超後悔想追回 過來人回1句點醒 - 三立新聞",
-       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hVTdab0hiWml1MHNIREtYTVZWWV9lX2lHTDVLXzVRQl91WDdzOWtOSm10eXFDZmo5X2tzZGc1blY1UXpPeF92QTRiVQ?oc=5",
-       "source": "三立新聞",
-       "published": "2026-12-03 01:12 UTC",
-       "age_hours": 3.1,
-       "ts": 1796260354,
-       "sentiment": 0.667
-      },
-      {
-       "title": "他轉抱0050因1事後悔 過來人回這句點醒 - 鏡週刊Mirror Media",
-       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZHBOcmdLTVBtN1Nyczd2Rm9rRGk5bU1jYXBrZzQzVlRxOHlsNUZSZ014N1FhSHI2WkFQOXRVTzg5SmwyYy1WYVV3ejdPNnBvaWptZVYzXy11THNW?oc=5",
-       "source": "鏡週刊Mirror Media",
-       "published": "2026-12-03 01:10 UTC",
-       "age_hours": 3.2,
-       "ts": 1796260200,
-       "sentiment": 0.0
       }
      ],
      "spark": [
@@ -798,7 +798,7 @@
       92.4,
       96.9,
       97.9,
-      98.9
+      99.3
      ],
      "consolidation": {
       "adx": 33.4,
@@ -836,9 +836,9 @@
      "sma50": 156.13,
      "technical_score": -0.031,
      "news_score": -0.055,
-     "theme_score": -0.098,
+     "theme_score": -0.082,
      "themes": [],
-     "score": -0.026,
+     "score": -0.007,
      "rating": "持有觀望",
      "confidence": "低",
      "reasons": [
@@ -850,7 +850,7 @@
        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM241Y0w3YTl0YVVzZHlGSzlHbjBsWURSYkprQzcxLUFNX2pwNXhmajc5QU5Id3lwbF92NnJSTlNjYTNCYW1LY3RHclN1NC0tZzhYWWJ2X2xvNGh2MlpCWGpGNDVEdG5QaGpJejhQamJ2VWRXbnlTM2hMZG9yM3N5VEQ3bDB0SldtSUV3WXBMZTRFUQ?oc=5",
        "source": "台視全球資訊網",
        "published": "2026-12-03 03:16 UTC",
-       "age_hours": 1.1,
+       "age_hours": 2.0,
        "ts": 1796267796,
        "sentiment": 0.0
       },
@@ -859,7 +859,7 @@
        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GbjdVUnl0QjFlZjFEMzlXZEkxcUZULVYxVU1WZmxsRlhEYms2czJnSEszWGdoOXlMUU1qMFd5Vkxld1luUkRvMXRaYndRVW5fVmdPVE1rVE4?oc=5",
        "source": "CMoney",
        "published": "2026-12-02 18:49 UTC",
-       "age_hours": 9.5,
+       "age_hours": 10.5,
        "ts": 1796237366,
        "sentiment": 0.0
       },
@@ -868,7 +868,7 @@
        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uX1dBODdhb3JFRGlaZWRlRFlETmxyZ1Y4SzVZY2pXSE9UZ2VLUU51ekUxS2Y0V0FsdWdKUWphUmpEY2NEa1YzMEloVUUtUC0wT1VZY09GQ2U?oc=5",
        "source": "CMoney",
        "published": "2026-12-02 03:57 UTC",
-       "age_hours": 24.4,
+       "age_hours": 25.4,
        "ts": 1796183842,
        "sentiment": 0.0
       },
@@ -877,7 +877,7 @@
        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5blVfYmNPSDdURnhPR0xmOS1iWkJ4cnc0MmdxMVFVeEFWeGdXemdiRTdIY3c1X0p0RkpfUHlEcmRXYWVwb0wxZDRSRFlDZw?oc=5",
        "source": "iThome",
        "published": "2026-12-02 02:31 UTC",
-       "age_hours": 25.8,
+       "age_hours": 26.8,
        "ts": 1796178671,
        "sentiment": 0.0
       },
@@ -886,7 +886,7 @@
        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aMXV2RlZ6U0l1enpweG50Q3c3SkkxTUZSWjQ3RkNvai1PMzI2d2xBUGR3aVkxZDdTZXdJU3JNYUQ5RFBUSFA0SGpva1hnV3dkSHV1Z3ExaWZoYXdTa1VlN04yRVd6dw?oc=5",
        "source": "民視財經網",
        "published": "2026-12-02 00:55 UTC",
-       "age_hours": 27.4,
+       "age_hours": 28.4,
        "ts": 1796172950,
        "sentiment": -0.5
       }
@@ -978,68 +978,77 @@
     {
      "symbol": "2317.TW",
      "name": "鴻海",
-     "price": 226.0,
-     "change_pct": 0.89,
+     "price": 228.0,
+     "change_pct": 1.79,
      "price_twd": null,
-     "ret_5d": 4.39,
-     "ret_20d": -3.83,
-     "rsi14": 48.5,
-     "volatility": 72.6,
-     "sma20": 224.78,
-     "sma50": 238.38,
-     "technical_score": -0.197,
-     "news_score": 0.135,
-     "theme_score": -0.088,
+     "ret_5d": 5.31,
+     "ret_20d": -2.98,
+     "rsi14": 49.7,
+     "volatility": 72.8,
+     "sma20": 224.88,
+     "sma50": 238.42,
+     "technical_score": -0.18,
+     "news_score": 0.148,
+     "theme_score": -0.084,
      "themes": [
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
-       "impact": -0.36
+       "impact": -0.392
       },
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.158
+       "impact": 0.173
       },
       {
        "id": "geo",
        "name": "兩岸與地緣政治",
-       "impact": -0.119
+       "impact": -0.108
       }
      ],
-     "score": -0.061,
+     "score": -0.033,
      "rating": "持有觀望",
      "confidence": "低",
      "reasons": [
       "位於 200 日均線之下（長空）",
-      "受壓主題：關稅與貿易戰（-0.36）",
-      "受惠主題：AI 伺服器與算力（+0.16）"
+      "受壓主題：關稅與貿易戰（-0.39）",
+      "受惠主題：AI 伺服器與算力（+0.17）"
      ],
      "news": [
+      {
+       "title": "鴻海發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金 - iThome",
+       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZUGZhZC1ac0JpQWt3cURNOF9fdmszNkRjVF9UbDVWcHZxTjFtVmloRml3VEdVTzJxdnBBSGlrUXdvM1JLd3dTNnFKZW1MZw?oc=5",
+       "source": "iThome",
+       "published": "2026-12-03 04:52 UTC",
+       "age_hours": 0.4,
+       "ts": 1796273550,
+       "sentiment": 0.0
+      },
+      {
+       "title": "【即時新聞】鴻海證實部分資訊系統遭駭客攻擊，營運維持正常且財務業務未受影響 - CMoney投資網誌",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRkpRbGN6b1VLVUIxQTBXYWZNNUM0eGdwQ3dQSTluLXI2M0ZvNzdSVkh6U3FrcmU3eHBQb191UUthZExBMjdNd2NqSmt2c25XQUFlSldEblVQWUFrZm9pSG5NVWJ5QVotVE1tTnR5ZWhybUlmcWJUSHhzVjBvenB5QmhPLXlReXJVaGFiWVAwaEs?oc=5",
+       "source": "CMoney投資網誌",
+       "published": "2026-12-03 04:55 UTC",
+       "age_hours": 0.4,
+       "ts": 1796273700,
+       "sentiment": 0.0
+      },
       {
        "title": "鴻海、王品爆駭資安股撿到槍　8檔亮燈漲停 - ETtoday財經雲",
        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01RGhHU0VJbjNjc1VYSXk2ci1ZdjV2M2RpRlR1b29zZ2lvOXYwRUZlQlE2aTZSc244aUQ1anZDWDF0X2g4N0ZoamtBWkxSdUU3MnfSAVBBVV95cUxOckpwRV9FWlJ2NUFWYW5qbTkyMjBqNW1TdWxWcWJybTlTUEp5TG5NUVg4ZXVjRnJxaHdGSnNhNmpaZXdpZ3hYRDQ2bV9heHd6YQ?oc=5",
        "source": "ETtoday財經雲",
        "published": "2026-12-03 03:13 UTC",
-       "age_hours": 1.1,
+       "age_hours": 2.1,
        "ts": 1796267580,
        "sentiment": 0.667
-      },
-      {
-       "title": "2317 鴻海 - 鵝鵝跟大家已經回不到過去了! - 股市爆料同學會 - CMoney",
-       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03R2p0bDFFS2h3VlQtdmk5LUlQdHJaQlhoWFlXR2Fva0pwNC1jbzBYUFZheEZ1T1NpY05iVkV1OTNiYWNLY0NyeHpfRHA4dFBQNk84TzdoZTQ?oc=5",
-       "source": "CMoney",
-       "published": "2026-12-03 01:12 UTC",
-       "age_hours": 3.1,
-       "ts": 1796260377,
-       "sentiment": 0.0
       },
       {
        "title": "2317 鴻海 - 輝達太空超級電腦股三檔- 股市爆料同學會 - CMoney",
        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LZWdYdm0zSnhDaVByZHA3UHZUeW1ib3RLdTJSSzFISHBFTW5Bc2tFNEhRcFA2d0R4NjIxWHFYRnBoTG9MSXhic2VnTkMyOEdNdGdRSHZBM3g?oc=5",
        "source": "CMoney",
        "published": "2026-12-02 21:56 UTC",
-       "age_hours": 6.4,
+       "age_hours": 7.4,
        "ts": 1796248577,
        "sentiment": 0.0
       },
@@ -1048,18 +1057,9 @@
        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TeDU1b0FIY055LUprVFpfZ3Z2WmpyeEZtSlliMXloNzlBeUdVM2VpaU8wNnZqb3NQWlVsNXhDX0lmS1dYLVpraXVVRU55M3V5NzZVU0l4M2I?oc=5",
        "source": "CMoney",
        "published": "2026-12-02 20:09 UTC",
-       "age_hours": 8.2,
+       "age_hours": 9.2,
        "ts": 1796242190,
        "sentiment": 0.0
-      },
-      {
-       "title": "【即時新聞】鴻海有望成SpaceX獨家組裝夥伴，大摩看好給優於大盤評等與310元目標價！ - CMoney投資網誌",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWG13NHhLTEZhWXA5b2xhSnFwNmxBMngxdjVwZDRiRHJUWEd4eGd5YUhoc0IwUElkVkRUN0UxbnhaXzVraHZ3WFE2WmpuZFhWRFhaZEVBdTFDRjFtbFNnUXVEb2NkOXJGRmJ1ZVRiR2FleTZxZ1EwMk5EcTNya2gwUHpOMTdialdmY21nTXRPcVE?oc=5",
-       "source": "CMoney投資網誌",
-       "published": "2026-12-02 14:55 UTC",
-       "age_hours": 13.4,
-       "ts": 1796223323,
-       "sentiment": 0.5
       }
      ],
      "spark": [
@@ -1122,7 +1122,7 @@
       227.5,
       226.5,
       224.0,
-      226.0
+      228.0
      ],
      "consolidation": {
       "adx": 18.0,
@@ -1149,42 +1149,42 @@
     {
      "symbol": "2382.TW",
      "name": "廣達",
-     "price": 279.0,
-     "change_pct": 2.01,
+     "price": 280.0,
+     "change_pct": 2.38,
      "price_twd": null,
-     "ret_5d": -0.71,
-     "ret_20d": -7.0,
-     "rsi14": 46.7,
-     "volatility": 65.1,
-     "sma20": 275.55,
-     "sma50": 305.56,
-     "technical_score": -0.26,
+     "ret_5d": -0.36,
+     "ret_20d": -6.67,
+     "rsi14": 47.2,
+     "volatility": 65.3,
+     "sma20": 275.6,
+     "sma50": 305.58,
+     "technical_score": -0.253,
      "news_score": 0.077,
-     "theme_score": -0.087,
+     "theme_score": -0.086,
      "themes": [
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
-       "impact": -0.288
+       "impact": -0.314
       },
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.198
+       "impact": 0.216
       },
       {
        "id": "geo",
        "name": "兩岸與地緣政治",
-       "impact": -0.119
+       "impact": -0.108
       }
      ],
-     "score": -0.101,
+     "score": -0.081,
      "rating": "持有觀望",
      "confidence": "低",
      "reasons": [
       "位於 200 日均線之下（長空）",
-      "受壓主題：關稅與貿易戰（-0.29）",
-      "受惠主題：AI 伺服器與算力（+0.20）"
+      "受壓主題：關稅與貿易戰（-0.31）",
+      "受惠主題：AI 伺服器與算力（+0.22）"
      ],
      "news": [
       {
@@ -1192,7 +1192,7 @@
        "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxONTZfdkVGQ0lMQmp6cEN5ZDhKT3dLQ29qamlKVmRGQjlGc0pWMTFXdmtYbHJzWTZEYzFoWm9CR0laM1M2Z2ZwY0U0M3VjSmlOcm4wQUtvb3BqRVU5a3pMZXIwblNjd0VSeXo4cl9fcEUyXzEyNG9LcVd0TWg3WFcwZG14bGxIY2MtSGk5ZW9CSFFDYXFlM3Y0MFU3LUZJdnZxNDl0QmNzVVF3WWR5bG83YUlzbGRFaDhtZ3QtaUtlVTVhXzU3U3NEQVk1Q2dWaU9TTFFXZmltaF9jRWlWUWY4a2tPZ3JJRGE3eWd2Y05kcWJiYU9RSmhJV2lta1hXZmcweXZVSTZmalF5OFI1WjZVa1ZwaUdRM0szVGNzOExhNDlwNlREWTIwUzdnSkZKd250TzM3Z2VIT1pObzlLX1JNMTBjbmxFMFRrT1lHUHA4azlRQmpfQTVyRlFVc3hkMlQwX1lGcnowOEU4bFR4c2dJZFd3a2poLVpWYkR3NHdkT3RXRUpxRGRSMWpkdEJHcFhtNWN6U2NhTng1TEd2Tm1YRUNTX093RFNUMUg0UzRkeU5SajFucmN5UDZWbFhPQWQwenJmd0NKOA?oc=5",
        "source": "Yahoo股市",
        "published": "2026-12-03 01:59 UTC",
-       "age_hours": 2.4,
+       "age_hours": 3.3,
        "ts": 1796263144,
        "sentiment": 0.0
       },
@@ -1201,7 +1201,7 @@
        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51Zjl3c2FFUkNUUDhnSUZDYXhfYmFtZmFYOUtLclNVaWlVQ3h1VVdmWnlhaFQxalFqQldEYUthSHpCQ1Q4eGVMdTZqbjhIcWhHTktwUmZ2UjM?oc=5",
        "source": "CMoney",
        "published": "2026-12-03 01:15 UTC",
-       "age_hours": 3.1,
+       "age_hours": 4.1,
        "ts": 1796260505,
        "sentiment": 0.0
       },
@@ -1210,7 +1210,7 @@
        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93YXZTaW9GbUt4eGxMZTEzUXNGeTVKUEhoQjA1SmpjXzFLUVdSMjdHSzVieDVxd1N4TVc3UFJWTk9pTUlpaXQ0RlRhdWFhTjRIbjVKT0Jn0gFWQVVfeXFMT3dhdlNpb0ZtS3h4bExlMTNRc0Z5NUpQSGhCMDVKamNfMUtRV1IyN0dLNWJ4NXF3U3hNVzdQUlZOT2lNSWlpdDRGVGF1YWFONEhuNUpPQmc?oc=5",
        "source": "udn",
        "published": "2026-12-02 17:57 UTC",
-       "age_hours": 10.4,
+       "age_hours": 11.4,
        "ts": 1796234259,
        "sentiment": 0.0
       },
@@ -1219,7 +1219,7 @@
        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OT2cwSlMtbGE3MnVQaXhUMDViRlN3Q0JTMVNPQTk4V3JmeGdVUjdzZnEtR0YyZG5QTXlnUkpKWnhuUEJva0ZzOFBlV29GMFFtZE9NWXRCQzY?oc=5",
        "source": "CMoney",
        "published": "2026-12-02 10:33 UTC",
-       "age_hours": 17.8,
+       "age_hours": 18.8,
        "ts": 1796207592,
        "sentiment": 0.0
       },
@@ -1228,7 +1228,7 @@
        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51SnlxMGZMaTlCcTRISk5VUV9VTTJJYVNTTm05OEVzU0lYRnJFMFhXT3Zxc0VIQ2RfNU93dzN2dDdSb3RPaXI4eWZpMDhzd0g1LXF2WTgwZjhIRkxCczhTSWkwWFJmUWVQeEE?oc=5",
        "source": "旺得富理財網",
        "published": "2026-12-02 04:53 UTC",
-       "age_hours": 23.5,
+       "age_hours": 24.4,
        "ts": 1796187197,
        "sentiment": 0.0
       }
@@ -1293,7 +1293,7 @@
       277.5,
       276.5,
       273.5,
-      279.0
+      280.0
      ],
      "consolidation": {
       "adx": 30.1,
@@ -1320,39 +1320,39 @@
     {
      "symbol": "2881.TW",
      "name": "富邦金",
-     "price": 136.5,
-     "change_pct": -1.09,
+     "price": 137.5,
+     "change_pct": -0.36,
      "price_twd": null,
-     "ret_5d": -1.44,
-     "ret_20d": -12.22,
-     "rsi14": 40.4,
+     "ret_5d": -0.72,
+     "ret_20d": -11.58,
+     "rsi14": 41.2,
      "volatility": 68.4,
-     "sma20": 145.57,
-     "sma50": 151.99,
+     "sma20": 145.62,
+     "sma50": 152.01,
      "technical_score": -0.4,
-     "news_score": 0.017,
-     "theme_score": 0.047,
+     "news_score": -0.087,
+     "theme_score": 0.051,
      "themes": [
       {
        "id": "fin",
        "name": "金融與壽險",
-       "impact": 0.2
+       "impact": 0.201
       },
       {
        "id": "geo",
        "name": "兩岸與地緣政治",
-       "impact": -0.119
+       "impact": -0.108
       }
      ],
-     "score": -0.156,
+     "score": -0.159,
      "rating": "減碼",
      "confidence": "低",
      "reasons": [
       "股價跌破 20/50 日均線，空頭排列",
       "位於 200 日均線之上（長多）",
-      "近 20 日下跌 12.2%",
+      "近 20 日下跌 11.6%",
       "受惠主題：金融與壽險（+0.20）",
-      "受壓主題：兩岸與地緣政治（-0.12）"
+      "受壓主題：兩岸與地緣政治（-0.11）"
      ],
      "news": [
       {
@@ -1360,7 +1360,7 @@
        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1VDX1dmZnYzX0R5N0QxYmZ4WVlPVjA2NVRqc2d0LWJaRXVmNjg4WWpUcHg4anZPMjAxMjFuVlZiZVRDaVR5djVwZVIzRWNYc294bGZwTkszNG5wbWZoaV9nMXh1OUFJZFNOV2V4bjBFWTczYTYzNGFUUGhGUjZZV2ltRmlPRVpSNmVzdGVFSUk?oc=5",
        "source": "CMoney投資網誌",
        "published": "2026-12-03 03:36 UTC",
-       "age_hours": 0.8,
+       "age_hours": 1.7,
        "ts": 1796268966,
        "sentiment": 0.0
       },
@@ -1369,7 +1369,7 @@
        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IUUw3UGJvdC1sZ1RWWk9CZU1NdGVocm1GZnZyRDdEME1nUzN3alNpSFUybkNEUEZ4eEdILWtrSEhpWGZ3dTdXRXdWS0Y4V0x4UElvWDRLS3VrMWZFSnNwS09IbjRsQQ?oc=5",
        "source": "口袋證券",
        "published": "2026-12-03 03:25 UTC",
-       "age_hours": 0.9,
+       "age_hours": 1.9,
        "ts": 1796268325,
        "sentiment": 0.0
       },
@@ -1378,7 +1378,7 @@
        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2TGFtanI4U2JmVG1IYUtnU0N0RDlsREs1cUkyczcxaEVpdEJiZ3ctdWFQSi1UUURrdm43NjZuWXVxSlJZWWlaTW96RkFiMDFPcEdia2d5RVU?oc=5",
        "source": "CMoney",
        "published": "2026-12-03 03:02 UTC",
-       "age_hours": 1.3,
+       "age_hours": 2.3,
        "ts": 1796266933,
        "sentiment": 0.0
       },
@@ -1387,7 +1387,7 @@
        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTRSSGhxdEdPdmdhckRudUxjcmlzTm5scEFyRU5xWTdNek54R1dRbzNrekJnQktkelhycUZRaTBBQTR1WEJTMUVSY2NBNGxfSnhBMmhHekFub3RLMkJKRHdiZmNMNGRmUGNjXzRxUUhSRkZIWm1IU09YQS1VcEtsLUsxa1RkZEtDd01MelRNMG4?oc=5",
        "source": "CMoney投資網誌",
        "published": "2026-12-03 02:41 UTC",
-       "age_hours": 1.7,
+       "age_hours": 2.6,
        "ts": 1796265677,
        "sentiment": 0.0
       },
@@ -1396,7 +1396,7 @@
        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVDF5SHVIYzZhdVkxSDAyZF9sbjd3TTBuTlhqbGhyU2lmMmRIeklVR3AwN2VCQTFjLXpYZV83NHAxbVhkRmFIbktLazdObHZiZGfSAVBBVV95cUxNRGpWaVFiTDhoYlFtcDE0MG9lSkZpN1BQd25ybEdKUHBIaWUxY0xEWDdyWWZSR092VFdUUFRrbEpjcDZvdmNYR3RNdHhDXzVvZw?oc=5",
        "source": "ETtoday財經雲",
        "published": "2026-12-03 01:58 UTC",
-       "age_hours": 2.4,
+       "age_hours": 3.3,
        "ts": 1796263080,
        "sentiment": 0.0
       }
@@ -1461,7 +1461,7 @@
       141.0,
       140.5,
       138.0,
-      136.5
+      137.5
      ],
      "consolidation": {
       "adx": 29.0,
@@ -1490,7 +1490,7 @@
     {
      "id": "tariff",
      "name": "關稅與貿易戰",
-     "signal": -0.36,
+     "signal": -0.392,
      "heat": 1.0,
      "stocks": [
       {
@@ -1526,9 +1526,47 @@
      ]
     },
     {
+     "id": "ai",
+     "name": "AI 伺服器與算力",
+     "signal": 0.216,
+     "heat": 1.0,
+     "stocks": [
+      {
+       "symbol": "2382.TW",
+       "name": "廣達",
+       "exposure": 1.0
+      },
+      {
+       "symbol": "2330.TW",
+       "name": "台積電",
+       "exposure": 0.9
+      },
+      {
+       "symbol": "2317.TW",
+       "name": "鴻海",
+       "exposure": 0.8
+      },
+      {
+       "symbol": "2308.TW",
+       "name": "台達電",
+       "exposure": 0.7
+      },
+      {
+       "symbol": "0050.TW",
+       "name": "元大台灣50",
+       "exposure": 0.5
+      },
+      {
+       "symbol": "2454.TW",
+       "name": "聯發科",
+       "exposure": 0.4
+      }
+     ]
+    },
+    {
      "id": "fin",
      "name": "金融與壽險",
-     "signal": 0.2,
+     "signal": 0.201,
      "heat": 1.0,
      "stocks": [
       {
@@ -1546,7 +1584,7 @@
     {
      "id": "geo",
      "name": "兩岸與地緣政治",
-     "signal": -0.199,
+     "signal": -0.18,
      "heat": 1.0,
      "stocks": [
       {
@@ -1592,65 +1630,32 @@
      ]
     },
     {
-     "id": "ai",
-     "name": "AI 伺服器與算力",
-     "signal": 0.198,
+     "id": "iphone",
+     "name": "iPhone 與消費電子",
+     "signal": 0.018,
      "heat": 1.0,
      "stocks": [
       {
-       "symbol": "2382.TW",
-       "name": "廣達",
-       "exposure": 1.0
+       "symbol": "2317.TW",
+       "name": "鴻海",
+       "exposure": 0.9
       },
       {
        "symbol": "2330.TW",
        "name": "台積電",
-       "exposure": 0.9
-      },
-      {
-       "symbol": "2317.TW",
-       "name": "鴻海",
-       "exposure": 0.8
-      },
-      {
-       "symbol": "2308.TW",
-       "name": "台達電",
-       "exposure": 0.7
-      },
-      {
-       "symbol": "0050.TW",
-       "name": "元大台灣50",
-       "exposure": 0.5
+       "exposure": 0.3
       },
       {
        "symbol": "2454.TW",
        "name": "聯發科",
-       "exposure": 0.4
-      }
-     ]
-    },
-    {
-     "id": "ev",
-     "name": "電動車",
-     "signal": -0.05,
-     "heat": 1.0,
-     "stocks": [
-      {
-       "symbol": "2308.TW",
-       "name": "台達電",
-       "exposure": 0.7
-      },
-      {
-       "symbol": "2317.TW",
-       "name": "鴻海",
-       "exposure": 0.4
+       "exposure": 0.3
       }
      ]
     },
     {
      "id": "rates",
      "name": "利率與央行政策",
-     "signal": -0.031,
+     "signal": -0.016,
      "heat": 1.0,
      "stocks": [
       {
@@ -1676,32 +1681,9 @@
      ]
     },
     {
-     "id": "iphone",
-     "name": "iPhone 與消費電子",
-     "signal": 0.019,
-     "heat": 1.0,
-     "stocks": [
-      {
-       "symbol": "2317.TW",
-       "name": "鴻海",
-       "exposure": 0.9
-      },
-      {
-       "symbol": "2330.TW",
-       "name": "台積電",
-       "exposure": 0.3
-      },
-      {
-       "symbol": "2454.TW",
-       "name": "聯發科",
-       "exposure": 0.3
-      }
-     ]
-    },
-    {
      "id": "semi",
      "name": "半導體景氣",
-     "signal": 0.009,
+     "signal": -0.006,
      "heat": 1.0,
      "stocks": [
       {
@@ -1723,6 +1705,24 @@
        "symbol": "2308.TW",
        "name": "台達電",
        "exposure": 0.3
+      }
+     ]
+    },
+    {
+     "id": "ev",
+     "name": "電動車",
+     "signal": 0.005,
+     "heat": 1.0,
+     "stocks": [
+      {
+       "symbol": "2308.TW",
+       "name": "台達電",
+       "exposure": 0.7
+      },
+      {
+       "symbol": "2317.TW",
+       "name": "鴻海",
+       "exposure": 0.4
       }
      ]
     }
@@ -1748,16 +1748,61 @@
      "位於 200 日均線之上（長多）"
     ]
    },
-   "macro_sentiment": -0.018,
-   "market_score": 0.014,
+   "macro_sentiment": 0.006,
+   "market_score": 0.024,
    "market_view": "中性：維持現有部位",
    "headlines": [
+    {
+     "title": "Wall Street Economists Call Peak for AI, With Smaller Boost for 2027 - Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTUNpTndFWmw1WlVna0hneWstcHB0d1AwY2lhQjhRY1VPZklkczFSZHNCbWltYWxhZWl2UkhJUng5Q3BHbWg2WHM5eGJ2WE51bFl4bDV0Q0JCUGtPaENvUkVJVUktQ2VpWV9xZ0VPMW9JaUtlLTg3WWtMVEpFYUxOTFBfYzNaTXR5SzJYUjJNNnJvZXZmZWVMMDhMQjc2M2FLcTNkSkhKMkNMa3NMQl85YzUzUEl1dWhaSjU4emVn?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-03 04:32 UTC",
+     "age_hours": 0.8,
+     "ts": 1796272332,
+     "sentiment": 0.333
+    },
+    {
+     "title": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-03 04:02 UTC",
+     "age_hours": 1.3,
+     "ts": 1796270520,
+     "sentiment": 0.833
+    },
+    {
+     "title": "Wall Street's 'Fear Gauge' Just Did Something It's Only Done 2 Other Times Since 1990. Here's What History Says Comes Next. - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1ZpblFYWjZ4RFlfYU1yS3dCOWFYX3lseHRuTWRXSHRuTDdPTW5nSVNRcFlsc1NiQzRWSnFnVnVJb0dxc3FOWWZGRUFxODJhN0RyYW1raUxBTTMzS0gwV2tFS1dHQUthNk00YWhMUDZMbU1JYjJ3ZHZ5dG5IS0JVU1FlNDdwWTN2YjdsbUZUYWlzakktaTRDMl9Yb2hEdFVjMXN5MTNYX0hhRnZfcTMxZmlvRW4wY3Bmdmc?oc=5",
+     "source": "Nasdaq",
+     "published": "2026-12-03 03:14 UTC",
+     "age_hours": 2.1,
+     "ts": 1796267640,
+     "sentiment": 0.0
+    },
+    {
+     "title": "Inside the Luxury Senior Community Where Everyone Lives Like Royals - WSJ",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91TmtrUXNVYTQ0X1BpSy1tVThNam9RbkxlNThiY2M5UVY5QWZ5VmszSUdaUE1MQ0xENjVMLUx2ZGxsc0ZXVWpEb2t5R2pkWlZLTFRxN1NtUDUwTUJ1SVlyYWtHZ05IQks4cmJpUVhB?oc=5",
+     "source": "WSJ",
+     "published": "2026-12-03 02:47 UTC",
+     "age_hours": 2.5,
+     "ts": 1796266046,
+     "sentiment": 0.0
+    },
+    {
+     "title": "Rubio Sounded Alarms on Nvidia, but Trump and Huang Persisted - WSJ",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHFZTWpGSktsNlhzdy0zNG1YT2Z6WU1WcFFpcWQ1SG1JM3hNVUdfa2RhdDFMcEZpVzBvNm5HQnpRRGRWUk9DS1M0Uk1ua1Q0ODNqTFBIblNHb1FCdlFHWlRBV1hhdXNZN015QlppRUNHSEhTM1VNQWYtZVpQcXU1WjM0dnN3ZmUxSXp2SDUxS0oweEMyMC1WZ1I3ZUI3V25sd0ZGc1RURHE?oc=5",
+     "source": "WSJ",
+     "published": "2026-12-03 02:48 UTC",
+     "age_hours": 2.5,
+     "ts": 1796266107,
+     "sentiment": 0.0
+    },
     {
      "title": "Vietnam Trade Surges With US Talks in Balance; Inflation Slows - Bloomberg.com",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQnFIeTZ3SnJmUWV6ZXVIbFppVi02V2JxaDJGbkJJTl9rZEI1RDdiMVlPN3lYS2hFMzRNRG1hRFNib0ZpVUJSTDNqbjRmdTUyZ1RtN2RYNXZRajIxdjN3SFhmdkY3SWxxS1A5OGh2azhvUS1hY043eGdRWW40NlI5WTlKYVFrckRKOHpCa3RjbDNHRzNTSUF6cmR2OFJvSFkzTTNFNGFNZ3duaGNhZ0FqYjJ0MmdHRmQwdTY0VWt3eGpsVnc4cFg1M1N3?oc=5",
      "source": "Bloomberg.com",
      "published": "2026-12-03 02:41 UTC",
-     "age_hours": 1.7,
+     "age_hours": 2.6,
      "ts": 1796265660,
      "sentiment": -0.167
     },
@@ -1766,17 +1811,8 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTGthY1d5X0dCblFuSlhaUDRsTWFFRkZvazNCd0FsLXBYaXBNenhFb0l6UERVNzROU0xkdnd1bHcycDYyR3ptY0Y4WDlVZEtUZDhSZGVxd0xKd0pac0pQTFM5ZVRIcENDR2Nhd1ZnVHowQmZxYlhtZFhVaXJiVFpBSV9QNHQ5WG51YWY4WnZscnQ0SnhyaWc?oc=5",
      "source": "American Banker",
      "published": "2026-12-03 02:19 UTC",
-     "age_hours": 2.0,
+     "age_hours": 3.0,
      "ts": 1796264387,
-     "sentiment": 0.0
-    },
-    {
-     "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater - WSJ",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGl5OUZtUUp6NzdlNjQwUWt2bVAtVFJVdGdYNTVfNFdoeHVGXzRiXzZIVTZheERsZkY3YlpmSTVyTlBWak1MbnhZT3duZ3NsQ3pkQ0MxbWlaTTR3S0Z4LUtQdW5ZTVZta0tXSlQzbnU1MWE4QmMtSjBEWVZPUFhkRjdoTndBem41UjhPWmlOVkd6U2JEWVl1VlBaek1mQnc?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-03 01:31 UTC",
-     "age_hours": 2.8,
-     "ts": 1796261478,
      "sentiment": 0.0
     },
     {
@@ -1784,7 +1820,7 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FeVRSRjVGOWFwSjFjVkJpRjJlZDVUYmYwSGk3UHltLTNCS0luLWpBOXh6MVdoTF9wSVl4b3lrMFBFV1pIU29pVkRCbXFVQTNQQzVXVlVkNlRDX0R6ajIwWEJTWlpzdFVNSG4tSlBB?oc=5",
      "source": "Crypto Briefing",
      "published": "2026-12-03 01:24 UTC",
-     "age_hours": 2.9,
+     "age_hours": 3.9,
      "ts": 1796261082,
      "sentiment": -0.667
     },
@@ -1793,17 +1829,17 @@
      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMXRuN1BYNEloS3NEUTFmdUtYSTNyV1pYaC1Qc2RpZWxSU1FGY0pxaU9vQjZod21hN1pSZ3N6cC13dFZfRU5zYXdUajdsR0p1U3lwbFZFOUNwT21MUnUydzhqaFJ2NEJ6ZUJIaUJJb2ZyZlhKTHJpX2tfZDJ3M19zWWZBSjRXOTFpUzVWWUI5azEyNHdFUHcyX0dacjZtaHg3VkV6M0xBalpUd1RDajl2cFFlSmp1VjAzUHVrMmR6VnhFSWhpeGdMNHZUVVItTU5yeGh6a2NaUWYyazc5Vmc5Y2N2YThEX2hyRHBscjJncGR4UHA4NUhyVkhsQVpGbk5pbEZoaDdpVQ?oc=5",
      "source": "PinalCentral.com",
      "published": "2026-12-03 01:15 UTC",
-     "age_hours": 3.1,
+     "age_hours": 4.1,
      "ts": 1796260531,
      "sentiment": 0.0
     },
     {
-     "title": "2027 economic and market outlook - Fidelity Investments",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-     "source": "Fidelity Investments",
-     "published": "2026-12-03 00:55 UTC",
-     "age_hours": 3.4,
-     "ts": 1796259302,
+     "title": "Exclusive | Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future - WSJ",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUNjRkMxV0NralowaHJSYTVWaTBacG5xTldlajQ2emJmX3pac1UxUkpRRURpcUUwaktJeG5NM1R1a0xDS3ZBZGtOUERTWVZ6bDFEMWxWOXI2N1d5dFVLRTBmZDZQNTNqZ1hUX2xSOWlrR2xpMEhYNTIwV3BLcEFRZWxmODhLRWwzdlBaMXdRZzlNNVpoa2xkX29mclBoVnN6aGU2d0JQNFY0QQ?oc=5",
+     "source": "WSJ",
+     "published": "2026-12-03 00:48 UTC",
+     "age_hours": 4.5,
+     "ts": 1796258880,
      "sentiment": 0.0
     },
     {
@@ -1811,53 +1847,17 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORk1VZWxXbXdQeFBpY0xRbldMMU9HTW9ZdTJzbk0xX0xvYUp4a1lPNHU2RDZBTmlEdjB0eWZoSnVDcE1MRndGRUlUd0trWnpzaE40QkxxcVgtMFNraUJuQmxaaXJlYnRBcENhcjNBaGFWbHY4UTYwOEQwblBCRmE1ZHlaZ3J4dw?oc=5",
      "source": "Northeastern Global News",
      "published": "2026-12-03 00:33 UTC",
-     "age_hours": 3.8,
+     "age_hours": 4.8,
      "ts": 1796258013,
      "sentiment": 0.0
     },
     {
-     "title": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska - WTOP News",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTBXNXZPWGoxLWpaaG9Ha091WXhnVlNQcjdKYVJKZy1iVUZZV3Z6LXVzTmJ6UGp4MTZybFMweGF2VWp5OV8wZ2hTVVJyMGtDejFVNTZIRlB6eE96Tk9Ya2RIcElKU1RnVnlxZzhwTU9LblFHV1Y3bjZMLVVTQjhsUGFLM0JMOGl0NzRCd0ltZTRqMXJUYmpGQ0ZUMWk5LVJOUzEtcngwMlVOMlhGTnJ2aER2WDJ6UQ?oc=5",
-     "source": "WTOP News",
-     "published": "2026-12-02 23:58 UTC",
-     "age_hours": 4.4,
-     "ts": 1796255899,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - yoursun.com",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQU0tGbTZEV0h5eC1fcUxzQmt3NFZlN1R6UElmWDRpekJrODZKblRVTTVJSEFMS2g4d3ZMeklPOTY2VVBJSVBVeF9zamcyRmxJclVQU2Y5N09NRjN3T1lmOFNZaHprbHVfYk80dWNaTm1HOUZFZlVGRlBHTVlzbEJwNWFvaU9JRm9rRGVUU0tlNHJURGg2c0pvN1ZYRmdFbHBWREhzSEZBcHVwZkF4eWFLeV9VVjhuNjJPTjdCUUM2M3FzRUJBejRNMDJuU2h6MzdabVRzWlRObXZZbFhSb3B5VF81dUF0UE9IMEMwSEVfSU5ncjItRWc?oc=5",
-     "source": "yoursun.com",
-     "published": "2026-12-02 21:49 UTC",
-     "age_hours": 6.5,
-     "ts": 1796248140,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check - AP News",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmthM1Q1ZEtRby1jVWt5Si1pbnVlMnkyb2RnWXg5MV8xOVhIeU5OTzdTMGEyU0M3RnV6Tmh5NjlvNGZtTWU2U293dW1HUGNmNW5NaUoycUZPZnB2OERzSVYyQkIzRktTLXR0bDhYeGt4a2hsTlFUQXdJZEhDVThrc2NieTNEZFBDemZrNmhCajRuT0ZF?oc=5",
-     "source": "AP News",
-     "published": "2026-12-02 21:49 UTC",
-     "age_hours": 6.5,
-     "ts": 1796248140,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results - WSJ",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdDA3TC10cGdOb3VzOVdOc2szc2l0RlMzYVpvNHdKQ3RyaDlvMHcxZm5xejJOWjZEYXd4b3RNS0xQVktxcHAzZzRRMkxVYklTaXRUdkFmYlVZM1dFS1NvNkJUUE92RnhONUhvdE5fdWhEZ1RhanM5eVMwakRYS1Q3YXowaHdUTzZ4bFpHVW9YRGRZa1ZRalZGa015bHNtV3lmNGVtLThmSEMtYjFkdWJSVUQ4bWFndVJLV2RxakFSN2pGZjlGQkE?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-02 21:54 UTC",
-     "age_hours": 6.5,
-     "ts": 1796248440,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Why are exchanges moving to 23-hour-a-day trading? - www.marketplace.org",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNE9WMVJIQ2MteUVmYnhjSWQzMjltM3dteHZMTXFfWGlQOU5wLWFUSGZDdXBtVndLLWc5OUVtaFZDOUdibGItVWptbDlLdGFsdFhyTmM3TjlhamJSUUE5d1o1SEVuRnlvNktYekNVUWpIZEJGMEtrQ3REcGs1VDR6QjQ4Wk5GNHFIeGtmcWdB?oc=5",
-     "source": "www.marketplace.org",
-     "published": "2026-12-02 21:45 UTC",
-     "age_hours": 6.6,
-     "ts": 1796247915,
+     "title": "CHECKS AND ELECTRONIC TRANSFERS—Fed finalizes rule permitting intermediary banks in FedNow transfers - VitalLaw.com",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMW1uSU9wNzY1ajFMWTl3Z3p3VjFZS1JJY3JXNDd3WjNzSGNVSlBOMGtncE1lbVFrX2phb2t4M2VucnRzWVV6VVEyblAwNFZnQURvcXNoZ1A4d3RkQm81R1h6RmxaOVdsSEtFdE80bzVNQ196b3FGcGxGLS1pU0w5d1RlcS1zbUtOX0FnTWlveDNxbkZTd3dFRDI1SWhyMWhCd1hNNDlldlRrNHBRXzZxVkdRSlB6cHVIdDhJUE9GcXdwOGdQaFltd1JxTDIyZ1dQVVI1M3Y4Ukx1ZnlfbFNMLTRucjRJQ01haG5Rc3dZRHZsMndmM1pzR3JhSHo?oc=5",
+     "source": "VitalLaw.com",
+     "published": "2026-12-02 23:11 UTC",
+     "age_hours": 6.1,
+     "ts": 1796253111,
      "sentiment": 0.0
     }
    ],
@@ -1875,28 +1875,22 @@
      "sma20": 385.01,
      "sma50": 380.73,
      "technical_score": 0.611,
-     "news_score": 0.219,
-     "theme_score": -0.121,
+     "news_score": 0.187,
+     "theme_score": -0.101,
      "themes": [
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
-       "impact": -0.216
-      },
-      {
-       "id": "ev",
-       "name": "電動車",
-       "impact": -0.05
+       "impact": -0.235
       }
      ],
-     "score": 0.302,
+     "score": 0.301,
      "rating": "買進",
      "confidence": "高",
      "reasons": [
       "股價站上 20/50 日均線，多頭排列",
       "位於 200 日均線之上（長多）",
-      "受壓主題：關稅與貿易戰（-0.22）",
-      "受壓主題：電動車（-0.05）"
+      "受壓主題：關稅與貿易戰（-0.23）"
      ],
      "news": [
       {
@@ -1904,7 +1898,7 @@
        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc19TTW1FM3VxZnNoZ1lUU1dhS2xsYm8wQkxKOTM5cmJCV29felVpNFA5QWxnYVo1UHp3c3FseEpaa01FNGhYSVJiVUJOVDZxTnZOT1lpT2xvTTBCUDJMeTAtN3pIbWtZS3JMMnZHZHRXZ0FINmRyODBMTmNyZ1lKZGJjY2dNc2dtS01wb0JsU3loRm9SZ2M0YmpiUGRESzNYOWxvcE5SZTVfUktDQUc5VzExbjFzMFlPTjkwQXZn0gHDAUFVX3lxTE9JTGljTm92SW1mSGVlVkdhQzJzUC1WYXQ0U2Q5VjBxa0VMS2FWZHZydWMzeUxlRm8yQ2tzUTdfdEZ2cFNJb3ZqSGRJMGNnaW5nNnBuelRSX1VqaTVBRWtycEQxRmR3ZGw5QjFkRklzS1hDOWlrX3I5aUQzR01ZRm0zM1lOTUlGSWpGOXhOX1pLUlR5NThhRmpjV2t5MUUyRHFpYVF1NzMyQnZ4RGRnS1UwY1NWQ3VEOGVQOFFfSFh2dzk5SQ?oc=5",
        "source": "Coinpedia",
        "published": "2026-12-03 01:13 UTC",
-       "age_hours": 3.1,
+       "age_hours": 4.1,
        "ts": 1796260439,
        "sentiment": 0.833
       },
@@ -1913,7 +1907,7 @@
        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2pUbmN0OGUyZjltNzhvNHYyeEZrS0s1U2g5M0lnazdEVkxmam44VHo3bEtFbXRnbURjbFJad1NpSGUyQnBrRTU3dTVCSHJVUF9IcEFFdnc4VmtmZ1pKNHM4M3hwX1ctS3Q0WW5INnJULWppR3dNNWp6eG5LZVEyV0FpUmg3YkN5a3JFTjdzaGxtV1BJOEQ5ZmpjekQtcFhfMVFlV0ZEQ0lpSWo3ampocEpocWNUbVdUdDRYMTA0ci1yQWd1enBj?oc=5",
        "source": "The Motley Fool",
        "published": "2026-12-02 22:46 UTC",
-       "age_hours": 5.6,
+       "age_hours": 6.5,
        "ts": 1796251561,
        "sentiment": 0.0
       },
@@ -1922,7 +1916,7 @@
        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hqY2RMNWw0YmNLMnV5R2NkSmhEazR6S2NaSmFoc0FFTzJDci0xZHptcmVFbWdaUzZ3Z29GUGNHWVFjbGJBb2JwT1RSLTNuWEdoUWROUEMwZ05pUU81QXh4MEFKOTY5NkF1WldvY1Q1aFM0VGtISWphWWVEVGRkZENnWGtLV0ktRlE?oc=5",
        "source": "Investor's Business Daily",
        "published": "2026-12-02 21:02 UTC",
-       "age_hours": 7.3,
+       "age_hours": 8.3,
        "ts": 1796245320,
        "sentiment": 0.0
       },
@@ -1931,18 +1925,18 @@
        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjZUMGZNejFjci11dlMzQk94Nm1TMkJldGJNR203MmtPZmlCaTdCclNIT1dWLVlncGNjeUpqYlA4M3JXZTdzZHpNWTMwWEJsZnQ2OVlvRUpzRHNvd21YQUVKeHpKY2FQODN4b3d5Yy04aGdqOUhhRXQ1eFdCRjVNYjVVWWE4X3ZwNk5GNzZEeEowaTU0SEpWRTBuRQ?oc=5",
        "source": "Nasdaq",
        "published": "2026-12-02 17:25 UTC",
-       "age_hours": 10.9,
+       "age_hours": 11.9,
        "ts": 1796232300,
        "sentiment": 0.0
       },
       {
-       "title": "Should Tesla Stock Holders Sell Over One Worrying Number? - Trefis",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmVGZVUtdHVhYUpGNTl1VXFKaW5yUGRJUDVPeFJPbHpMM0hDYlJWbzZjaEtucDVNZUZ4ZmVFTWp6MHVXTmM2bFhwNExzeHpsMzZydy0yRWUtMUcxYkxxQ3FWc3dNandwMjJ1REUwSzVXcUxpb0VEQVptbVhKYW1nSkM1V0p2elNEcFpaSU5OMV8ybGRqWE5nbm9xRUFpXzV5Q1V0N3NPOE1haHJFaTF4WjFvYld4TE54?oc=5",
-       "source": "Trefis",
-       "published": "2026-12-02 15:25 UTC",
-       "age_hours": 12.9,
-       "ts": 1796225131,
-       "sentiment": 0.0
+       "title": "Why Cathie Wood Just Entered Tesla's Proxy War After a 15.7% Stock Jump - BeInCrypto",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ZHZXaGE4Umczajh4Q2ZPM0lmMlFxMGtScjAyRlVxMC1YM3VTa0hMd2VNVE5meVhqd0ZBNjlhVGFhX1QwMVpnWHZtUzFvU2FfVmdWY3VrYkNTQzQ4bVhaMGVVcXdHdjNOZFE?oc=5",
+       "source": "BeInCrypto",
+       "published": "2026-12-02 16:21 UTC",
+       "age_hours": 13.0,
+       "ts": 1796228503,
+       "sentiment": 0.5
       }
      ],
      "spark": [
@@ -2042,34 +2036,34 @@
      "sma20": 260.05,
      "sma50": 255.51,
      "technical_score": 0.674,
-     "news_score": 0.03,
-     "theme_score": -0.109,
+     "news_score": 0.012,
+     "theme_score": -0.092,
      "themes": [
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
-       "impact": -0.18
-      },
-      {
-       "id": "antitrust",
-       "name": "科技巨頭監管",
-       "impact": -0.163
+       "impact": -0.196
       },
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.119
+       "impact": 0.13
+      },
+      {
+       "id": "antitrust",
+       "name": "科技巨頭監管",
+       "impact": -0.128
       }
      ],
-     "score": 0.295,
+     "score": 0.296,
      "rating": "買進",
      "confidence": "中",
      "reasons": [
       "股價站上 20/50 日均線，多頭排列",
       "位於 200 日均線之上（長多）",
       "MACD 黃金交叉",
-      "受壓主題：關稅與貿易戰（-0.18）",
-      "受壓主題：科技巨頭監管（-0.16）"
+      "受壓主題：關稅與貿易戰（-0.20）",
+      "受惠主題：AI 伺服器與算力（+0.13）"
      ],
      "news": [
       {
@@ -2077,7 +2071,7 @@
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kbm5zT3plZW80X2FXQko0Y2VNRzFNT2d3ZFRTNHZyRnpaTWRvY1AyZGpvRWNtRGZLZVRWNlBlMXl0T0ZCSnZPVTE2c3h1M2gwSEg2Q2hwb2FNOXhDRi03Y20yVGxpOW12RzRYZ0pLaGpRNjRhNUotX3pKUGFLdw?oc=5",
        "source": "Cantech Letter",
        "published": "2026-12-03 03:29 UTC",
-       "age_hours": 0.9,
+       "age_hours": 1.8,
        "ts": 1796268598,
        "sentiment": 0.0
       },
@@ -2086,7 +2080,7 @@
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObllUb3JPMm9jamlHbkQ1ZVZPbW54OGNaTFc3TmlubkhneV83SEExYTRYZUVDNDFkQ25oS3RfUVhrSVVzZFNCc05tVWRtS2NucVFjak9weXNkdjdoUEU1YzhfdjA5cEJTdUgzbUk4V0xTcFVwRDNKRUJQeGRJbm9UUTdjMjFWSE14VHRyWXpPN3NOWmZtYlJxSG9TclBRYWV5SkRCUzVoSzI4T1BISXJJ?oc=5",
        "source": "Nacionale",
        "published": "2026-12-03 03:03 UTC",
-       "age_hours": 1.3,
+       "age_hours": 2.3,
        "ts": 1796267035,
        "sentiment": 0.0
       },
@@ -2095,7 +2089,7 @@
        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWRJTmxzSU11UW1JTENDNFM2TThMVkNuQUFLYXVDXzNCVHFTQV9EcVMwYmR2QWZZVGhvYXUwQUU1eFBvd25RdEY1aTFLdS16V012WFdLT19BcmduMkRpYlJCeDZUYThtR1dCeXpqXy05bDdxeU5KNVV5STV2WnhaNDNGUDlkWGFzay02TVdiRlAxR05KUDFkYllPT184a1ZDcXMxa0g5emNsbjkwWDNacHZ3NlJqRFZnQUtKYXdlTUhhQm5sU3JOZG5Wd2FxNWJ4WTZSWlJBcjRDQQ?oc=5",
        "source": "The Motley Fool",
        "published": "2026-12-02 21:57 UTC",
-       "age_hours": 6.4,
+       "age_hours": 7.4,
        "ts": 1796248621,
        "sentiment": 0.0
       },
@@ -2104,7 +2098,7 @@
        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRHU3b2FEdVdOaDlzRGxtVkNSckROVWVfa0IxTlU4cGM2c0Z5NHlUd28yMVI1a3ZJNFI4MkluRFc0bFhRSjJIdnBpenBIOVpieHZQS2FOV1g0R2RxbW52VzhuYXpPODI1U1FDMkMxVy1vbGZHMUlEX1lXMjFGZ0FDZEVOMEpwdw?oc=5",
        "source": "Nasdaq",
        "published": "2026-12-02 21:35 UTC",
-       "age_hours": 6.8,
+       "age_hours": 7.7,
        "ts": 1796247300,
        "sentiment": 0.0
       },
@@ -2113,7 +2107,7 @@
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdkFsbERlck5DRFZ6Mjh5SzBhYVc5Uk5CNTRlcGtUdmFNSUNKSkZaUFV4TXdXNlRxRnVlQUFCOWQ4Z3I3UGpKbmRHYjB4T3R3SVBndUI2NWJVTUhxXzJBdjJmd1lXNlpzaXh1RVJ1S1ZUYWIycHo5MVBrQm9EM3pEb3FReDlOYWRYR21ORWZoVWtOaEctaU5sbkdtWW1aeTFmclVQdDEybTRjZHN6SGREdA?oc=5",
        "source": "The American Bazaar",
        "published": "2026-12-02 16:24 UTC",
-       "age_hours": 11.9,
+       "age_hours": 12.9,
        "ts": 1796228667,
        "sentiment": -0.5
       }
@@ -2216,34 +2210,43 @@
      "sma50": 667.03,
      "technical_score": 0.301,
      "news_score": 0.0,
-     "theme_score": -0.083,
+     "theme_score": -0.045,
      "themes": [
       {
        "id": "antitrust",
        "name": "科技巨頭監管",
-       "impact": -0.272
+       "impact": -0.214
       },
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.119
+       "impact": 0.13
       }
      ],
-     "score": 0.125,
+     "score": 0.133,
      "rating": "持有觀望",
      "confidence": "低",
      "reasons": [
       "位於 200 日均線之上（長多）",
-      "受壓主題：科技巨頭監管（-0.27）",
-      "受惠主題：AI 伺服器與算力（+0.12）"
+      "受壓主題：科技巨頭監管（-0.21）",
+      "受惠主題：AI 伺服器與算力（+0.13）"
      ],
      "news": [
+      {
+       "title": "SET Temporarily Posts P Sign on META Under Auto Pause - The Globe and Mail",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNlkwbG9DSWhBeExOWHhJak1aMXQxNHFLS3I2M3NjZVVsUGZxRy12cHZVZW40SXRtcFBDX3hSN2NKTDJNbTdTQ3ozbTFydFpPa25QVnNGTjVlVFhQLWxLelJmeWVxZUp2bm1Ka3kzazJEemJleGNPR09PU1htdTU2YkFQRkxfaTRRS1Izbi1SalR6T0R3Y2F4YVJDdURwQWxpTHlaQ3ptTC1RVzJJQkR1SzNrR1VqbmJTcHBublBYVlVRRzFrWjFRYlQtb1pfWDA?oc=5",
+       "source": "The Globe and Mail",
+       "published": "2026-12-03 04:10 UTC",
+       "age_hours": 1.1,
+       "ts": 1796271019,
+       "sentiment": 0.0
+      },
       {
        "title": "Meta Platforms (NASDAQ:META) Stock: Insider Javier Olivan Sells 837 Shares - MarketBeat",
        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaVlpbEctRFV3WGNfYWhPY3A4NzIyTXJzNWlQZDlxV3I1X1RGSDVfSF9yNXFQaWpqdW1HS2tuajMzM2VQbmVIT3RqRnJqX1hZd0s0NHV5bWx3VkRNVGNkWVFpeFRMdmR4OVpNT2pFbDY2QnpsRFRNRTFQaHFPcWN5U01tOHdmTHlvS2E4bmkydFQ2MHVSUWVtNFBLelBVdTJUZU1zR1RNQmlabkFQNmVBZXk4eGQ5Snd1bm9QVkFhcGVjVW52cmNoVEttS21YQQ?oc=5",
        "source": "MarketBeat",
        "published": "2026-12-03 02:13 UTC",
-       "age_hours": 2.1,
+       "age_hours": 3.1,
        "ts": 1796263984,
        "sentiment": 0.0
       },
@@ -2252,7 +2255,7 @@
        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1hLbEdNUmVPZEJQenQtMHZ3Ukk1dndxVzc5VFVrVXluSncwajZoQjVHXzFvOGY1V3dmT19Ld2pLbmtHMkd6RGNXeVBQTmk1UHhMdlh0ejdZMUVrRUhTMjJpUHVmcGdhWDE3S21vaVpmRzVSVHRFcTgtWUpKSm9lVkNiT1JHMzdYNEhFT3ZONWtFbFY0RVh3?oc=5",
        "source": "Yahoo Finance",
        "published": "2026-12-02 20:26 UTC",
-       "age_hours": 7.9,
+       "age_hours": 8.9,
        "ts": 1796243172,
        "sentiment": 0.0
       },
@@ -2261,7 +2264,7 @@
        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZXZzX3VGYzJOM1h6ekxhbTJya19QOFozNW5fYjNBOFh5MFhRUmJFSXdIbF84MjA4UGl0VXFSNGJwSEpaRXBxbmFyWlVBRlc0TUROU2tDeE40ZGhibTI2Z3Y4UGUxZm9WYWhlTENzcjNLSllfUU1oR0ZlLWd5YTc4eHJpVUp0NkFlVWd4bHlwanZWcWJ4MVlzU0hUdnFiN0h6eFBQaGpLTXVIbGN3?oc=5",
        "source": "TradingView",
        "published": "2026-12-02 16:41 UTC",
-       "age_hours": 11.7,
+       "age_hours": 12.6,
        "ts": 1796229705,
        "sentiment": 0.0
       },
@@ -2270,17 +2273,8 @@
        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlp1NTA4cmJFbTNNMFNqamZYeENQYW5UdENUWENfRTNIWHZ6UUJxT0s3dHdpeVZpLVp4Y0loRDkyekpCUnp3TjJ0X3lLUS02Sy1ZUEtjMVhPdDdJdWlCZW5sOGc0QUZCSE5nak9rZk91U05GdXBSYnlEYnd5LTdwZHJWYWZLUGtTQV9wYWNHckZhWTQ0eERscUY4eVJNMXhjVnBhc21QZ3k?oc=5",
        "source": "Benzinga",
        "published": "2026-12-02 15:49 UTC",
-       "age_hours": 12.5,
-       "ts": 1796226583,
-       "sentiment": 0.0
-      },
-      {
-       "title": "Do You Really Understand Meta Stock’s Risk? - Trefis",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHd6ck5QMXNUS2R2ZldzaHBLOU1Ubng2R01wQmV2Tm5hdjkyRkdXcnZOQzFtZ1RJNDk5Vlo5NEJmMlVqMmp1YkYtSkpIdVpmdUt6YzZrOEdIU2h6RW1KTHAwVm4tbDVQel9lMmFSaU1hSWFFRGZtWklDbXFzeWt3ejM0cDg3c3JpRFFmRV9nT1BROHhzSTlQOWZqbjhwdTNQNkhRXw?oc=5",
-       "source": "Trefis",
-       "published": "2026-12-02 14:53 UTC",
        "age_hours": 13.5,
-       "ts": 1796223210,
+       "ts": 1796226583,
        "sentiment": 0.0
       }
      ],
@@ -2381,32 +2375,32 @@
      "sma20": 351.14,
      "sma50": 344.12,
      "technical_score": 0.256,
-     "news_score": 0.04,
-     "theme_score": -0.175,
+     "news_score": 0.037,
+     "theme_score": -0.171,
      "themes": [
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
-       "impact": -0.36
+       "impact": -0.392
       },
       {
        "id": "antitrust",
        "name": "科技巨頭監管",
-       "impact": -0.163
+       "impact": -0.128
       },
       {
        "id": "geo",
        "name": "兩岸與地緣政治",
-       "impact": -0.08
+       "impact": -0.072
       }
      ],
-     "score": 0.099,
+     "score": 0.101,
      "rating": "持有觀望",
      "confidence": "低",
      "reasons": [
       "位於 200 日均線之上（長多）",
-      "受壓主題：關稅與貿易戰（-0.36）",
-      "受壓主題：科技巨頭監管（-0.16）"
+      "受壓主題：關稅與貿易戰（-0.39）",
+      "受壓主題：科技巨頭監管（-0.13）"
      ],
      "news": [
       {
@@ -2414,7 +2408,7 @@
        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FZ2p3SkdyZ1lkTUVvVm1IeTI5TExJbjJxMnJLaWZfWXN1Z2x6amVTWV9YV2F6M3NZMzFZT0Uwd2lwSkJTQmJYZGU2UGV4cnVxTF93MDl2TnltY2M?oc=5",
        "source": "Fox Business",
        "published": "2026-12-02 18:59 UTC",
-       "age_hours": 9.4,
+       "age_hours": 10.3,
        "ts": 1796237994,
        "sentiment": 0.0
       },
@@ -2423,7 +2417,7 @@
        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaDNmQ0RwR2RuNmcxbzBmTjFwTjU4ZkNfMG9tQXg5TkVENjJSOGZWVzJaV0RRaUw2NjVZTTVGVHp4T08zSVlQZ19rYXpnX2EwTTFibklrT0xVZFRyeFhKd04xUTc0cy1oNGNrZEMzLWdOdnJ5SkNOdjBKM3ZjQVhrOEVYcDVYUU9KWTNqYm9CN21NMWU1VjJjVUlB?oc=5",
        "source": "Yahoo Finance",
        "published": "2026-12-02 17:42 UTC",
-       "age_hours": 10.6,
+       "age_hours": 11.6,
        "ts": 1796233348,
        "sentiment": 0.0
       },
@@ -2432,7 +2426,7 @@
        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDlCbnU5Sk5sRElnQzZCaDRHOVI3RlNDejQ1NzU4c0RTWEVBQkh0N2RSUEhpYjhFY09TYTZRS2x6c1k5Q3dvMV9TRk5kSXkxaXJmeVpLMEhqdElGV2gwbWtIZHJfQS1rSzZOLVc5V0F4TzJudkc5SzBKRHhSY243LU9JV3loeFN0NEdkb0JsWm5uakMxSlV5MzZ2WmdtdmZwZE5qM3JtMG9CQkNGakNXeUln?oc=5",
        "source": "The Motley Fool",
        "published": "2026-12-02 16:30 UTC",
-       "age_hours": 11.9,
+       "age_hours": 12.8,
        "ts": 1796229002,
        "sentiment": 0.0
       },
@@ -2441,7 +2435,7 @@
        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSUNHN0RpU3VoX0w1d2hnbjA5RXFLU1ZCamszY0IySVlzLU5KaWxMNDJOR1BoTWFsb05xa1lLdmloVngtZzlSV3dkQ2plN1oxSkp2aThNMHhxN1VQS3NVa3lMdENWdGpFblZ3YVlYcHdkUTFYV1lHUEpnbmxTZVM5aXA2YUpvQi1USkxEZ1NJOXM3aDI3WkNfT1dzbG8?oc=5",
        "source": "Business Insider",
        "published": "2026-12-02 16:18 UTC",
-       "age_hours": 12.1,
+       "age_hours": 13.0,
        "ts": 1796228280,
        "sentiment": 0.0
       },
@@ -2450,7 +2444,7 @@
        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlNPb3A1eERaQUtrVHJxenBvdWZsalNXLTN6YkdsMXBENDFib3oyVzh3RTI2TjdiVDlLSmRfSlJQQ1RsZEFhMWZZNUU2eUZqRThWdWotaGx5aU5pTDU4RGJBaVBrWkhiVWpZSC1hYkRpc1ZkUkJlTkExZUZWVXRDY1hwREk0ZGk4cU16blBqRlM4c2ZZa3JCZ3AyWHpQalh5bWc4aFdFOGxFaXhwdGpDQ0Q3SjlCdw?oc=5",
        "source": "Trefis",
        "published": "2026-12-02 16:08 UTC",
-       "age_hours": 12.2,
+       "age_hours": 13.2,
        "ts": 1796227699,
        "sentiment": 0.333
       }
@@ -2554,27 +2548,27 @@
      "sma20": 735.71,
      "sma50": 755.25,
      "technical_score": 0.039,
-     "news_score": 0.009,
+     "news_score": -0.041,
      "theme_score": -0.036,
      "themes": [
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
-       "impact": -0.144
+       "impact": -0.157
       },
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.059
+       "impact": 0.065
       }
      ],
-     "score": 0.016,
+     "score": 0.008,
      "rating": "持有觀望",
      "confidence": "低",
      "reasons": [
       "位於 200 日均線之上（長多）",
-      "受壓主題：關稅與貿易戰（-0.14）",
-      "受惠主題：AI 伺服器與算力（+0.06）"
+      "受壓主題：關稅與貿易戰（-0.16）",
+      "受惠主題：AI 伺服器與算力（+0.07）"
      ],
      "news": [
       {
@@ -2582,7 +2576,7 @@
        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdEwzMWxWRHhUajJ1QUg5SFBCNm0walctN2JFSVNBZHhqc0xWTXN4dk1rMjdaQnhHdUpJdEdITXpDMktXcmdDWll0bG8tR1VnbzBFTDdTVG9hcjkxX2N5dF9qNy1UTXplU3UxdzQxWVhGNDcwd3V3QlgxOXd5M2RnNVFGNW1LbW1JUjhYbzltQ2dhRTEzcFdYWW5hbUFSOHZRYS1sUkg5RXk5Wkc1clZqeWJjQ1VNOXlhbTdUM2cxNzA0VUFSTlE4WXFfc2x4cjQwbkFHcFZrc2NVV1Nwc2RNU1ZWRnhPZk1keUtDSVJSbw?oc=5",
        "source": "The Globe and Mail",
        "published": "2026-12-02 23:49 UTC",
-       "age_hours": 4.5,
+       "age_hours": 5.5,
        "ts": 1796255350,
        "sentiment": 0.0
       },
@@ -2591,7 +2585,7 @@
        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM1RPQTB2UW4wODBqd3pmTU9veE9MdDFodFNXX3NJSTA1MWUwd3AwUUcwdjREWFRRQ2NkSlZCNVJ0SzdJUnhQTXYySnpXUkFkVGstMkNxeVlFdlVCRHpIdjlOY1dfWHNQMUJyeXFKLXprcG5PR3Fvdmc3cXhxVDI2QjRjTldVSm9WTjRqdDUteGFxb0hXUE1KdjhscEZpMkdp?oc=5",
        "source": "The Motley Fool",
        "published": "2026-12-02 23:23 UTC",
-       "age_hours": 5.0,
+       "age_hours": 5.9,
        "ts": 1796253782,
        "sentiment": 0.333
       },
@@ -2600,7 +2594,7 @@
        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORW9OUWJ6bWNSX1Riam1ybWhEdTV1dnRMZjRsS1NaQWdpYXlUZjAwWEhNNklmbW9pSVVhN3lrZDdUeU9pYjJvVTNGV2pMa2kydVlJYzc4UVRKX3J6QUVjOWRDZDZjVWljRjBRSGJ2c2NYbG5DZnJ2RHZfZllYVVdObkktdlBlMGhXUWM5aC1VOEpsdXhUcjlNcUxDcGZOZzNtMnhuRHdvU3FiVUtGSHdxcDM1TkRRaDFOd2w0OWNod01VUGJJZWwxb3pTZXhGQ3RCZDJWUQ?oc=5",
        "source": "24/7 Wall St.",
        "published": "2026-12-02 18:33 UTC",
-       "age_hours": 9.8,
+       "age_hours": 10.8,
        "ts": 1796236380,
        "sentiment": 0.0
       },
@@ -2609,18 +2603,18 @@
        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmp4X3FQX3VkZVZBUzkzRzlCRGlsaFpZUTJfWG00RXk3WlVDWV9nM2ZuZ3VnWTdwazRvMU9IR2FndXpmcEJhYVlab0FsZVVORTVUV1NXVjNKVXdBMVU4TkJ2YkhVckJaMWNqOFA2RDdkR2JMXzVRSXJ3Rk5RMjlMYWZTX0tIWHVzVGlvLVBTdWY5dDV4NUtPaGlXV1FkVXNGWGU0U29odVc5dw?oc=5",
        "source": "Benzinga",
        "published": "2026-12-02 16:50 UTC",
-       "age_hours": 11.5,
+       "age_hours": 12.5,
        "ts": 1796230253,
        "sentiment": -0.667
       },
       {
-       "title": "Vanguard S&P 500 Growth Index Fund ETF Shares (VOOG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BZUFkem9LRTAtb0EwQ2hLQjlwUTBacWw5dDRjSm5FeEdqUlcwbWltOFBLaFVvZzV2ajRNQkpQOFFaOHZSd3BKbzBhMFJnMTlKX0E?oc=5",
-       "source": "Yahoo! Finance Canada",
-       "published": "2026-12-02 16:28 UTC",
-       "age_hours": 11.9,
-       "ts": 1796228928,
-       "sentiment": 0.333
+       "title": "Should You Invest $10,000 in the Vanguard S&P 500 ETF (VOO) in December? - Nasdaq",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTVN2SXZwbV83UURUMFY0VG9iWER1SmpuUnBlbno3SEhvWEU3bHhaV0t1cmx1WUVxbnI3d1NDelpoWjkzQmNwU1dQT0Q2NGlZd3JGWW5GYUtiWDMxWkRWX3dKNUlfMkRkbXdGdVg2bVpGLW9MSHBoRThtVlFJZEZYRG9MVFdnUHFjZmJHbU5HSVVYUQ?oc=5",
+       "source": "Nasdaq",
+       "published": "2026-12-02 10:35 UTC",
+       "age_hours": 18.7,
+       "ts": 1796207700,
+       "sentiment": 0.0
       }
      ],
      "spark": [
@@ -2719,26 +2713,26 @@
      "sma50": 313.42,
      "technical_score": -0.037,
      "news_score": -0.051,
-     "theme_score": -0.083,
+     "theme_score": -0.045,
      "themes": [
       {
        "id": "antitrust",
        "name": "科技巨頭監管",
-       "impact": -0.272
+       "impact": -0.214
       },
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.119
+       "impact": 0.13
       }
      ],
-     "score": -0.038,
+     "score": -0.03,
      "rating": "持有觀望",
      "confidence": "低",
      "reasons": [
       "位於 200 日均線之下（長空）",
-      "受壓主題：科技巨頭監管（-0.27）",
-      "受惠主題：AI 伺服器與算力（+0.12）"
+      "受壓主題：科技巨頭監管（-0.21）",
+      "受惠主題：AI 伺服器與算力（+0.13）"
      ],
      "news": [
       {
@@ -2746,7 +2740,7 @@
        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWFpcjRlUFNnMklqdW1RaS1qT21DV2RCX1FrZDZFRUQ0TUM1MTVaLUlJT2xKSWQyeEV6TGZDNGtMb0l4R2t5SDRHRDhqdkZEYmY4dERKMnVyN3hiaS1BLUF5eWRUeDZuS3lWSm4yQUlkOHlhRktFZlVWS2ptcGw1ZklPVFFfM0hVS1hvUGVXVDRsQ2pvRnRTMG9UX3g?oc=5",
        "source": "www.equiti.com",
        "published": "2026-12-03 01:42 UTC",
-       "age_hours": 2.6,
+       "age_hours": 3.6,
        "ts": 1796262144,
        "sentiment": 0.0
       },
@@ -2755,7 +2749,7 @@
        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcjZrb3JVeGxya1RwV2dBck1MU1ZfQkl5WkdQY0dLSGJzUmo0Mnp3QW41V01wTFdFcjZlQ2FjcFJ4UVVoWGFrakFESm5MOEI1QUgzSnh4YkxfMndfVDY4aVhVOS1FVHlXYlFFa25hdXY5SkFOSUE0T01lajhrVUIzckcydGVNTDZLYWh4NkNlVnVDVWdLMVZiQnMwWFBjREhMR01vRmluT00tbDZfTVI5Y3NvZWNZNHppUmc?oc=5",
        "source": "Investing.com",
        "published": "2026-12-03 01:33 UTC",
-       "age_hours": 2.8,
+       "age_hours": 3.8,
        "ts": 1796261627,
        "sentiment": 0.0
       },
@@ -2764,7 +2758,7 @@
        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejIyaDNXVUNwMHdTRHFqNjNyUnZRNUQ0UTYxbGhTemx1aXF6WnpldUIxb3lTTzV1YW1BV2wtWWh1QVJYOWVTX05LZUx0OUwzT0VLM1MzXzV1SVlsWE56NlItTzZIQ2xlVGRfcV8xNTlaRERDSXBNeW5OUHBWRkhtdGFmTTQ4M2JEbVZTTWhIeWpxZ3NyOUVyYno4WWo?oc=5",
        "source": "Nasdaq",
        "published": "2026-12-02 20:40 UTC",
-       "age_hours": 7.7,
+       "age_hours": 8.6,
        "ts": 1796244000,
        "sentiment": 0.0
       },
@@ -2773,7 +2767,7 @@
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2dMeWtyNTIwbGFiMmVRbFd0OGg1Z1pKTk1vSlJ3Q2dkWW4zUGxvdy1Obml1eFV3a2IzWGx1RkV1UW0tenNjb1Y5b1dXN3lFZkVfRmkxcFdlRVFYbktkOU5QRG9CZ0NfeDBpZEdRbFU0Y1M3ZmFMVEZlR0szeVBYVlh4MzRXVjByWUJacExSQkljdDM4Y1QzdTZDNE50MU9hVTJYRVUwS1F1X2FsY1dBTg?oc=5",
        "source": "The Motley Fool",
        "published": "2026-12-02 18:00 UTC",
-       "age_hours": 10.4,
+       "age_hours": 11.3,
        "ts": 1796234401,
        "sentiment": 0.0
       },
@@ -2782,7 +2776,7 @@
        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDY2RU5nb0RXLWhNbVFwaEFMZ1NTTFBoeGs2aFozY2EwaDVTbzdzNk5QdEs3cGdxOFBDTUNkQncyY2tOdzRKcmtiVFVCeFdoN08wamlEd1kzVFZiTkJCU2l5V3h1cFVFSjRkbWtjQ2NnNzQ1T1U5Mm5xSTBNSEVsVjZFU2xBd1FkendNLU82eEZtWUh1WXJz?oc=5",
        "source": "Nasdaq",
        "published": "2026-12-02 16:26 UTC",
-       "age_hours": 11.9,
+       "age_hours": 12.9,
        "ts": 1796228760,
        "sentiment": 0.0
       }
@@ -2885,28 +2879,28 @@
      "sma50": 517.54,
      "technical_score": -0.367,
      "news_score": 0.118,
-     "theme_score": -0.002,
+     "theme_score": 0.027,
      "themes": [
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.119
+       "impact": 0.13
       },
       {
        "id": "antitrust",
        "name": "科技巨頭監管",
-       "impact": -0.109
+       "impact": -0.086
       }
      ],
-     "score": -0.14,
+     "score": -0.133,
      "rating": "持有觀望",
      "confidence": "低",
      "reasons": [
       "股價跌破 20/50 日均線，空頭排列",
       "位於 200 日均線之上（長多）",
       "近 20 日下跌 8.4%",
-      "受惠主題：AI 伺服器與算力（+0.12）",
-      "受壓主題：科技巨頭監管（-0.11）"
+      "受惠主題：AI 伺服器與算力（+0.13）",
+      "受壓主題：科技巨頭監管（-0.09）"
      ],
      "news": [
       {
@@ -2914,7 +2908,7 @@
        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKekpjQmZrTkJIa2lfVjBZd2l2VFFnSktxT2lGUGRfRVM4MXNiYzlYdUhfc3g4ME5WaTBncmE3a0x4bFFaNV9wQ0tjNGZtZVV6d0ZlMTMwNlJYYmo0Z3R5cnlfLWRwVDlGdl9Ccm9jaVl0Zm93OVlFZnlVSnI?oc=5",
        "source": "Barron's",
        "published": "2026-12-02 22:54 UTC",
-       "age_hours": 5.5,
+       "age_hours": 6.4,
        "ts": 1796252040,
        "sentiment": 0.5
       },
@@ -2923,7 +2917,7 @@
        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUS12dkY0U0c5WHJFYU43TkNsbUpkeV85SkxsN0R4TWdRU0dKX1JWUnVKSDBxb3U1Z2VKYk8yZTV1UjFQN0dZalZROGVtS3JzY0NNVkFQNktDVU9OdTZHd3pHQ2F1LVVvTDYzdVdJc2M1cXFiOGVIaVBmT1V5M2JDY3hwcmtfTG02TkNUdlNLdUpza1dLaGZEdzdHV0xWTHZzT0RNT3QzUXl6U3o0QzlCVnRLNVJYenJBQ28xeFM2OA?oc=5",
        "source": "Yahoo Finance",
        "published": "2026-12-02 22:00 UTC",
-       "age_hours": 6.4,
+       "age_hours": 7.3,
        "ts": 1796248811,
        "sentiment": 0.333
       },
@@ -2932,7 +2926,7 @@
        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0gwSU9aQnA0b3NCMy1HS1AtM3F6b0RiUWhYOENucFNWa3Z6M1FEQ05DcG9wSFhqMUtfQktTQmZjd1ZSQmV6VWQ3TnRYbVFKa0d4WmswUnFiM1Juc0pSZWd1N05jRm00S09Kc2hZTm53UWRpUC13UU8xbE1SWEhwcHpuU1M?oc=5",
        "source": "Investor's Business Daily",
        "published": "2026-12-02 17:11 UTC",
-       "age_hours": 11.2,
+       "age_hours": 12.1,
        "ts": 1796231460,
        "sentiment": 0.333
       },
@@ -2941,7 +2935,7 @@
        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGUwRTYycVRMN19iLWNwMS1ra2lORlBzbHBxM3dDSTNqM0ZrWFJkLUhVLVZSbVdUQ29neTlZMDBCRVNOYjFPcXBSbTUwVWNJLWJwbTZ2X2pzb3FJSnl4YjNmTVlNQkI4YzZQeEdJdldRT29JOUp5RE9adVlzNERBTHY4RmhKRHdmTHZWbTNZYmlQYWgzRDlwOWZGZmxCMHRKZHc1bHZNNFEwQnM0b0dLcXpkV3c5c25sUURfaEFyRTlLdw?oc=5",
        "source": "Benzinga",
        "published": "2026-12-02 16:35 UTC",
-       "age_hours": 11.8,
+       "age_hours": 12.7,
        "ts": 1796229317,
        "sentiment": 0.0
       },
@@ -2950,7 +2944,7 @@
        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXZXQThTTnQ5QzhjMHE0LUEzMmhmRzBJQU83ZHN1TUItZDhuQ3hBVWpSbjFOTDY4eGx5V0RJYkZNeVlfd09BREJhd3pWZE80djh3UVJEeHVBa3F2MjVLMlZnNGo1c2NnVi1DZnhBVTRKWlpaNWs0cGlzbzFmQS1Hd095YVZkbmI0bFdFZkRmaEh4cTdiM09EWGdTT28xcVU?oc=5",
        "source": "24/7 Wall St.",
        "published": "2026-12-02 15:33 UTC",
-       "age_hours": 12.8,
+       "age_hours": 13.8,
        "ts": 1796225580,
        "sentiment": 0.0
       }
@@ -3054,34 +3048,34 @@
      "sma20": 161.45,
      "sma50": 197.61,
      "technical_score": -0.46,
-     "news_score": -0.086,
-     "theme_score": -0.004,
+     "news_score": -0.051,
+     "theme_score": -0.003,
      "themes": [
       {
        "id": "ai",
        "name": "AI 伺服器與算力",
-       "impact": 0.198
+       "impact": 0.216
       },
       {
        "id": "tariff",
        "name": "關稅與貿易戰",
-       "impact": -0.144
+       "impact": -0.157
       },
       {
        "id": "geo",
        "name": "兩岸與地緣政治",
-       "impact": -0.06
+       "impact": -0.054
       }
      ],
-     "score": -0.223,
+     "score": -0.213,
      "rating": "減碼",
      "confidence": "高",
      "reasons": [
       "股價跌破 20/50 日均線，空頭排列",
       "位於 200 日均線之下（長空）",
       "近 20 日下跌 26.5%",
-      "受惠主題：AI 伺服器與算力（+0.20）",
-      "受壓主題：關稅與貿易戰（-0.14）"
+      "受惠主題：AI 伺服器與算力（+0.22）",
+      "受壓主題：關稅與貿易戰（-0.16）"
      ],
      "news": [
       {
@@ -3089,7 +3083,7 @@
        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNmJOWW40R0pzenBLb0ZfMTRNbnVMT2JrV1I5dk11ZXBvSDJNSmxKU1BxZUJjeG52RWxHLVdDdjhnX285R2VOT0Z5MG56R3NxdElSMFF5OW9kYWdMdkktakVzYS1xV29TbFoxWDJ3TVljMjFHOUgtT3pKUzg?oc=5",
        "source": "Fortune",
        "published": "2026-12-03 03:47 UTC",
-       "age_hours": 0.6,
+       "age_hours": 1.5,
        "ts": 1796269620,
        "sentiment": 0.0
       },
@@ -3098,7 +3092,7 @@
        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRTlHWGlPS2tKTE1TVXFoQTQxX0FhQ2dteDFCY1BTM1dudC1VUzR4LWJqYV9UMVFsd2VRZzk4M2pLZ0dYd0FhZ2JBc2pHRENENDVfeWVKSGZ4azdDTFJMTHZSazZackdqa1BrT09SZGlMUHUwaU5PRnl5dUNERk9PNGxWMExpcjRKc1Vlc1FSQ24xbUJlZVhv?oc=5",
        "source": "Yahoo Finance",
        "published": "2026-12-03 00:41 UTC",
-       "age_hours": 3.7,
+       "age_hours": 4.6,
        "ts": 1796258460,
        "sentiment": 0.0
       },
@@ -3107,7 +3101,7 @@
        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaG1sRlBZWDVjRWtIRFNQb1FxLVNIQ1Rhd3kzU0s4alpLY1MtUVNQSU5waEdWTGRlQnZyVThXMnpVQXNjMlpUQ0IwbndBdmNScDZtZWpLdENVZFVNdVBzaVlDRG1HZy1mdFVKZC1EaXlmTnBDSklBazB5WGVOMzlOYVhLeTJVV2pNLU9BR3dVUGpVdXAxbHc?oc=5",
        "source": "The Motley Fool",
        "published": "2026-12-02 22:21 UTC",
-       "age_hours": 6.0,
+       "age_hours": 7.0,
        "ts": 1796250061,
        "sentiment": 0.167
       },
@@ -3116,7 +3110,7 @@
        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkxaemZ0dnBTRHNMN25fbTJXZGFPSy1ONHVvTG95T2h1ZDAwd1BoLWx2UmQ3djZ0bUpkNHlNZU1obG1sRWo1ZWxvOVNtVUxwYmE4QVphQnpXNld4ZTdZb2FSaHVGQ0xRdXpBTGF5RkxnQVVSY1N3T1cxdm1iVjEzSGVhQVpLZkxuOVlrbG9nM2g4MmhPOFNoSUZqMDhQSFVoQWc?oc=5",
        "source": "Investor's Business Daily",
        "published": "2026-12-02 22:09 UTC",
-       "age_hours": 6.2,
+       "age_hours": 7.2,
        "ts": 1796249340,
        "sentiment": -0.333
       },
@@ -3125,7 +3119,7 @@
        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3BBbGYtU2VkcFhfZi02OGFpOF9mU2JVQ3ZhLV9lZUYzTXphUGYwOUc2YmVWS1dDZmhDZ2JaQUszYUhXQUdFSkN5MFU2cE9wY0RpdHIxMjdEUElnOEIwT1NpUjlxSkt4eVNqaFNwQ0R2NXJfUWdRTHZsOHJOWXc3SHI2dXRFbU93cUotczJHU3dkdw?oc=5",
        "source": "MS NOW",
        "published": "2026-12-02 20:54 UTC",
-       "age_hours": 7.4,
+       "age_hours": 8.4,
        "ts": 1796244894,
        "sentiment": 0.0
       }
@@ -3219,7 +3213,7 @@
     {
      "id": "tariff",
      "name": "關稅與貿易戰",
-     "signal": -0.36,
+     "signal": -0.392,
      "heat": 1.0,
      "stocks": [
       {
@@ -3250,10 +3244,48 @@
      ]
     },
     {
+     "id": "ai",
+     "name": "AI 伺服器與算力",
+     "signal": 0.216,
+     "heat": 1.0,
+     "stocks": [
+      {
+       "symbol": "NVDA",
+       "name": "NVIDIA",
+       "exposure": 1.0
+      },
+      {
+       "symbol": "MSFT",
+       "name": "Microsoft",
+       "exposure": 0.6
+      },
+      {
+       "symbol": "GOOGL",
+       "name": "Alphabet",
+       "exposure": 0.6
+      },
+      {
+       "symbol": "AMZN",
+       "name": "Amazon",
+       "exposure": 0.6
+      },
+      {
+       "symbol": "META",
+       "name": "Meta",
+       "exposure": 0.6
+      },
+      {
+       "symbol": "SPY",
+       "name": "S&P 500 ETF",
+       "exposure": 0.3
+      }
+     ]
+    },
+    {
      "id": "antitrust",
      "name": "科技巨頭監管",
-     "signal": -0.272,
-     "heat": 0.78,
+     "signal": -0.214,
+     "heat": 0.69,
      "stocks": [
       {
        "symbol": "GOOGL",
@@ -3285,7 +3317,7 @@
     {
      "id": "fin",
      "name": "金融與壽險",
-     "signal": 0.2,
+     "signal": 0.201,
      "heat": 1.0,
      "stocks": [
       {
@@ -3298,7 +3330,7 @@
     {
      "id": "geo",
      "name": "兩岸與地緣政治",
-     "signal": -0.199,
+     "signal": -0.18,
      "heat": 1.0,
      "stocks": [
       {
@@ -3314,52 +3346,14 @@
      ]
     },
     {
-     "id": "ai",
-     "name": "AI 伺服器與算力",
-     "signal": 0.198,
+     "id": "iphone",
+     "name": "iPhone 與消費電子",
+     "signal": 0.018,
      "heat": 1.0,
      "stocks": [
       {
-       "symbol": "NVDA",
-       "name": "NVIDIA",
-       "exposure": 1.0
-      },
-      {
-       "symbol": "MSFT",
-       "name": "Microsoft",
-       "exposure": 0.6
-      },
-      {
-       "symbol": "GOOGL",
-       "name": "Alphabet",
-       "exposure": 0.6
-      },
-      {
-       "symbol": "AMZN",
-       "name": "Amazon",
-       "exposure": 0.6
-      },
-      {
-       "symbol": "META",
-       "name": "Meta",
-       "exposure": 0.6
-      },
-      {
-       "symbol": "SPY",
-       "name": "S&P 500 ETF",
-       "exposure": 0.3
-      }
-     ]
-    },
-    {
-     "id": "ev",
-     "name": "電動車",
-     "signal": -0.05,
-     "heat": 1.0,
-     "stocks": [
-      {
-       "symbol": "TSLA",
-       "name": "Tesla",
+       "symbol": "AAPL",
+       "name": "Apple",
        "exposure": 1.0
       }
      ]
@@ -3367,7 +3361,7 @@
     {
      "id": "rates",
      "name": "利率與央行政策",
-     "signal": -0.031,
+     "signal": -0.016,
      "heat": 1.0,
      "stocks": [
       {
@@ -3413,22 +3407,9 @@
      ]
     },
     {
-     "id": "iphone",
-     "name": "iPhone 與消費電子",
-     "signal": 0.019,
-     "heat": 1.0,
-     "stocks": [
-      {
-       "symbol": "AAPL",
-       "name": "Apple",
-       "exposure": 1.0
-      }
-     ]
-    },
-    {
      "id": "semi",
      "name": "半導體景氣",
-     "signal": 0.009,
+     "signal": -0.006,
      "heat": 1.0,
      "stocks": [
       {
@@ -3442,6 +3423,19 @@
        "exposure": 0.2
       }
      ]
+    },
+    {
+     "id": "ev",
+     "name": "電動車",
+     "signal": 0.005,
+     "heat": 1.0,
+     "stocks": [
+      {
+       "symbol": "TSLA",
+       "name": "Tesla",
+       "exposure": 1.0
+      }
+     ]
     }
    ]
   }
@@ -3450,8 +3444,8 @@
   {
    "id": "tariff",
    "name": "關稅與貿易戰",
-   "signal": -0.36,
-   "sentiment": -0.16,
+   "signal": -0.392,
+   "sentiment": -0.192,
    "heat": 1.0,
    "count": 29,
    "exposure": {
@@ -3469,11 +3463,20 @@
    },
    "headlines": [
     {
+     "title": "川普加密貨幣大暴跌；記憶體出 40 倍價還買不到；關稅戰又要開打？及其他一週大事 - 風傳媒",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tZGIybEdMd253NWxocHlwWGFyRzBqV1VZN3dRS1paSmpQV21rdVp5ZHBhdU1YZktXUWFIWjdzSzhSalZ5YjZGLWFsMXE1S0tfY3czdldn?oc=5",
+     "source": "風傳媒",
+     "published": "2026-12-03 02:00 UTC",
+     "age_hours": 3.3,
+     "ts": 1796263201,
+     "sentiment": -0.333
+    },
+    {
      "title": "全球股市為何無視301關稅 川普關稅將「雷聲大、雨點小」？ - 工商時報",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zbEpYYmZJVmdIVi1QdTdyMktqTHZ0OGt4VjdwUUNhMHJYc3ZsMHRWVWpRY1FzcmFOV3ctRlBCUGxuV0ctMkxzV1lBbVJJd09NcFhoZ3JpTkRLVUc1TFM4?oc=5",
      "source": "工商時報",
      "published": "2026-12-03 01:21 UTC",
-     "age_hours": 3.0,
+     "age_hours": 4.0,
      "ts": 1796260860,
      "sentiment": -0.667
     },
@@ -3482,8 +3485,17 @@
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHRwQWJqTjBCWTh2MUtORUpVTkdkXy1Dc1EzRDVSWVFpNng5Qk1CeDJQdC0wYWhQU1NqYzh2VmdxbDFaVWl4RGxKX0Y0b0pJRnJUXzdvUDdqWU9yYVVJaW5MaVFkUXE1elhnNmZGZHpXa3dJdl9McVZlUXNKQzhLZ0F4cw?oc=5",
      "source": "McMaster News",
      "published": "2026-12-02 21:28 UTC",
-     "age_hours": 6.9,
+     "age_hours": 7.8,
      "ts": 1796246937,
+     "sentiment": 0.0
+    },
+    {
+     "title": "A deal to soften Trump's tariffs could come soon, says Carney's diplomat in Washington - CBC",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT2d6RFE0aW1KVGFpbVJwREk1M2VzN3RNOXJMLXhqeWNTd2NiaURjTV92MjFyTGJ3SzlBTjd4elhSMmZYMi1odFNvU2VUZ1A2cXE5SnZTREhBcnBlR0JWZ2hGTzBZU2xxRVdPc0doYnJrQjBTSWZmc2JGVkVHSEJRNHJn?oc=5",
+     "source": "CBC",
+     "published": "2026-12-02 20:43 UTC",
+     "age_hours": 8.6,
+     "ts": 1796244229,
      "sentiment": 0.0
     },
     {
@@ -3491,262 +3503,28 @@
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVmFxaG9VWW9nN0hyQnlhUG5VdVo2ZTdYY1pMeXZzdGRXd21kYXJ0b3dMOFdZa0U0V1Z2N1FWSGwxUFdWdk9ZNkJJNUd4dkhSVlhxZi1GdFUxMFJlMHBRMGoxLTY0WHg4VkN5cncxNDJWS0lTcW95MkRSc3ZSbm5rVWVDQlFkLTFDdmFhNWZoX3poLXZKZWlQeElkeUJ5a2w3Sm0yczQweTdzemFsOVJhWEtxTlhvMlBMUDBrQTFyNllpMzNIQW1rYnVvUkk4Yl9wLXBrWFNfVnFlc3NkTVRtNUVocGlhZ1FidzNDUkd4VTZYNV8y?oc=5",
      "source": "Yahoo新聞",
      "published": "2026-12-02 20:10 UTC",
-     "age_hours": 8.2,
+     "age_hours": 9.1,
      "ts": 1796242200,
      "sentiment": -0.333
-    },
-    {
-     "title": "Interim trade deal with U.S. could be announced at G20, but nothing finalized yet: sources - CBC",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT2d6RFE0aW1KVGFpbVJwREk1M2VzN3RNOXJMLXhqeWNTd2NiaURjTV92MjFyTGJ3SzlBTjd4elhSMmZYMi1odFNvU2VUZ1A2cXE5SnZTREhBcnBlR0JWZ2hGTzBZU2xxRVdPc0doYnJrQjBTSWZmc2JGVkVHSEJRNHJn?oc=5",
-     "source": "CBC",
-     "published": "2026-12-02 20:01 UTC",
-     "age_hours": 8.3,
-     "ts": 1796241660,
-     "sentiment": 0.333
     },
     {
      "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall St.",
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldBUjBGblhvVEc1NXlLMlNQd1BsRDl6VEtJdkx3bEF6R3BVX2kySEVmdHVvT283UFlSZUZjSU5FVDBkbm5YYmU4N2Z3bU9Nc0RaMFZIZmRuQ0ctZ21RZHFyTGd2X2hKN3gzb3ktdkFEd1l1NWdkZ2k4ZldvaUFzdjRfODc4YU1TZXN3UWFVMkd6LUZRNW9oVDF6MUZqTFRjYTVFX3Nlaktacm0yb3VfajNXNWItSEt5Q25rTXhfVGhydlhITTY3Z1hUMU5ielBwR0s4SUx1T1dJNl83UHlGOXMySVpJeTVYQ1BJeEJFUQ?oc=5",
      "source": "24/7 Wall St.",
      "published": "2026-12-02 16:36 UTC",
-     "age_hours": 11.8,
+     "age_hours": 12.7,
      "ts": 1796229360,
      "sentiment": -0.333
-    },
-    {
-     "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant - The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnE3UGRkdGhTOTc4dnNDbTNfS2k5TFBmNjdxWXBySmF1OVB3UVNJcFRPSUcxNktDb2hBa0JhMllWcVBjeHFJdjVtcG1XVUdtQTRucTdNQUNKc2ZxSHJzNHg2MFZKVzJETTByYXlSdDN1NnA3NktxT3JUODBYd3pfMEQ0eVpKSWZpb095eUJqTkt4V2M?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-02 16:28 UTC",
-     "age_hours": 11.9,
-     "ts": 1796228899,
-     "sentiment": -0.333
-    }
-   ]
-  },
-  {
-   "id": "antitrust",
-   "name": "科技巨頭監管",
-   "signal": -0.272,
-   "sentiment": -0.194,
-   "heat": 0.78,
-   "count": 17,
-   "exposure": {
-    "GOOGL": 1.0,
-    "META": 1.0,
-    "AAPL": 0.6,
-    "AMZN": 0.6,
-    "MSFT": 0.4
-   },
-   "headlines": [
-    {
-     "title": "Regulating AI Well Requires Paying Down Our Regulatory Debt - Tech Policy Press",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPckdFYlJfZktVVC1NSTk1QzFhWHhmU0xrMF9FRTZjZjlnel9SRDNpbjVNTE5oT2lLRWIzQ0FYLUk4bnFhWnBYV1ZSV3BHT2E5dUJNa0NQck80WUVwVDc3QVJ2bFlHYVhnTl9yOWdWT0ZiSDRQVTlST2NPU0NyeERJSXhfaExyamR3amtFdw?oc=5",
-     "source": "Tech Policy Press",
-     "published": "2026-12-02 19:14 UTC",
-     "age_hours": 9.1,
-     "ts": 1796238895,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Why State AGs Belong On Every Antitrust Risk Checklist - Legal 500",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd2w5QmtBSzJHTzRmRXlHZFU3b2xYUmF4dWZ3cy00WUhwUVhZV1VwRDB6Y3ktMTgwS2ROV3ZvVVBDbUZxTkpvQ19EY2FyS05EZXp1T0ltcTFXOVJHcXpCcGIzbjc4bGRxMGkzTFdPdlFPakU1Tlp0MWFZeGVvNnh5YmFzU1B6RWY2R0tVWFEzMFZvTGl0NDUwdVIyVEJoVk5NdzRWaVpvRWwtZV9nTlpvdlVVcnQxN3FWSkFWcExJb045YnlyZl8tXzU2RGg?oc=5",
-     "source": "Legal 500",
-     "published": "2026-12-02 16:17 UTC",
-     "age_hours": 12.1,
-     "ts": 1796228261,
-     "sentiment": -0.333
-    },
-    {
-     "title": "Rapporteur changes big tech bill in hopes of unlocking vote - Valor International",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZUl4ZFRvRjdTMzYzU0xkUkpCdEFJRnVKMF9Ecm81TVJOZldTRGxCSk51ejkyTTNvZklpNXBTRVlBZ3VEZHZSLWdySTVraTJDNVZKQ3RIelVSWmh3czI0OWlhajFjNERHQm1uNGl6ZkFsM2NybWV1VDQtM2RjMWFGRjQ0UTFLcWRRY3dYTExNV2o1V1FMRHIwUUl0U2NUaUNhbE1VNUxOTDdyYllTaHBFSEdCblRadUFWM3FMVG9vODY3VkozeEHSAdQBQVVfeXFMTlREVHhrMVBwazJWa1JlMW1leW5zdzBkOC1YbWl2UG5ITjRiR1hNWnVOMk0yUUFQWDlFeFJpcnRKYXZ4SGk5T1lKZW1weWxnWHpxeldOcDdYcGloODZMNU1BQk9wR1liLW4wNlB6VE91cXdRZ2xBQkNGb2QzNFFsQlZmTzBSU0tjRXFiZXZuNjFwZ2M0RlRtOFNpTWJMWHBKTmhZRDhGYW5YN0FiV0N6UzJUb0IwNzVoU3NtZHBhWHJyS3RWUzlkeG9SbUZqNWx4Z1hWWXM?oc=5",
-     "source": "Valor International",
-     "published": "2026-12-02 14:19 UTC",
-     "age_hours": 14.0,
-     "ts": 1796221167,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Google escapes ad tech breakup in third Big Tech antitrust loss for US - DD News",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVp2WF9GZ1dlenh1M0VYdFF3aXJ3Uk4xNndGR3lWMHItNGJXTUk0V1FaSzVXeC1XYjNUWGJWQzFrTkN0Zk1jVVlEeTh1LXVaZHNxcVI5YlI3SEZmcDJJdXNfYkJFT2xYeXIzcFFFXzN3VEt0M0QxS0IzSktMVURIRzJodmV3ZFNCWGI3UTZJWVl2QlkxZ3FWSnpSazI?oc=5",
-     "source": "DD News",
-     "published": "2026-12-02 08:52 UTC",
-     "age_hours": 19.5,
-     "ts": 1796201567,
-     "sentiment": -0.667
-    },
-    {
-     "title": "China's Market Regulation Administration Previews \"15th Five-Year Plan\" Antitrust Rules: Platforms, Chain Leaders, and Pharma All Included, With Plans to Pursue Individual Liability - BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kT2FXVDJtaUdZUTFvMHdUNXpBQWs4TG1JZ3IxMTRadENSbXh3SUZyUVlHb0xoZWptVTIwTHB2OVBkYzg2Y05IOXA3R2MyUFVsc1pkdzNubV9HRDVic3lSMEFlWW8zZTdvdUdPc2J0Vk51UkFyZnc?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-02 08:35 UTC",
-     "age_hours": 19.8,
-     "ts": 1796200500,
-     "sentiment": -0.333
-    },
-    {
-     "title": "AI 停建恐釀衰退 桑德斯反嗆：科技巨頭早該想到 - TechNews 科技新報",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTUhFS0J3cEZSQ3JXMFhwVWg1elhSbW5pZWlCd0d1SjRxWFZyZkhaRC1WWXUtNTl5NTljUVJRQ0dibmVjMndDZW9NX2w2WDV6VFBsbkljUG1LM2h5QTBTdzVlLUJLeGF4TWJ4VHhBYjZNM2FYbEZrN0VKMlZ1RUhJclVkX0QtRURDb0g0VXJqdUpNOUhKLUlBYlQ5YTE?oc=5",
-     "source": "TechNews 科技新報",
-     "published": "2026-12-02 06:52 UTC",
-     "age_hours": 21.5,
-     "ts": 1796194367,
-     "sentiment": -0.5
-    }
-   ]
-  },
-  {
-   "id": "fin",
-   "name": "金融與壽險",
-   "signal": 0.2,
-   "sentiment": 0.2,
-   "heat": 1.0,
-   "count": 29,
-   "exposure": {
-    "2881.TW": 1.0,
-    "0050.TW": 0.2,
-    "SPY": 0.2
-   },
-   "headlines": [
-    {
-     "title": "富邦金法說後跌3％　國泰金陷百元保衛戰 - ETtoday財經雲",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVDF5SHVIYzZhdVkxSDAyZF9sbjd3TTBuTlhqbGhyU2lmMmRIeklVR3AwN2VCQTFjLXpYZV83NHAxbVhkRmFIbktLazdObHZiZGfSAVBBVV95cUxNRGpWaVFiTDhoYlFtcDE0MG9lSkZpN1BQd25ybEdKUHBIaWUxY0xEWDdyWWZSR092VFdUUFRrbEpjcDZvdmNYR3RNdHhDXzVvZw?oc=5",
-     "source": "ETtoday財經雲",
-     "published": "2026-12-03 01:58 UTC",
-     "age_hours": 2.4,
-     "ts": 1796263080,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Canadian Banks Report Strong Earnings - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkRobUE4Z3U4cFNEaU5BMjJVSFNKSzNhd01WcXlsWjdncmE3amIxYzNBaU12WXNJUW8xUzdKamZ0UDBQZklMN3Ffd1lDeWNTMHJROEJqZE5FR3NQVFpsajhGRENVOHZNMEFHaEdvdmtzUlJUREVsM0J6bmlobTZvUkMyN3A2ODROQkFTZg?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-03 00:09 UTC",
-     "age_hours": 4.2,
-     "ts": 1796256540,
-     "sentiment": 0.333
-    },
-    {
-     "title": "Bank of the Year Awards 2026 – Western Europe - TheBanker.com",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FZ2NLQmF3RFc2S21KNFUtRzdmaWtuT2w1Ykt4dWZFVGhlcENUVlgxaWRRSmNtRUQtbkhuX1pVOU5WdUY5ZXJKWURZUWhQeHBPQURfVHhteWxPeHc0azhTcnJobkZCcTZabTU2aktsYzRBQndKa01Hc1B3?oc=5",
-     "source": "TheBanker.com",
-     "published": "2026-12-02 23:11 UTC",
-     "age_hours": 5.2,
-     "ts": 1796253104,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Financial Services Roundup: Market Talk - WSJ",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNnYzeE13QU9Wd040dkVqc3hXR3J4c2JkdDgxa2llRTc1LVlTT0dQY29Dc2NPQ0pOVk9nM0cyc1BSUUd5ZFlkVVkyTllOdFFaMXJldmwzSjlXcTBTNTNBSkpVeXhJUnBDYi1mREZxdGVMRmcydExUbHUzMHRMcmtWXy13?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-02 21:57 UTC",
-     "age_hours": 6.4,
-     "ts": 1796248620,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Banks ordered to report unremitted foreign earnings to BB - The Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONVBmRHRxY3RlRnpxMGloVkNpT0g2VGpBX1kxSzU5dFVLWUlZQjEwelpHNkVJN08wLXVPZXhxdU12UjVGdFplV1BnQkliTVJzaFphUEZZSWpLSnVudW5ENFVpajdEcjFxQ0xFNDVoUmJMTjNZWi1HWmpPZkNEaEVWVWpJVVJ3ckJOcGJ2ZDg2aUpfYzlEZ3pBWG1hcllrMTlvZXNRbUp0bEUydw?oc=5",
-     "source": "The Business Standard",
-     "published": "2026-12-02 14:43 UTC",
-     "age_hours": 13.6,
-     "ts": 1796222604,
-     "sentiment": 0.0
-    },
-    {
-     "title": "TSX futures rise as bank earnings lift sentiment - Kitco",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRDdtS1Fvd1o0ZUxBTXMxRnFZR0hSM1ZBRjRQQnR2U0JIQjR0Wm9jOVJFWER6dzNPeUdJYzNrMDhEZkFmeGVfQ3F6c1F2MkRkbGx1RHQ2QmJlWlhJNWNVdzVxMjYwWTZRVEhvUDBjaGN4VktnRjlVUUZTQm5NanpQbXJuYl9jZmxHNTM3R1lWSEhGWGZ5bDdULW9vY1M?oc=5",
-     "source": "Kitco",
-     "published": "2026-12-02 13:42 UTC",
-     "age_hours": 14.7,
-     "ts": 1796218928,
-     "sentiment": 0.333
-    }
-   ]
-  },
-  {
-   "id": "geo",
-   "name": "兩岸與地緣政治",
-   "signal": -0.199,
-   "sentiment": -0.049,
-   "heat": 1.0,
-   "count": 30,
-   "exposure": {
-    "2330.TW": 1.0,
-    "0050.TW": 1.0,
-    "2317.TW": 0.6,
-    "2454.TW": 0.6,
-    "2382.TW": 0.6,
-    "2308.TW": 0.5,
-    "2881.TW": 0.6,
-    "2412.TW": 0.2,
-    "NVDA": 0.3,
-    "AAPL": 0.4
-   },
-   "headlines": [
-    {
-     "title": "Beijing's warm welcome for Kim Jong Un belies tensions over Russia and Trump - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ILTNUWG02cDdvYU1VSk13b09sTTU0MkxrX3NuLWh1ZXVfU2huVnBuR3l0a3pydUJCOVlIRVlBNDk1ZE9Oc09JUllvNFUzWjlPWkF2QXRRcVU?oc=5",
-     "source": "Taiwan News",
-     "published": "2026-12-03 02:40 UTC",
-     "age_hours": 1.7,
-     "ts": 1796265600,
-     "sentiment": -0.5
-    },
-    {
-     "title": "特朗普籲國會通過1.5萬億美元國防預算案 聲稱與中國軍費支出增加相關 - TVB",
-     "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOVjhqOXF4eFlhWkgwekpHNnItMWVJamFjMm55amowb1JlcTAycFI1dkZRZ1U4OGRHbEtJakJsRFZUcE9wSE00NERlOERyUWJYV1RlUEhfOTFfRHFNVjJTaGF3SWZ1OEUtY1B3QXE2d1N6SFlNcVlpVy1vU0FYREVXcXRyYTdXM3E5Y2w1LTBaV180dWkxRGJsTERseEdFeGs5TExFTzdIOVlxTGttdUMzTTVLajhqaUJyVzc2eFJ4Q0Fab0ZWazc4cW05UHQ3X3c5bm9jWlo3WmhXSUQ2TlM3RTk2a1ZkVnEtUzhYMFpNMDhKMldtNDBBQVgwYl9icC1zMmt3bE5QOU1nbjI3U2dzcTk1UndLdVlDV2JaYXAtbkk3d2xaZk1NamtaMkZrUUd3dmFXUTVCLXc4S2hHQmVhUTF2LWlmQ1FkdFVXcFF4b000cjdIM2JiYVBYRDZQWThwcmNXODRhRmtrcEliUmlPOS1iZHpFUXA1UEhIUTZKZzlqUzhzbkVkeENQTHRYNndiUTFaR3NmX2FvcllpdE5IN3ZyMnBGb0ZLRloyYlJSNk5UUQ?oc=5",
-     "source": "TVB",
-     "published": "2026-12-02 23:31 UTC",
-     "age_hours": 4.8,
-     "ts": 1796254260,
-     "sentiment": 0.0
-    },
-    {
-     "title": "高哲翰講座教授：鄭麗文去留與兩岸和平戰略考量 - 台灣華報",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yd09wM0E5WFE5T040MnNlSWNVa0JoMHlfVVhzM28ycUlsVnp5N3BQQjNlbEd0UlA5TUg3UWdrRVAtRUdKUVllZlhvX3gtWG5PWjRCY083YXljNXBpYkVGNEdJdTdqQlRyY2lV?oc=5",
-     "source": "台灣華報",
-     "published": "2026-12-02 22:32 UTC",
-     "age_hours": 5.8,
-     "ts": 1796250775,
-     "sentiment": 0.0
-    },
-    {
-     "title": "US-backed island nation accuses world's third-strongest military of naval intimidation as Egypt backs China's bid to bring Taiwan under its control - Business Insider Africa",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcjl6bWZjRTVEYzlRUWFxbTRJczVzZjhwcXdHeEpZTzZ6N21LRVpWdC1WU1NpWGNtTDlaZEZxbHNyNWVJdFZuaFRoRHZKMzVxNmUtLXY0Rzg2LXhjRVZON0VDVVRET2RFLWxQQzZmWEFTXzBjT0JSUVFFU28xQWlmYmFTRVlQWTNFejUyc3ZOeHA1WUpFVThZRXJ5c2ZIT2stM05wckpXVkMyOFBqeld1QXZ5LW1KZklwYzJ2S0VIaC1GZjBzZ0k1WEpzTnpwNHNWZ0dtQUVyVG16UQ?oc=5",
-     "source": "Business Insider Africa",
-     "published": "2026-12-02 21:19 UTC",
-     "age_hours": 7.0,
-     "ts": 1796246361,
-     "sentiment": 0.0
-    },
-    {
-     "title": "伊朗局勢｜據報俄專家正協助德黑蘭製造洲際彈道導彈關鍵零件 射程或覆蓋歐美 - TVB",
-     "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQZV9XNUpfNUo3NnNnOENTbl9uRnFUUlVDdEQxdXl5YVZXbE5PYlNTV1BVRW8wNHllVURiMDZ3UFg4RlU4bjNpZ28yQnBJMUhXZ1VqeVV2THNiZTVvNW9mLXVNY0gwTnNRMDZLN2FiTTRlbTQtTDM0WEJYWThFYWx4RkZCRFYtSEc1ZXZ4MnlzTDN1NDBfRUhTLUxiUXUwWmJxa0VWdGs0RnR5UTJBblptRVhOTmMwREx1dzJCQUJ4WGppTTNJQ3lKZ1VnMjlzR2N3VjRxU19QVVZwT0ZacHdoMGpsMGZlaHpfY0JGc3dlNHE3WHBKNXRHWlo3SEFSU19nTmhNMjZRLWlYVGxSQmhiUkRNNE5uZVZqSUJyT3NNTWhZS1JWUmdLSUFGRW16M09ESnhublJNY0NMSWx2eV9JN1kzcXZEcnVLQmdFc3NHUXpLQjQwX2YtU1dmMURSMmpmMWM3NTl1QXdRRDZ5dm5ZR0N2WTZQMEp4MDdORUg2NC1zM0E4Q3ZqZDZGbXA1SHJvNExISkdMZnFlYjBJR3hMemNITFRMMGhrdjMxLXhjMHJWUzFfSVYyNV9fSzI5RGlTRWdtR04xWlpTODlseXJFNWNVOFI2eE12Q3JhYVVXYw?oc=5",
-     "source": "TVB",
-     "published": "2026-12-02 21:04 UTC",
-     "age_hours": 7.3,
-     "ts": 1796245440,
-     "sentiment": 0.0
-    },
-    {
-     "title": "US-EU China talks revived, AI maths disruption: 7 global relations reads - South China Morning Post",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2RudTh4dW9lMUMzNzJCdGU4WFdDSGEtTVVvcDNKamctbTFSSnd6YnFYaFpIM2lUVGZkaUkyLTJlMUxpdDdrc0JPbnNMYXRYYXRld29DdHF2QXB2blhQVHlVdUxkbWNrYTF1VndvQllJeTYtNGx3V25RWDBabk1uT0x5QzNNX1pYeldsRnFYSmtMNTlZY1dQMW9qUTNieWcwZ0F6RE5xWWlXb1Q4Z3NNOXJ2MW94RmxYR2liM2ZGTlNPYlliMmFB0gHHAUFVX3lxTE1HZG51OHh1b2UxQzM3MkJ0ZThYV0NIYS1NVW9wM0pqZy1tMVJKd3picVhoWkgzaVRUZmRpSTItMmUxTGl0N2tzQk9uc0xhdFhhdGV3b0N0cXZBcHZuWFBUeVV1TGRtY2thMXVWd29CWUl5Ni00bHdXblFYMFpuTW5PTHlDM01fWlh6V2xGcVhKa0w1OVljV1Axb2pRM2J5ZzBnQXpETnFZaVdvVDhnc005cnYxb3hGbFhHaWIzZkZOU09iWWIyYUE?oc=5",
-     "source": "South China Morning Post",
-     "published": "2026-12-02 14:00 UTC",
-     "age_hours": 14.3,
-     "ts": 1796220016,
-     "sentiment": 0.0
     }
    ]
   },
   {
    "id": "ai",
    "name": "AI 伺服器與算力",
-   "signal": 0.198,
-   "sentiment": 0.148,
+   "signal": 0.216,
+   "sentiment": 0.166,
    "heat": 1.0,
-   "count": 28,
+   "count": 29,
    "exposure": {
     "2382.TW": 1.0,
     "2330.TW": 0.9,
@@ -3767,7 +3545,7 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMlE1MV9SVzJjMVctWkVWNjAwelFuUXhTNjNELVpqODBNdk96VE5FaG9JUjVtNm5aY3Z0VVlOMGJUS3V4WklONUdjWFF0anVDUFhTWlBNYXVoS093NDBDNU5SNVVKeGZVUTdYX1N6Z1dXdVBub1FCWnhiMFJwQVdkUWtkZFplcU42Q0U3OU9R?oc=5",
      "source": "CMoney投資網誌",
      "published": "2026-12-03 03:41 UTC",
-     "age_hours": 0.7,
+     "age_hours": 1.6,
      "ts": 1796269267,
      "sentiment": 0.667
     },
@@ -3776,7 +3554,7 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVoxNWpVNTVwU2txbnFSSVVtbDl1eUZSSkpHdDZ0Y0M3LS1LMWpPeFMtXzBfMVNrOGRiM203OXFKdmtjLUoyMUg4WmZRdjU3ZkN2MlByODhfaXNFd3FpODlLenVxSDBaUUlkX0NqcFd4SEx4WGx0el9tNzFOa3Z1Z054ajRfYW1McjVVV2FB?oc=5",
      "source": "CMoney投資網誌",
      "published": "2026-12-03 03:41 UTC",
-     "age_hours": 0.7,
+     "age_hours": 1.6,
      "ts": 1796269282,
      "sentiment": 0.0
     },
@@ -3785,8 +3563,17 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUWRoSjk3RFd0cll3M3k3NDJEU1hOUzBGS0R0VTFzbGg5bTY2emxyZV9HRmM3eWFUZDdZQ3ozWFhRYkdXdVhrMC10Umk5Q3RKX2RTam0wcEtmWFczaHNNMjNxRm1NY2VzYWp5dFZ5NTRGUEZQS1Uyc3FRQi1uOUV6R2JsUEJPYUhHOUtmelBB?oc=5",
      "source": "CMoney投資網誌",
      "published": "2026-12-03 03:41 UTC",
-     "age_hours": 0.7,
+     "age_hours": 1.6,
      "ts": 1796269272,
+     "sentiment": 0.667
+    },
+    {
+     "title": "【12/03 產業即時新聞】伺服器電源族群強勢表態，AI 規格升級點火、權值雙雄攜手大漲 - CMoney投資網誌",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTdPNXk5N0toRE1nR1dsbmx5X3NDY3h6c3YzT3YzeDhkalpKZ2pfNWJQTEh6a0J2T2lta04wNlg3ZkJWVWt5d000YWcwd3JnU3RpM19sMnpGQm9BY2NpQk5RR3haR25mWktUN29iZ1YxelFsLUNRQTJGMUdlNFhhY25NZ1lYNE9sTUJrNjFR?oc=5",
+     "source": "CMoney投資網誌",
+     "published": "2026-12-03 03:41 UTC",
+     "age_hours": 1.6,
+     "ts": 1796269291,
      "sentiment": 0.667
     },
     {
@@ -3794,104 +3581,312 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnpvV1A2X1hKekhtbVJ5N2dOLWZvbWtwRDc5eDJXX1FJTW5UWGZ6Nnp0S1RyZW14OHFXT19hUXZlRDBkNEJrNmdqM1I4cjUtTGtYdW5ib3VoRjN4TjlrVXZOV0ZhZXBfNUF5bEdmalJQMTNOa0pYS3pGYWQ3LWFDTkhwb083Y2RRb2hLRW5B?oc=5",
      "source": "CMoney投資網誌",
      "published": "2026-12-03 01:40 UTC",
-     "age_hours": 2.7,
+     "age_hours": 3.6,
      "ts": 1796262055,
      "sentiment": 0.667
     },
     {
-     "title": "【12/03 產業即時新聞】伺服器電源族群強勢飆漲 7.45%，AI 伺服器高瓦數換代需求點火、權值雙雄領軍大漲 - CMoney投資網誌",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1YyS2tQQWdzWXpfYVQ2Rm1uemJGMEJrMUFoNzRUUkJMM2tzc1FIZzVQVXhiaFZwaktZMVFtdE1RLW5taWVKZGFNNDFDWHVlV2VFTndHRy1CTFQ4R2lIS3MyUDJERmp3SGJROGRxM3FXcWlWN1c3MGVFYjdiQ3IxbzhENlQxWUhkTzdYbXFB?oc=5",
-     "source": "CMoney投資網誌",
-     "published": "2026-12-03 01:30 UTC",
-     "age_hours": 2.8,
-     "ts": 1796261426,
-     "sentiment": 1.0
-    },
-    {
-     "title": "US Private Data Center Construction Hits Record $105.2 Billion Pace - The Defiant",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0ZfdU5MbnI4eUhZSWxEZ3dGODFTdWJvdVFYcDE1MHhUY0tmcDNWZEppMzdPNlVKR3I3RmtRQVFhMFlJcWJkZ2xfUGNveVJFRUJXWGxfWVFhbEpNMHFKbWhJay0wQUNMRnFQYjF0eVZRdlpuaWJjZ1YxQTNwUDBpSGpOZXZMOWhxRnJfZk13empFUHlySUNwbVB4LU9LQTk2TkE?oc=5",
-     "source": "The Defiant",
-     "published": "2026-12-03 01:05 UTC",
-     "age_hours": 3.3,
-     "ts": 1796259928,
+     "title": "Alphabet Stock Forecast: AI Spending Weighs on GOOGL - www.equiti.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWFpcjRlUFNnMklqdW1RaS1qT21DV2RCX1FrZDZFRUQ0TUM1MTVaLUlJT2xKSWQyeEV6TGZDNGtMb0l4R2t5SDRHRDhqdkZEYmY4dERKMnVyN3hiaS1BLUF5eWRUeDZuS3lWSm4yQUlkOHlhRktFZlVWS2ptcGw1ZklPVFFfM0hVS1hvUGVXVDRsQ2pvRnRTMG9UX3g?oc=5",
+     "source": "www.equiti.com",
+     "published": "2026-12-03 01:42 UTC",
+     "age_hours": 3.6,
+     "ts": 1796262144,
      "sentiment": 0.0
     }
    ]
   },
   {
-   "id": "ev",
-   "name": "電動車",
-   "signal": -0.05,
-   "sentiment": -0.05,
-   "heat": 1.0,
-   "count": 30,
+   "id": "antitrust",
+   "name": "科技巨頭監管",
+   "signal": -0.214,
+   "sentiment": -0.145,
+   "heat": 0.69,
+   "count": 14,
    "exposure": {
-    "TSLA": 1.0,
-    "2308.TW": 0.7,
-    "2317.TW": 0.4
+    "GOOGL": 1.0,
+    "META": 1.0,
+    "AAPL": 0.6,
+    "AMZN": 0.6,
+    "MSFT": 0.4
    },
    "headlines": [
     {
-     "title": "【楊方儒專欄】九合一選舉後的AI政見兌現時刻，每個縣市都該設立「AI長」！ - Knowing 新聞",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfZGNEbXh3eTRGZkc4RThCbldDU2hON0Z4YThzWmM5dWhQV2VfLXFGcllDZzRBcDFEaXlwSkhfbTdwSTVvd2JVQnJhczQzYWVZRzlrclY5Q1p4TVpWdDdQMDN1QWlrZHBGY3Z4ck43Y0NsM3NJOVE?oc=5",
-     "source": "Knowing 新聞",
-     "published": "2026-12-03 03:45 UTC",
-     "age_hours": 0.6,
-     "ts": 1796269500,
+     "title": "Regulating AI Well Requires Paying Down Our Regulatory Debt - Tech Policy Press",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPckdFYlJfZktVVC1NSTk1QzFhWHhmU0xrMF9FRTZjZjlnel9SRDNpbjVNTE5oT2lLRWIzQ0FYLUk4bnFhWnBYV1ZSV3BHT2E5dUJNa0NQck80WUVwVDc3QVJ2bFlHYVhnTl9yOWdWT0ZiSDRQVTlST2NPU0NyeERJSXhfaExyamR3amtFdw?oc=5",
+     "source": "Tech Policy Press",
+     "published": "2026-12-02 19:14 UTC",
+     "age_hours": 10.1,
+     "ts": 1796238895,
      "sentiment": 0.0
     },
     {
-     "title": "EV Sales Crashed 41% In January—But These Brands Still Grew - InsideEVs",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50Tk5pTjBxb1Q0X3R0ZkZla3dGTlVha2JsT1ZHRktyb1ozZnVRbTlXM3BxWXdQWWp5cnQwSTI4Z253ZVZMZS1rcGd4bXpPWXU1QmFWYWdnM3p2WXdYSkhsVkowQlpxS2JYR3k4?oc=5",
-     "source": "InsideEVs",
-     "published": "2026-12-03 00:52 UTC",
-     "age_hours": 3.5,
-     "ts": 1796259159,
-     "sentiment": 0.0
-    },
-    {
-     "title": "South Korea boosts EV support as domestic market share falls - upi",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNenMzdFZfd3paU29peFNTUjd3bmhzLWU5RERBd0VWV3BYcVNwbGQ3VVI3b3lPNGZHMGE5WUt6T3hoenFEWGRmVGdBank0eDM5eXM4b29nemFtZkRkRXR1Z0l5YjZZcEl2MVc1ZVM3VVp6ZFh3QUZjZ3JVWl9sQXl3OTkwak00ZEJQSHB4Y3hnd2Q0M2VuSWF2edIBngFBVV95cUxOM3k4RVVjc08xdG9nQzVzazM2a2VUMmJ6cEIxbzV4bXVaUzhpQTV2ODl3MFhaRVMxQ2IxUk5Td0VENUkyaXNWTU9uOUphZ1VZd0ZDUUFMc0xpSVA3V0h2d3RXWEI2clY3TlZsUVlOaTdWRzUzQ0NDdUhpcWZKMUxRd3YzX2lTT1ZJbktQTk1IcVR4T3dyVUcwRVd1b2NVdw?oc=5",
-     "source": "upi",
-     "published": "2026-12-03 00:34 UTC",
-     "age_hours": 3.8,
-     "ts": 1796258093,
+     "title": "Why State AGs Belong On Every Antitrust Risk Checklist - Legal 500",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd2w5QmtBSzJHTzRmRXlHZFU3b2xYUmF4dWZ3cy00WUhwUVhZV1VwRDB6Y3ktMTgwS2ROV3ZvVVBDbUZxTkpvQ19EY2FyS05EZXp1T0ltcTFXOVJHcXpCcGIzbjc4bGRxMGkzTFdPdlFPakU1Tlp0MWFZeGVvNnh5YmFzU1B6RWY2R0tVWFEzMFZvTGl0NDUwdVIyVEJoVk5NdzRWaVpvRWwtZV9nTlpvdlVVcnQxN3FWSkFWcExJb045YnlyZl8tXzU2RGg?oc=5",
+     "source": "Legal 500",
+     "published": "2026-12-02 16:17 UTC",
+     "age_hours": 13.0,
+     "ts": 1796228261,
      "sentiment": -0.333
     },
     {
-     "title": "Automakers Shift Toward Hybrids as EV Strategies Change - Mexico Business News",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYk9TdFdGS1hFMlhhZWZwVlQ3dDFnamVqd21JaTAzRDJfYmRTbEtPdU9OOXdaVjRjNHpwcEdCeHc2M1pvVmdoV0RqdkF1THpMaC1CWmxiLXpEOWUyU3pZUkNJbUdMcXVqZE1fdzNjX0NoMEhDdk5sbmd1TVdlcGRuV0dxRl9FOTVaMVpnV2Q0RUd2djdmUU94aGVCQkk?oc=5",
-     "source": "Mexico Business News",
-     "published": "2026-12-02 22:07 UTC",
-     "age_hours": 6.2,
-     "ts": 1796249226,
+     "title": "Rapporteur changes big tech bill in hopes of unlocking vote - Valor International",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZUl4ZFRvRjdTMzYzU0xkUkpCdEFJRnVKMF9Ecm81TVJOZldTRGxCSk51ejkyTTNvZklpNXBTRVlBZ3VEZHZSLWdySTVraTJDNVZKQ3RIelVSWmh3czI0OWlhajFjNERHQm1uNGl6ZkFsM2NybWV1VDQtM2RjMWFGRjQ0UTFLcWRRY3dYTExNV2o1V1FMRHIwUUl0U2NUaUNhbE1VNUxOTDdyYllTaHBFSEdCblRadUFWM3FMVG9vODY3VkozeEHSAdQBQVVfeXFMTlREVHhrMVBwazJWa1JlMW1leW5zdzBkOC1YbWl2UG5ITjRiR1hNWnVOMk0yUUFQWDlFeFJpcnRKYXZ4SGk5T1lKZW1weWxnWHpxeldOcDdYcGloODZMNU1BQk9wR1liLW4wNlB6VE91cXdRZ2xBQkNGb2QzNFFsQlZmTzBSU0tjRXFiZXZuNjFwZ2M0RlRtOFNpTWJMWHBKTmhZRDhGYW5YN0FiV0N6UzJUb0IwNzVoU3NtZHBhWHJyS3RWUzlkeG9SbUZqNWx4Z1hWWXM?oc=5",
+     "source": "Valor International",
+     "published": "2026-12-02 14:19 UTC",
+     "age_hours": 15.0,
+     "ts": 1796221167,
      "sentiment": 0.0
     },
     {
-     "title": "Hybrids Hit a Record 19% of U.S. Retail Auto Sales as Gas Prices Bite - Latin Times",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1VXNXA0SFJLVTBtbGM5emZmUGlQcXNhbGljVGhPN3hFcTF6cWxwdDJLaGdFQnk1REhGNG5zOVBNQm5CWFZmSDR6V2Y1RGdSUHVBM1ZVamJuSzFwQWZMZzczcGlzcHlmUWdDUEVOLVNJWnVGdnZYWEg1a3dXUlJLT0EwWQ?oc=5",
-     "source": "Latin Times",
-     "published": "2026-12-02 20:36 UTC",
-     "age_hours": 7.8,
-     "ts": 1796243763,
+     "title": "China's Market Regulation Administration Previews \"15th Five-Year Plan\" Antitrust Rules: Platforms, Chain Leaders, and Pharma All Included, With Plans to Pursue Individual Liability - BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kT2FXVDJtaUdZUTFvMHdUNXpBQWs4TG1JZ3IxMTRadENSbXh3SUZyUVlHb0xoZWptVTIwTHB2OVBkYzg2Y05IOXA3R2MyUFVsc1pkdzNubV9HRDVic3lSMEFlWW8zZTdvdUdPc2J0Vk51UkFyZnc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-02 08:35 UTC",
+     "age_hours": 20.7,
+     "ts": 1796200500,
+     "sentiment": -0.333
+    },
+    {
+     "title": "The Revitalization Of Section 8 Of The Clayton Act - Legal 500",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3U3M18zMkI1a2QxbVZZeVp2MWhfYUNQTU5TUzRnVExnRzdIMXBaVFJJUjUwaFhRVUl4Z2pwS2Q3LVZUZGJRUXQtUTZhcXFYM0o4RkJlUEdMTHQ3UXp5QS0zX04xUEJhbUpiR2RNaEhoQlpjcGZfNUlMZnpuVG1VVjJQajduSHFxOGpLVlB6UzZRaWN0U2dLVjFMZzlrLTlyTktnTVVkV2hpZUtGbU1WaFp2cTlmazR1T2VFWnp5bVA1M05qcGVrNTV5VQ?oc=5",
+     "source": "Legal 500",
+     "published": "2026-12-02 08:26 UTC",
+     "age_hours": 20.9,
+     "ts": 1796199986,
      "sentiment": 0.0
     },
     {
-     "title": "EVs outsell petrol cars in EU over a full year for the first time - The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2t6NzZYeHk4WjJ4NlYwTXQ0U3Ffc2ZwYno3Smp2M0FuVFZBSEhVX0hUZzFaUlk1RjgzaXB0RHAwRTlRRzRMSW9JRFdNZ0ZLS3p4WE9fOU53bWhFXzBpSVZ4NzBidDdOMkdKTFBKRnJmREVUWHlIQkEzTkdQMno3bUE0Sy12TnVncy1hV3VmQXNoMmc0YWVNQjVmV2g0WWZ6?oc=5",
-     "source": "The Guardian",
-     "published": "2026-12-02 19:19 UTC",
-     "age_hours": 9.0,
-     "ts": 1796239140,
+     "title": "AI 停建恐釀衰退 桑德斯反嗆：科技巨頭早該想到 - TechNews 科技新報",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTUhFS0J3cEZSQ3JXMFhwVWg1elhSbW5pZWlCd0d1SjRxWFZyZkhaRC1WWXUtNTl5NTljUVJRQ0dibmVjMndDZW9NX2w2WDV6VFBsbkljUG1LM2h5QTBTdzVlLUJLeGF4TWJ4VHhBYjZNM2FYbEZrN0VKMlZ1RUhJclVkX0QtRURDb0g0VXJqdUpNOUhKLUlBYlQ5YTE?oc=5",
+     "source": "TechNews 科技新報",
+     "published": "2026-12-02 06:52 UTC",
+     "age_hours": 22.4,
+     "ts": 1796194367,
+     "sentiment": -0.5
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "name": "金融與壽險",
+   "signal": 0.201,
+   "sentiment": 0.201,
+   "heat": 1.0,
+   "count": 29,
+   "exposure": {
+    "2881.TW": 1.0,
+    "0050.TW": 0.2,
+    "SPY": 0.2
+   },
+   "headlines": [
+    {
+     "title": "富邦金法說後跌3％　國泰金陷百元保衛戰 - ETtoday財經雲",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVDF5SHVIYzZhdVkxSDAyZF9sbjd3TTBuTlhqbGhyU2lmMmRIeklVR3AwN2VCQTFjLXpYZV83NHAxbVhkRmFIbktLazdObHZiZGfSAVBBVV95cUxNRGpWaVFiTDhoYlFtcDE0MG9lSkZpN1BQd25ybEdKUHBIaWUxY0xEWDdyWWZSR092VFdUUFRrbEpjcDZvdmNYR3RNdHhDXzVvZw?oc=5",
+     "source": "ETtoday財經雲",
+     "published": "2026-12-03 01:58 UTC",
+     "age_hours": 3.3,
+     "ts": 1796263080,
      "sentiment": 0.0
+    },
+    {
+     "title": "ICICI Bank Limited (IBN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yYTd5anN5bjFIWTZrZU1LQmFCbHZ6MlNOeWl6SUwycGFLOVF2N0RldWNDd0tra1JyTHljSTAwdnl1cE9YY3lhN25nUGVtcnpf?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "published": "2026-12-02 16:00 UTC",
+     "age_hours": 13.3,
+     "ts": 1796227211,
+     "sentiment": 0.0
+    },
+    {
+     "title": "Why Did National Bank of Canada (TSX:NA) Fall 1.961% on December 1, 2026? - kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2kwUU9pNHNKRzczWHFIc3UyMTRydHZDYzhsNG5xd1RpczdTcVJvQUpfbUp1OUlPem5wa2duNmM4Ykl6Zl9TNU02TEpadk9xa2lVTGZzZEVUQlZ1Q2R3Z3JSTUw1TG1Vbld1QmhTSjlqcnB5dEZneDIxTjhJWjVlR0JpcXdUZGtaeDJ3NHBKaFhQSmZMR0JQMFFJQjByejdfbmc?oc=5",
+     "source": "kalkine.ca",
+     "published": "2026-12-02 13:39 UTC",
+     "age_hours": 15.7,
+     "ts": 1796218740,
+     "sentiment": -0.333
+    },
+    {
+     "title": "Scalo ranks 7th for cooperation with the financial sector in the IT@BANK 2026 Ranking - EIN News",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNF9LdG82OVo5RzZDNjBmZnJoMDlqRnRYTzM0RnJFdHl0WXpBVjRJNUI2T2Y1LTh0TnJZaFhIN1FDOW1RVTlublptNnduRmNXaWFSRVhnUlBQbXVicjkzd0Qtcm9vQUQ5TmhaU2lvenhsVFdRT2ptYlVZN1FWNUE4Rmp4T2R3RjdQZExoVHJDSUhGYXZ3bjRYWVYzZnh6ZDVtYU1WNTVJdngzU1c4Z0hlU01fdm9LbHI2Z3lNNkRVUUtfSnBqV3c?oc=5",
+     "source": "EIN News",
+     "published": "2026-12-02 12:36 UTC",
+     "age_hours": 16.7,
+     "ts": 1796214960,
+     "sentiment": 0.0
+    },
+    {
+     "title": "Scotiabank’s quarterly profit rises on Canadian banking, CEO warns of cybersecurity concerns - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmVmNmpFaHdLZV82ZVItcjk1eFJzdWtPTmRmTmRfVU0wcnNLdmswRFhMUkc3dkNUWlBnaUdpOHFnS3ZZTDlCWGFCZ3Z2NHBRRzFoenZpV09tT1BRX2p6bjJiRkFjSzVrTWVrcTNoZDJsNi12bUFQUG5FQk5JclBhWGwtX0ZLeEZXQ3dfd0I5eFFjV29fT1d3XzZLbXl6MmxxWk8xb2Fsa21xUQ?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-12-02 11:37 UTC",
+     "age_hours": 17.7,
+     "ts": 1796211433,
+     "sentiment": 0.5
+    },
+    {
+     "title": "Europe’s Banks Are More Profitable Than They Have Been in Years—Can They Stay That Way? - International Banker",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObERXSUI2N3RCS2haSDg3bFNKSm5yZUVCUmJ0QkRRWkpJZWxOSzJqN0lpSFdhbXJ4ZTRIaGNyeGExdENpUk0yeU13V1g4VkJuWnVRaTNYWWtsOFVFdFNkbTBfS2szWG9ZS1hfZDNna2tyM29yM0U5aExxbVV3VGNuVU1jYzNaZjE3T2h6N1RubDJFc3ZDS0VoVHV1d2dzS3NXd3UtTExkMy01emhXNlVRaUltSWd5RzcyLWdKM2hSVmRHZFJ0?oc=5",
+     "source": "International Banker",
+     "published": "2026-12-02 11:32 UTC",
+     "age_hours": 17.8,
+     "ts": 1796211178,
+     "sentiment": 0.0
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "name": "兩岸與地緣政治",
+   "signal": -0.18,
+   "sentiment": -0.03,
+   "heat": 1.0,
+   "count": 30,
+   "exposure": {
+    "2330.TW": 1.0,
+    "0050.TW": 1.0,
+    "2317.TW": 0.6,
+    "2454.TW": 0.6,
+    "2382.TW": 0.6,
+    "2308.TW": 0.5,
+    "2881.TW": 0.6,
+    "2412.TW": 0.2,
+    "NVDA": 0.3,
+    "AAPL": 0.4
+   },
+   "headlines": [
+    {
+     "title": "Beijing's warm welcome for Kim Jong Un belies tensions over Russia and Trump - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ILTNUWG02cDdvYU1VSk13b09sTTU0MkxrX3NuLWh1ZXVfU2huVnBuR3l0a3pydUJCOVlIRVlBNDk1ZE9Oc09JUllvNFUzWjlPWkF2QXRRcVU?oc=5",
+     "source": "Taiwan News",
+     "published": "2026-12-03 02:40 UTC",
+     "age_hours": 2.6,
+     "ts": 1796265600,
+     "sentiment": -0.5
+    },
+    {
+     "title": "特朗普籲國會通過1.5萬億美元國防預算案 聲稱與中國軍費支出增加相關 - TVB",
+     "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOVjhqOXF4eFlhWkgwekpHNnItMWVJamFjMm55amowb1JlcTAycFI1dkZRZ1U4OGRHbEtJakJsRFZUcE9wSE00NERlOERyUWJYV1RlUEhfOTFfRHFNVjJTaGF3SWZ1OEUtY1B3QXE2d1N6SFlNcVlpVy1vU0FYREVXcXRyYTdXM3E5Y2w1LTBaV180dWkxRGJsTERseEdFeGs5TExFTzdIOVlxTGttdUMzTTVLajhqaUJyVzc2eFJ4Q0Fab0ZWazc4cW05UHQ3X3c5bm9jWlo3WmhXSUQ2TlM3RTk2a1ZkVnEtUzhYMFpNMDhKMldtNDBBQVgwYl9icC1zMmt3bE5QOU1nbjI3U2dzcTk1UndLdVlDV2JaYXAtbkk3d2xaZk1NamtaMkZrUUd3dmFXUTVCLXc4S2hHQmVhUTF2LWlmQ1FkdFVXcFF4b000cjdIM2JiYVBYRDZQWThwcmNXODRhRmtrcEliUmlPOS1iZHpFUXA1UEhIUTZKZzlqUzhzbkVkeENQTHRYNndiUTFaR3NmX2FvcllpdE5IN3ZyMnBGb0ZLRloyYlJSNk5UUQ?oc=5",
+     "source": "TVB",
+     "published": "2026-12-02 23:31 UTC",
+     "age_hours": 5.8,
+     "ts": 1796254260,
+     "sentiment": 0.0
+    },
+    {
+     "title": "高哲翰講座教授：鄭麗文去留與兩岸和平戰略考量 - 台灣華報",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yd09wM0E5WFE5T040MnNlSWNVa0JoMHlfVVhzM28ycUlsVnp5N3BQQjNlbEd0UlA5TUg3UWdrRVAtRUdKUVllZlhvX3gtWG5PWjRCY083YXljNXBpYkVGNEdJdTdqQlRyY2lV?oc=5",
+     "source": "台灣華報",
+     "published": "2026-12-02 22:33 UTC",
+     "age_hours": 6.8,
+     "ts": 1796250816,
+     "sentiment": 0.0
+    },
+    {
+     "title": "US-backed island nation accuses world's third-strongest military of naval intimidation as Egypt backs China's bid to bring Taiwan under its control - Business Insider Africa",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcjl6bWZjRTVEYzlRUWFxbTRJczVzZjhwcXdHeEpZTzZ6N21LRVpWdC1WU1NpWGNtTDlaZEZxbHNyNWVJdFZuaFRoRHZKMzVxNmUtLXY0Rzg2LXhjRVZON0VDVVRET2RFLWxQQzZmWEFTXzBjT0JSUVFFU28xQWlmYmFTRVlQWTNFejUyc3ZOeHA1WUpFVThZRXJ5c2ZIT2stM05wckpXVkMyOFBqeld1QXZ5LW1KZklwYzJ2S0VIaC1GZjBzZ0k1WEpzTnpwNHNWZ0dtQUVyVG16UQ?oc=5",
+     "source": "Business Insider Africa",
+     "published": "2026-12-02 21:19 UTC",
+     "age_hours": 8.0,
+     "ts": 1796246361,
+     "sentiment": 0.0
+    },
+    {
+     "title": "伊朗局勢｜據報俄專家正協助德黑蘭製造洲際彈道導彈關鍵零件 射程或覆蓋歐美 - TVB",
+     "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQZV9XNUpfNUo3NnNnOENTbl9uRnFUUlVDdEQxdXl5YVZXbE5PYlNTV1BVRW8wNHllVURiMDZ3UFg4RlU4bjNpZ28yQnBJMUhXZ1VqeVV2THNiZTVvNW9mLXVNY0gwTnNRMDZLN2FiTTRlbTQtTDM0WEJYWThFYWx4RkZCRFYtSEc1ZXZ4MnlzTDN1NDBfRUhTLUxiUXUwWmJxa0VWdGs0RnR5UTJBblptRVhOTmMwREx1dzJCQUJ4WGppTTNJQ3lKZ1VnMjlzR2N3VjRxU19QVVZwT0ZacHdoMGpsMGZlaHpfY0JGc3dlNHE3WHBKNXRHWlo3SEFSU19nTmhNMjZRLWlYVGxSQmhiUkRNNE5uZVZqSUJyT3NNTWhZS1JWUmdLSUFGRW16M09ESnhublJNY0NMSWx2eV9JN1kzcXZEcnVLQmdFc3NHUXpLQjQwX2YtU1dmMURSMmpmMWM3NTl1QXdRRDZ5dm5ZR0N2WTZQMEp4MDdORUg2NC1zM0E4Q3ZqZDZGbXA1SHJvNExISkdMZnFlYjBJR3hMemNITFRMMGhrdjMxLXhjMHJWUzFfSVYyNV9fSzI5RGlTRWdtR04xWlpTODlseXJFNWNVOFI2eE12Q3JhYVVXYw?oc=5",
+     "source": "TVB",
+     "published": "2026-12-02 21:04 UTC",
+     "age_hours": 8.2,
+     "ts": 1796245440,
+     "sentiment": 0.0
+    },
+    {
+     "title": "Taiwanese Semiconductor Company Files Tax Abatement Application for Brazos County Project - The Texan",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxONUQ4YUI5WXcwbnlhdkxoLUQxV1Vfc3lScW1RNlJFZnZuY2Q2UmFqakdlTnFEM1lTalhhX2VRLWF2eGdEbkVWMXdtbTU1MnJFUnpaLWUwc0tUUWhzcGQ5UDBtaFNiSEJJcVlBTFdQZVVRYlZzMWp1dkFqNEFtZ2s3T3Z0d25ySWNEYnpNNUI2MzlCMDd6YWNhWU9rVi1sekRac2tVeTBPT0lYSUlmNEp6SWRlaExXZ3ZVWEdSb1VPMl85UUtpVjZMeWxNcXc3Vy1JSFA1blJjanNZb3o1UTdXdHp3N2JWcGdSeVRIU0pGdWpBWWxIYXloeUlYc2wyUVNzOHVpZEMxZlBtS211VHFvNmVoUU42bnla?oc=5",
+     "source": "The Texan",
+     "published": "2026-12-02 16:39 UTC",
+     "age_hours": 12.7,
+     "ts": 1796229540,
+     "sentiment": 0.0
+    }
+   ]
+  },
+  {
+   "id": "iphone",
+   "name": "iPhone 與消費電子",
+   "signal": 0.018,
+   "sentiment": 0.018,
+   "heat": 1.0,
+   "count": 30,
+   "exposure": {
+    "AAPL": 1.0,
+    "2317.TW": 0.9,
+    "2330.TW": 0.3,
+    "2454.TW": 0.3
+   },
+   "headlines": [
+    {
+     "title": "蘋果摺疊機iPhone Duo銷量反超三星，為何供貨吃緊仍賣翻 - 瘋先生",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LQzE3UlB5c2U1S2ZBSE1rZUlQMjdreW90R29CdXIzVHdrQkNMeUZmTzBqdzdOdm1kYkU5RHdIOXE4dE9Ic1NUTnNBS2FXM1cwQUpaVVNUekNHd3VBdThNdA?oc=5",
+     "source": "瘋先生",
+     "published": "2026-12-03 01:47 UTC",
+     "age_hours": 3.5,
+     "ts": 1796262479,
+     "sentiment": 0.0
+    },
+    {
+     "title": "Apple 第三季度硬件銷售創新高，服務訂閱人數突破 15 億 - Techritual",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDeG5zLU5Keml2Wm9IcW9iOWt2ZUJCLTdOeUJ1bDl5dnJpbEdjdHBQRnB6UnV4NjlrdGdZV204R3M4MHFwRWNIemszQmFLYTRVMHdpNEx0VDM?oc=5",
+     "source": "Techritual",
+     "published": "2026-12-02 22:08 UTC",
+     "age_hours": 7.2,
+     "ts": 1796249336,
+     "sentiment": 0.667
+    },
+    {
+     "title": "Apple stores face iPhone Duo repair parts shortages as foldable demand outpaces supply - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnFsSzFKTFQ0WUdxc2YxZVhraVE0MEtpUEVzUTh4cjdTVHUtS195cEdHR1Z3cnpGTHhSM3hnNEl3RWlBdlM4OWxacVBaYVYzRzFQdHFtdml5QkdSamNTdG54b1FHb0t4S2VrN1U1a0ZkcUUtNFZxMzRZb3FtWi0yeHQzaF9ONVoteWR2SEhDOA?oc=5",
+     "source": "Traders Union",
+     "published": "2026-12-02 21:24 UTC",
+     "age_hours": 7.9,
+     "ts": 1796246674,
+     "sentiment": 0.0
+    },
+    {
+     "title": "The iPhone Duo Beat Samsung's Fold8 Pair by 37% in Week Three - Memeburn",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUtySjVkSDJZbUZ3dXdFVVhTbDBDUDNhLUdyZjNBRHFLa3JwV3d0SXFobDJ5WTZ5cU9JOENaczdxWU5FSi1ER3ZndGZyTUJiU0FILTRVNDdPRVBIUm5WN0lseFgtbXNlQlNYam5EZ3hBTUVWV3MzMy0tcFV1ZTk3VUZnUHlPV0RZ?oc=5",
+     "source": "Memeburn",
+     "published": "2026-12-02 17:25 UTC",
+     "age_hours": 11.9,
+     "ts": 1796232354,
+     "sentiment": 0.5
+    },
+    {
+     "title": "Galaxy Fold8 outsells iPhone Duo in initial foldable smartphone sales, but Apple is quickly closing the gap - Mezha",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLVV3MVdxYVZBRTVjVHF2Rlk4Qlplb1VHclBxd2VWcml2OXkwWFFiSFB4VW94YkZ5dlNTUk5SaC14OXExWnV5cTd1ZGg0aDBmUk9UNlA2am51Q2wxODF4aC1aeElyRTBZUXFzSWpvc1VrV3lXUDFrSWNEczRWNWJIUXkxZVlLUdIBiwFBVV95cUxOUVhqRWdWWGZwYlFiUE5KcURCbkhvdy1wa1lpdFZGVE8yRkJ5SHhZRl9OQ1NkQ01kUF91SUdpX2RFdVl3WDV4V2tIU0Y2Yk10MHA2dHJDdnhWaE9oZHAxZEQ2MHJrSGUyeUg5S0FJeXlYdGN1Y2lCaEFOaGdhYjRoT2I2V2xvSFNRbExn?oc=5",
+     "source": "Mezha",
+     "published": "2026-12-02 17:10 UTC",
+     "age_hours": 12.1,
+     "ts": 1796231400,
+     "sentiment": 0.0
+    },
+    {
+     "title": "Duo中國銷售崩盤！蘋果傳減產 - 鏡週刊Mirror Media",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pcUZudlRQb3BUcmRVMkw2N2k5dV9sTDZxV0VXVm1rVGQxa1FfbGVWUFJfNXBYa3ZIeGdSbkxDMEpjTG0wbDdrUzhqc0pMZDZBQmxaZGdkQ0UtUS0zdXc?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "published": "2026-12-02 13:10 UTC",
+     "age_hours": 16.1,
+     "ts": 1796217000,
+     "sentiment": -0.667
     }
    ]
   },
   {
    "id": "rates",
    "name": "利率與央行政策",
-   "signal": -0.031,
-   "sentiment": -0.031,
+   "signal": -0.016,
+   "sentiment": -0.016,
    "heat": 1.0,
    "count": 30,
    "exposure": {
@@ -3910,20 +3905,20 @@
    },
    "headlines": [
     {
-     "title": "澳幣：降息預期重新定價或提供短暫支撐 - 德國商業銀行 - www.tmgm.com",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSHhrZlNzWVE5SktobjJJOXE4NFkwUjMtN1FIWld3M2hhOE1TejQ5US1RWWZqcWYtNWNhVkZJdVoweWw3SmgxM05MdHlOZjE3QWJmMzI3bTIzMGtXdVBEYWVZRUFUbVhJcm4xV1ZVa1RaWDc0S1NGenlWRExjbEdWVzRkbFFhVG5ZSy0xdFQ2YkVzdmt1MUg0NVltZUJIdHJLTDl4YVBFdU45dTh6UkdiLW5sc2J0aGN6dktRXzItbWI4MkExQ1d2YW5Wbl9zTVl2elBFWEhiZW4xek0?oc=5",
-     "source": "www.tmgm.com",
-     "published": "2026-12-03 03:07 UTC",
-     "age_hours": 1.2,
-     "ts": 1796267224,
-     "sentiment": 0.333
+     "title": "市場還在等下周Fed升息 已有交易員下重注押明年底前降息 - Yahoo 財經",
+     "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNRWlPNmQ0UnBHRDE0Qm55amtkMGZVWDZpUGFyMDZ1dDFNNnhScTR2VWhicXFRdkdSQjNCTmhKakZTcDYtOTRxc0NpV2VWcmlYNTFmYXdsRm5yS09UVEVNSklxM2RHNmdHbXhsSjVuYlNTU1J1NHJVUmFORlROazdaeVVWb0JNSElTLTN4cHZITl80QnlaMVJuanE0amFheURtUjJTdDBOdEZ3NGxjejZPc1lvekNJck1OYnNLZXVmU1EyNVVXNFV5cGtHbS1ab25jTE5LSkY3VlZ4WWYzV1poeW1kdHp4ZTZlY3ZvNWRYYzN5Y3Mtd0d0aW5Ibzl0OElTR2RyeHhtcTAwZWljcFo2bGZCY3JoYXlyMjNEQ1g3VjZyLWVjdVFaSDJxMC14Rm15Wm9BdVFWZ3lRTzNrbXpUSThNNi1HdnY1R05fTGh4eFBLVkNwTWZ3cHJPX2poaWh2S0RBZUFSQ2xtLW5VOVRMVE9RT2FOeXlsSFRvczhYUXVCS28?oc=5",
+     "source": "Yahoo 財經",
+     "published": "2026-12-02 22:20 UTC",
+     "age_hours": 7.0,
+     "ts": 1796250002,
+     "sentiment": 0.0
     },
     {
      "title": "Trump tariffs may complicate Fed policy, pressure S&P 500: report - Crypto Briefing",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNW0tbnRvUjFnWlJ0cnZhOExsSjc4V0IwSFQ1RG14U3pJTEdrWk9PTDAwVkhhVUtMQ1hUdDFzMmx6QVc5ZWpJRURlTW5mOUJRcHNYQ19KQXBsZFVSWVY1ZUtfaklBc1U3UzNNMFFycGxGUHI5SktTcFNMS05TajFVdEdWMmpMUVp6WEdYcDBhWjRkNVZO?oc=5",
      "source": "Crypto Briefing",
      "published": "2026-12-02 21:02 UTC",
-     "age_hours": 7.3,
+     "age_hours": 8.3,
      "ts": 1796245337,
      "sentiment": -0.333
     },
@@ -3932,25 +3927,25 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY19Mem1fSXYzLTlQOVY4S0ctRGhFLXB3T2h6YTVWVW84ZGx4cldXM3B5XzZxUFNPUTRJRGJoT3pUWWViV3NtN2YyS0puQnRSQkdRRWRiQ25TdGU1U2NhdGxpQU11b0laeThmS3k2WFBsRlR3b2tPd3RwMEszRlZ2Q01XUXVKM2Jza29BbHNXZWJWdEM5VGo0VzBiUUZvUkZG?oc=5",
      "source": "Coinpaper",
      "published": "2026-12-02 19:18 UTC",
-     "age_hours": 9.0,
+     "age_hours": 10.0,
      "ts": 1796239119,
      "sentiment": 0.0
     },
     {
-     "title": "Gold Price Forecast: How Will the Fed’s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy? - Moomoo",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeUlHVjZ4TWhveXRCTG1HMU4wVkIzd2pFVDJaaWd4VWxZdjh4LXRjYzRUVUF6RlRLN3g4bWpuelBrbWMxSDl5ZUwta0hzT3V6amJISW11QVVoVTJZQnNRQ2JnRkZvcG9ZNmJnR2NUMnFYT25tWUFPWm4yTzJ0ak1NdFE3MU1wS2lsVFMtTG84OEdMRDVycjVsaW10QQ?oc=5",
-     "source": "Moomoo",
-     "published": "2026-12-02 18:14 UTC",
-     "age_hours": 10.1,
-     "ts": 1796235276,
-     "sentiment": 0.167
+     "title": "The Fed faces a difficult dilemma, and the market is holding its breath awaiting the interest rate decision. - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUThzN3ZneWRla25fc2NRM3dIM09KcUdtTDBlclFOYS1tV2E1MUV6dFpKbFU5NVQ1RWczSFdFNUhJRVB3MmlNcWJtaXQ0RndQSU1oZ09iUlY3NC1RTXJId1lha09IZko2LTJDQmtsN2Q2bmVLNVFScmRNZFRVa19ZVVJhLUlMTlNjVl9fTXpaYjJjMUt0Sml3YUZnWGs?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-02 19:09 UTC",
+     "age_hours": 10.2,
+     "ts": 1796238547,
+     "sentiment": 0.0
     },
     {
      "title": "The Fed Is Expected to Rates Again: Here's What It Means for Savers | Banking Advice | U.S. News - U.S. News & World Report",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHZobHBQQjU1SWZtRk52M1Z6SEVfSU1xZFlaNXdtYkxEMFlaVHhDb0FfQ2VWOTYtMzFmMmVteEJraS1mU3dqMTVFVFdHSExKQmhRNEJpOGVyUTc2SXlDVGh6QndjVXBDTENnRW92eVhIcG5CZjk2RExDdWJ3TkRPWG9ZV0ZnT0JYTkYzVjdR?oc=5",
      "source": "U.S. News & World Report",
      "published": "2026-12-02 18:04 UTC",
-     "age_hours": 10.3,
+     "age_hours": 11.2,
      "ts": 1796234640,
      "sentiment": 0.0
     },
@@ -3959,78 +3954,8 @@
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
      "source": "Chase Bank",
      "published": "2026-12-02 17:40 UTC",
-     "age_hours": 10.7,
+     "age_hours": 11.6,
      "ts": 1796233210,
-     "sentiment": 0.0
-    }
-   ]
-  },
-  {
-   "id": "iphone",
-   "name": "iPhone 與消費電子",
-   "signal": 0.019,
-   "sentiment": 0.019,
-   "heat": 1.0,
-   "count": 30,
-   "exposure": {
-    "AAPL": 1.0,
-    "2317.TW": 0.9,
-    "2330.TW": 0.3,
-    "2454.TW": 0.3
-   },
-   "headlines": [
-    {
-     "title": "蘋果摺疊機iPhone Duo銷量反超三星，為何供貨吃緊仍賣翻 - 瘋先生",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LQzE3UlB5c2U1S2ZBSE1rZUlQMjdreW90R29CdXIzVHdrQkNMeUZmTzBqdzdOdm1kYkU5RHdIOXE4dE9Ic1NUTnNBS2FXM1cwQUpaVVNUekNHd3VBdThNdA?oc=5",
-     "source": "瘋先生",
-     "published": "2026-12-03 01:47 UTC",
-     "age_hours": 2.6,
-     "ts": 1796262479,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Apple 第三季度硬件銷售創新高，服務訂閱人數突破 15 億 - Techritual",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDeG5zLU5Keml2Wm9IcW9iOWt2ZUJCLTdOeUJ1bDl5dnJpbEdjdHBQRnB6UnV4NjlrdGdZV204R3M4MHFwRWNIemszQmFLYTRVMHdpNEx0VDM?oc=5",
-     "source": "Techritual",
-     "published": "2026-12-02 22:08 UTC",
-     "age_hours": 6.2,
-     "ts": 1796249336,
-     "sentiment": 0.667
-    },
-    {
-     "title": "Apple stores face iPhone Duo repair parts shortages as foldable demand outpaces supply - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnFsSzFKTFQ0WUdxc2YxZVhraVE0MEtpUEVzUTh4cjdTVHUtS195cEdHR1Z3cnpGTHhSM3hnNEl3RWlBdlM4OWxacVBaYVYzRzFQdHFtdml5QkdSamNTdG54b1FHb0t4S2VrN1U1a0ZkcUUtNFZxMzRZb3FtWi0yeHQzaF9ONVoteWR2SEhDOA?oc=5",
-     "source": "Traders Union",
-     "published": "2026-12-02 21:24 UTC",
-     "age_hours": 6.9,
-     "ts": 1796246674,
-     "sentiment": 0.0
-    },
-    {
-     "title": "The iPhone Duo Beat Samsung's Fold8 Pair by 37% in Week Three - Memeburn",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUtySjVkSDJZbUZ3dXdFVVhTbDBDUDNhLUdyZjNBRHFLa3JwV3d0SXFobDJ5WTZ5cU9JOENaczdxWU5FSi1ER3ZndGZyTUJiU0FILTRVNDdPRVBIUm5WN0lseFgtbXNlQlNYam5EZ3hBTUVWV3MzMy0tcFV1ZTk3VUZnUHlPV0RZ?oc=5",
-     "source": "Memeburn",
-     "published": "2026-12-02 17:25 UTC",
-     "age_hours": 10.9,
-     "ts": 1796232354,
-     "sentiment": 0.5
-    },
-    {
-     "title": "Galaxy Fold8 outsells iPhone Duo in initial foldable smartphone sales, but Apple is quickly closing the gap - Mezha",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLVV3MVdxYVZBRTVjVHF2Rlk4Qlplb1VHclBxd2VWcml2OXkwWFFiSFB4VW94YkZ5dlNTUk5SaC14OXExWnV5cTd1ZGg0aDBmUk9UNlA2am51Q2wxODF4aC1aeElyRTBZUXFzSWpvc1VrV3lXUDFrSWNEczRWNWJIUXkxZVlLUdIBiwFBVV95cUxOUVhqRWdWWGZwYlFiUE5KcURCbkhvdy1wa1lpdFZGVE8yRkJ5SHhZRl9OQ1NkQ01kUF91SUdpX2RFdVl3WDV4V2tIU0Y2Yk10MHA2dHJDdnhWaE9oZHAxZEQ2MHJrSGUyeUg5S0FJeXlYdGN1Y2lCaEFOaGdhYjRoT2I2V2xvSFNRbExn?oc=5",
-     "source": "Mezha",
-     "published": "2026-12-02 17:10 UTC",
-     "age_hours": 11.2,
-     "ts": 1796231400,
-     "sentiment": 0.0
-    },
-    {
-     "title": "Apple Pulled Every Product From Its Homepage for Warren Buffett. The Message Wasn't About Money - Inc.com",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWR2TldlcGtGRTdxR29nMndXZVRMNWpHZjlxbG9Gd2lpMmFidldZdml2YmV1bHFHelItS0g2ay0zakpUc3pPZnZ2TDNTamo2QVRIWTJCZzVCOEhRWWlpZUtyS09DTlRsajhFa2c2OVpqdG1VdXJ4MzFzR2tQZkdWWVl0eVNkOVVOSERwLTQ0LThjMEdmZ2pwVkZ6V2xLYkc1U2tv?oc=5",
-     "source": "Inc.com",
-     "published": "2026-12-02 15:26 UTC",
-     "age_hours": 12.9,
-     "ts": 1796225168,
      "sentiment": 0.0
     }
    ]
@@ -4038,8 +3963,8 @@
   {
    "id": "semi",
    "name": "半導體景氣",
-   "signal": 0.009,
-   "sentiment": 0.009,
+   "signal": -0.006,
+   "sentiment": -0.006,
    "heat": 1.0,
    "count": 30,
    "exposure": {
@@ -4052,12 +3977,39 @@
    },
    "headlines": [
     {
+     "title": "Doosan eyes chip packaging materials as AI demand surges - digitimes",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNllMVHAtTkFubkxQTzRwaDFtYTgxXzNtWFZwalhSMnN6NG1XTTJST2poQUVtdmY3Z2xLUlJnb2JlUUlPOVluaDVlU0tmTFZXX0tWZnRLcGR6YUtuVUd6NmN6bjJ1MWF4OGMzVDlRbG5ldXYzdzJtMjRwTzFfakNUenlkendtWE1Cd1FtQ1lwZlVqQQ?oc=5",
+     "source": "digitimes",
+     "published": "2026-12-03 04:11 UTC",
+     "age_hours": 1.1,
+     "ts": 1796271097,
+     "sentiment": 0.0
+    },
+    {
+     "title": "Photonic Crystal Chips Market To 2035: Data Center and Lidar Demand Fuel 25–30% CAGR - News and Statistics - IndexBox",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMzlWMmlxN2hXcHdRZ1BTOFVFdjc5dHczVFBDVzlYdHRwZFFyVDMycERGaGFZSzFLOUNjVTV2SVBmaTllUnJOWGgxSXFZWjJaRzc4VHNVYmJBX1hqMlpPV19RSThkRHhQajVJU1hMOE03aHNyV0VwNmU5aEp1M2xyWXZMX2RqQnRWTFZRd2RUUkdoSjZvWDVuTzVQeG5Da1dDcnZPR0lmMDZFelQxZnVvV1JmSFJqbUNPT2c1dk9UaUlMX3RWMDhhOHEydUFaeDdPY0E?oc=5",
+     "source": "IndexBox",
+     "published": "2026-12-03 04:01 UTC",
+     "age_hours": 1.3,
+     "ts": 1796270464,
+     "sentiment": 0.0
+    },
+    {
      "title": "【訪談】台灣領跑亞太市場，ChipAgents 創辦人談 AI 如何改寫半導體競爭格局 - INSIDE",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd0JKSzRlTDVPSFc1VU9IRlJNV29PQzVpNS1NR3BiSjY0SkpyLWM5WnNSeE9kdEszODNCc05XVTg5TFk0MEdFUF80Z1JZN2tRVmtweTJ6LWhYbkJ1OTFMVHZrSVdpUFR0R0RCQ2oySkxPSjlUZXM3b3E3WVpYSVVYaUtrdElJN3dSanFiSXlHdVVUTjFoT2V1VkdPNno3bXY2cU1MeDVxbw?oc=5",
      "source": "INSIDE",
      "published": "2026-12-03 01:27 UTC",
-     "age_hours": 2.9,
+     "age_hours": 3.9,
      "ts": 1796261225,
+     "sentiment": 0.0
+    },
+    {
+     "title": "SpaceX's 1 Million Satellites Could Demand 480 Million HBM Units - 조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUTYxb3hOODZqZ3dGMmdEaUo4WVNXbHY4ZmJPNGFzdEFha3pUOC1jNDdSTnFmcVJMLWQ2QkJOdVpaRXZWRnAzRF8xVWxLanZ1aXo2c1VhNnhhWkR0N1NfdlVhaVJ0UERTaWttSHMxU2poRlpYUFJvcWo1elRpeGtTZURmX2RILTVz?oc=5",
+     "source": "조선일보",
+     "published": "2026-12-02 21:19 UTC",
+     "age_hours": 8.0,
+     "ts": 1796246346,
      "sentiment": 0.0
     },
     {
@@ -4065,7 +4017,7 @@
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVTNlZNcXZCTlZjaXVzTjVXYUVNczlneGZSNW9jZmJ6ZEZlSnRPN0xwTFUzS3UxMllYajVxNFJXcFJfMFBqVkFHOEx0VU0xbzk4ZnA2UTkzcW83OGdhcHNwWEdHR2ZGYjJ1YUVLUGNmUEVmZ0ppdWlrMkQ4U3FBQk9VX1pvOVk3Zmp0NDdwV0Z4ZXFFbVBWUzQxTkFuakVQMm1rNUxkckZ2WTBVUnNfYXVHR0VKdE1qNVdWNms4VUs?oc=5",
      "source": "TweakTown",
      "published": "2026-12-02 17:32 UTC",
-     "age_hours": 10.8,
+     "age_hours": 11.8,
      "ts": 1796232732,
      "sentiment": 0.667
     },
@@ -4074,35 +4026,77 @@
      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOem9jVXNDTEVoazZUS01nX015QnBLcF95QVpmWVVwZFpiZkdUZFpYQXlKWDRUYkZuX0piVVNlZ3F5WU1tR3ZodHFZNlk5X0VhMUVsN0hFcGE1djFzTnJUTzNpYXNvdnZRcmFmN19mSTZOMkRsWF9TNlVBLVRjaHlyM0c0LUo2ZEtDN1J5MTZ6T2x4dlNPdTI5Nll1NTZfYkpjMzBabnRveVNfaWExQU5NQ0ZXWHlIOU01TXRucG9rd0FOOFZiNTZ2TGt4RXI4SFh3cF9KaElqODczVjRxVUhGZkhwLW1XNVZLek0xQ204SHA0T0E5Y2NZNHozaHg1THZNNlVDVU1HWVBBUW9VSWFuaS01WUtsY3djTDFlYmdFSW9hQnd3X2YxcEdYTWNCSUQ0a21kWW05eW04ckFtNWRFVEpyOHFvZ21wZEFMMlJWX1hXdw?oc=5",
      "source": "Yahoo股市",
      "published": "2026-12-02 11:49 UTC",
-     "age_hours": 16.5,
+     "age_hours": 17.5,
      "ts": 1796212191,
      "sentiment": 0.0
+    }
+   ]
+  },
+  {
+   "id": "ev",
+   "name": "電動車",
+   "signal": 0.005,
+   "sentiment": 0.005,
+   "heat": 1.0,
+   "count": 30,
+   "exposure": {
+    "TSLA": 1.0,
+    "2308.TW": 0.7,
+    "2317.TW": 0.4
+   },
+   "headlines": [
+    {
+     "title": "Tesla drives rise in Korea's imported car sales - Korea JoongAng Daily",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUXo2VEc3UDFhQTBIZl9BTlpMblpQeFp0VEY2N2xOSUVEWXMwcGVhRWtfVmdiRnZyd2VsbWpWSGptYXBMazFvZkxZU2lPeTZfX0hmXzhybXoyWk8tQjd3NERpanpzdnhxdDR4bGFoTHlsemF4ZFhkLXdtSHdtZHFQSmZpWFZPUlBNTEhYNlhFX0pQOXNURTdsM2dMOHpHNWxn?oc=5",
+     "source": "Korea JoongAng Daily",
+     "published": "2026-12-03 04:12 UTC",
+     "age_hours": 1.1,
+     "ts": 1796271138,
+     "sentiment": 0.333
     },
     {
-     "title": "韓國敲定825兆韓元史上最大預算，晶片稅收紅利撐起減債空間 - BigGo 財經",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RTWdHbUVsYXZ2c2ZBSHk3WFdVT0tHTDZwaHdXWWYxQktuR0tmd1RmZmljamcxNUdxMjBYS1dYLVk0d20zdWtXaEtpVVdUQlNOeHozVnVmZnA2THYwcFVXUEktdWNHYV9rNC0wMlBNZm5DUDVxenBGVUpn?oc=5",
-     "source": "BigGo 財經",
-     "published": "2026-12-02 10:35 UTC",
-     "age_hours": 17.8,
-     "ts": 1796207700,
+     "title": "【楊方儒專欄】九合一選舉後的AI政見兌現時刻，每個縣市都該設立「AI長」！ - Knowing 新聞",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfZGNEbXh3eTRGZkc4RThCbldDU2hON0Z4YThzWmM5dWhQV2VfLXFGcllDZzRBcDFEaXlwSkhfbTdwSTVvd2JVQnJhczQzYWVZRzlrclY5Q1p4TVpWdDdQMDN1QWlrZHBGY3Z4ck43Y0NsM3NJOVE?oc=5",
+     "source": "Knowing 新聞",
+     "published": "2026-12-03 03:45 UTC",
+     "age_hours": 1.6,
+     "ts": 1796269500,
      "sentiment": 0.0
     },
     {
-     "title": "South Korea's Semiconductor Exports Reach Record USD 62.98 Billion in - Spherical Insights",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbl9UQkJlWm5HUDh5dGRvT08tRkc1MTdGZXZidkdJSDdmT1l3UGRuN21CVm1lRGszWXk0TkQxazAwU2hTMjNWRTJiSVpuVktaYW02N0k3OHJhb0doY0ZEZnUwb0hXVV83bC04ZlJxbk1lUEM0bTlNdGhUcXFBYTVINDNOb3BqdG0zR1V2NjhBYmU5RkVtU2JVajZ5c0tkaGtXZ29qRkoxc01oYXhCcG83MzBSYWJSa1J1bkUwTlhjeFQxLUdYcHBTLU9VMmFWbE4xblFBZVQteE0?oc=5",
-     "source": "Spherical Insights",
-     "published": "2026-12-02 10:25 UTC",
-     "age_hours": 17.9,
-     "ts": 1796207155,
+     "title": "VinFast 收購墨西哥 COMPAS 車廠：約 3.7 億美元，2027 年第一季交割 - 索引新聞",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWlUMEZaOXlZbElNV0lCajlnM2dNTUpveFlwbjRNUW1scGpROEZzY1lMbWtjZThlaTFxaktIMEpGSWkxZGxEdURRbmc2YlNVTE5yQTN2dmVDOXN3ckdtMnVCY082Zm50V2NobWxSVVJ2aDZVYUZTcm9ZbmZldEpYQ0ZPTDhtRWk3QUxFcExHMHZSU1dJdnRLQUpNd2txeXptM3Y3V1dXdjB1UQ?oc=5",
+     "source": "索引新聞",
+     "published": "2026-12-03 02:20 UTC",
+     "age_hours": 3.0,
+     "ts": 1796264400,
      "sentiment": 0.0
     },
     {
-     "title": "South Korea’s Exports Hit Record $121.6bn as AI Chip Demand Pushes Annual Shipments Past $1tn - Tekedia",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNG5vQlhMSC00S1pwWU5ncTFYMmJyVF9Ta0RGSkRSQ1k5WTZrQ29HWlZmMm95SzZkTHlfN3k5YWZBZDlWNUt2X1piRXNOMWpMYUhZTlNpOG9iZUdweTBfXzU2M2VLV0tYQnh2Z3VHTDBkY3FpS3ViLUh6UlgzSHRDV2NHV2g1SFIwS2RrWUNhVjVSS3ctelpBWWVJMEdWYWQ2ZDJaaGpxVTNwb1VfZWJaQmxVa1FuZw?oc=5",
-     "source": "Tekedia",
-     "published": "2026-12-02 06:22 UTC",
-     "age_hours": 22.0,
-     "ts": 1796192577,
+     "title": "South Korea boosts EV support as domestic market share falls - upi",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNenMzdFZfd3paU29peFNTUjd3bmhzLWU5RERBd0VWV3BYcVNwbGQ3VVI3b3lPNGZHMGE5WUt6T3hoenFEWGRmVGdBank0eDM5eXM4b29nemFtZkRkRXR1Z0l5YjZZcEl2MVc1ZVM3VVp6ZFh3QUZjZ3JVWl9sQXl3OTkwak00ZEJQSHB4Y3hnd2Q0M2VuSWF2edIBngFBVV95cUxOM3k4RVVjc08xdG9nQzVzazM2a2VUMmJ6cEIxbzV4bXVaUzhpQTV2ODl3MFhaRVMxQ2IxUk5Td0VENUkyaXNWTU9uOUphZ1VZd0ZDUUFMc0xpSVA3V0h2d3RXWEI2clY3TlZsUVlOaTdWRzUzQ0NDdUhpcWZKMUxRd3YzX2lTT1ZJbktQTk1IcVR4T3dyVUcwRVd1b2NVdw?oc=5",
+     "source": "upi",
+     "published": "2026-12-03 00:34 UTC",
+     "age_hours": 4.7,
+     "ts": 1796258093,
+     "sentiment": -0.333
+    },
+    {
+     "title": "Automakers Shift Toward Hybrids as EV Strategies Change - Mexico Business News",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYk9TdFdGS1hFMlhhZWZwVlQ3dDFnamVqd21JaTAzRDJfYmRTbEtPdU9OOXdaVjRjNHpwcEdCeHc2M1pvVmdoV0RqdkF1THpMaC1CWmxiLXpEOWUyU3pZUkNJbUdMcXVqZE1fdzNjX0NoMEhDdk5sbmd1TVdlcGRuV0dxRl9FOTVaMVpnV2Q0RUd2djdmUU94aGVCQkk?oc=5",
+     "source": "Mexico Business News",
+     "published": "2026-12-02 22:07 UTC",
+     "age_hours": 7.2,
+     "ts": 1796249226,
+     "sentiment": 0.0
+    },
+    {
+     "title": "Hybrids Hit a Record 19% of U.S. Retail Auto Sales as Gas Prices Bite - Latin Times",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1VXNXA0SFJLVTBtbGM5emZmUGlQcXNhbGljVGhPN3hFcTF6cWxwdDJLaGdFQnk1REhGNG5zOVBNQm5CWFZmSDR6V2Y1RGdSUHVBM1ZVamJuSzFwQWZMZzczcGlzcHlmUWdDUEVOLVNJWnVGdnZYWEg1a3dXUlJLT0EwWQ?oc=5",
+     "source": "Latin Times",
+     "published": "2026-12-02 20:36 UTC",
+     "age_hours": 8.7,
+     "ts": 1796243763,
      "sentiment": 0.0
     }
    ]
@@ -4111,7 +4105,7 @@
  "fx": {
   "source": "國泰世華銀行",
   "url": "https://www.cathaybk.com.tw/cathaybk/personal/product/deposit/currency-billboard/",
-  "board_time": "2026年12月03日 12:21:11",
+  "board_time": "2026年12月03日 13:18:57",
   "rates": [
    {
     "code": "USD",
@@ -4153,19 +4147,19 @@
     "code": "JPY",
     "name": "日圓",
     "spot": {
-     "buy": 0.2031,
-     "sell": 0.2071
+     "buy": 0.2029,
+     "sell": 0.2069
     },
     "digital": {
-     "buy": 0.2041,
-     "sell": 0.2061
+     "buy": 0.2039,
+     "sell": 0.2059
     },
     "cash": {
-     "buy": 0.1991,
-     "sell": 0.2091
+     "buy": 0.1989,
+     "sell": 0.2089
     },
     "prev_sell": 0.2071,
-    "change_pct": 0.0
+    "change_pct": -0.097
    },
    {
     "code": "CNY",
@@ -4207,19 +4201,19 @@
     "code": "AUD",
     "name": "澳大利亞幣",
     "spot": {
-     "buy": 21.72,
-     "sell": 21.94
+     "buy": 21.7,
+     "sell": 21.92
     },
     "digital": {
-     "buy": 21.75,
-     "sell": 21.91
+     "buy": 21.73,
+     "sell": 21.89
     },
     "cash": {
      "buy": null,
      "sell": null
     },
     "prev_sell": 21.95,
-    "change_pct": -0.046
+    "change_pct": -0.137
    },
    {
     "code": "NZD",
@@ -4243,19 +4237,19 @@
     "code": "ZAR",
     "name": "南非幣",
     "spot": {
-     "buy": 1.85,
-     "sell": 1.945
+     "buy": 1.849,
+     "sell": 1.944
     },
     "digital": {
-     "buy": 1.855,
-     "sell": 1.94
+     "buy": 1.854,
+     "sell": 1.939
     },
     "cash": {
      "buy": null,
      "sell": null
     },
     "prev_sell": 1.946,
-    "change_pct": -0.051
+    "change_pct": -0.103
    },
    {
     "code": "CAD",
@@ -4279,19 +4273,19 @@
     "code": "GBP",
     "name": "英鎊",
     "spot": {
-     "buy": 42.54,
-     "sell": 42.96
+     "buy": 42.53,
+     "sell": 42.95
     },
     "digital": {
-     "buy": 42.6,
-     "sell": 42.9
+     "buy": 42.59,
+     "sell": 42.89
     },
     "cash": {
      "buy": null,
      "sell": null
     },
     "prev_sell": 42.99,
-    "change_pct": -0.07
+    "change_pct": -0.093
    },
    {
     "code": "CHF",
@@ -4333,19 +4327,19 @@
     "code": "SGD",
     "name": "新加坡幣",
     "spot": {
-     "buy": 25.36,
-     "sell": 25.56
+     "buy": 25.35,
+     "sell": 25.55
     },
     "digital": {
-     "buy": 25.39,
-     "sell": 25.53
+     "buy": 25.38,
+     "sell": 25.52
     },
     "cash": {
      "buy": null,
      "sell": null
     },
     "prev_sell": 25.57,
-    "change_pct": -0.039
+    "change_pct": -0.078
    },
    {
     "code": "THB",
