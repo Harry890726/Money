@@ -1,6 +1,6 @@
 # 台美股投資建議報告
 
-更新時間：2026-12-06 00:04（台北時間）
+更新時間：2026-12-06 01:01（台北時間）
 
 > 本報告由演算法依技術指標與新聞情緒自動產生，僅供參考，不構成投資建議。投資有風險，請自行判斷。
 
@@ -12,14 +12,14 @@
 
 | 代號 | 名稱 | 價格 | 今日 | 20日 | RSI | 主題 | 分數 | 建議 | 信心 | 主要理由 |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|---|
-| 2330.TW | 台積電 | 2,260.00 | -2.38% | +5.85% | 50 | -0.07 | +0.16 | **買進** | 低 | 位於 200 日均線之上（長多）；個股新聞偏正面（+0.32）；受壓主題：關稅與貿易戰（-0.25） |
-| 2454.TW | 聯發科 | 3,850.00 | -3.63% | +13.57% | 49 | -0.07 | +0.09 | **持有觀望** | 低 | 位於 200 日均線之上（長多）；近 20 日上漲 13.6%；受壓主題：關稅與貿易戰（-0.21） |
-| 2308.TW | 台達電 | 1,200.00 | -2.83% | +13.74% | 49 | -0.08 | +0.06 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；近 20 日上漲 13.7%；個股新聞偏正面（+0.27） |
-| 0050.TW | 元大台灣50 | 96.40 | -2.82% | +4.22% | 48 | -0.08 | -0.05 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.21）；受壓主題：兩岸與地緣政治（-0.10） |
+| 2330.TW | 台積電 | 2,260.00 | -2.38% | +5.85% | 50 | -0.06 | +0.16 | **買進** | 低 | 位於 200 日均線之上（長多）；個股新聞偏正面（+0.32）；受壓主題：關稅與貿易戰（-0.25） |
+| 2454.TW | 聯發科 | 3,850.00 | -3.63% | +13.57% | 49 | -0.05 | +0.09 | **持有觀望** | 低 | 位於 200 日均線之上（長多）；近 20 日上漲 13.6%；受壓主題：關稅與貿易戰（-0.21） |
+| 2308.TW | 台達電 | 1,200.00 | -2.83% | +13.74% | 49 | -0.07 | +0.06 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；近 20 日上漲 13.7%；個股新聞偏正面（+0.27） |
+| 0050.TW | 元大台灣50 | 96.40 | -2.82% | +4.22% | 48 | -0.07 | -0.03 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.21）；受惠主題：半導體景氣（+0.09） |
 | 2412.TW | 中華電 | 161.00 | +0.94% | -1.53% | 50 | -0.09 | -0.05 | **持有觀望** | 低 | 位於 200 日均線之上（長多） |
-| 2317.TW | 鴻海 | 223.00 | -2.19% | -0.67% | 47 | -0.13 | -0.19 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.42） |
-| 2881.TW | 富邦金 | 130.50 | -4.04% | -11.82% | 36 | +0.07 | -0.20 | **減碼** | 低 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之上（長多）；近 20 日下跌 11.8% |
-| 2382.TW | 廣達 | 270.00 | -2.88% | -7.06% | 42 | -0.17 | -0.26 | **減碼** | 高 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.33） |
+| 2317.TW | 鴻海 | 223.00 | -2.19% | -0.67% | 47 | -0.13 | -0.18 | **減碼** | 低 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.42） |
+| 2881.TW | 富邦金 | 130.50 | -4.04% | -11.82% | 36 | +0.08 | -0.20 | **減碼** | 低 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之上（長多）；近 20 日下跌 11.8% |
+| 2382.TW | 廣達 | 270.00 | -2.88% | -7.06% | 42 | -0.17 | -0.26 | **減碼** | 高 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.34） |
 
 ### 盤整預估
 
@@ -40,40 +40,40 @@
 |---|---:|---:|---|
 | 關稅與貿易戰 | -0.42 | 100% | 鴻海、廣達、台積電、台達電、聯發科 |
 | 金融與壽險 | +0.17 | 100% | 富邦金、元大台灣50 |
-| 兩岸與地緣政治 | -0.10 | 100% | 台積電、元大台灣50、鴻海、聯發科、廣達 |
-| 半導體景氣 | +0.09 | 100% | 台積電、聯發科、元大台灣50、台達電 |
+| 半導體景氣 | +0.15 | 100% | 台積電、聯發科、元大台灣50、台達電 |
+| 利率與央行政策 | -0.10 | 100% | 元大台灣50、台積電、富邦金(反向)、中華電 |
 | 電動車 | +0.09 | 100% | 台達電、鴻海 |
-| 利率與央行政策 | -0.07 | 100% | 元大台灣50、台積電、富邦金(反向)、中華電 |
-| iPhone 與消費電子 | -0.03 | 100% | 鴻海、台積電、聯發科 |
+| 兩岸與地緣政治 | -0.09 | 100% | 台積電、元大台灣50、鴻海、聯發科、廣達 |
+| iPhone 與消費電子 | -0.04 | 100% | 鴻海、台積電、聯發科 |
 | AI 伺服器與算力 | -0.02 | 100% | 廣達、台積電、鴻海、台達電、元大台灣50 |
 
 ### 國家重點新聞
 
+- ⚪ [「晶片美元」超越中東石油收益 台灣與南韓順差突破百億美元 - 商傳媒](https://news.google.com/rss/articles/CBMipwNBVV95cUxPTFk1RjQ5VGM5eEtjRndRYkgyemVURUQzQ3l4VlpMSC1SUlZHRjE4dUpLQ3pTTW9CMHpCZEdISXFVX2RLMVJzM0dLVEZsZDFxalNnS190R05ZWXB1MGY5bnlTUWFYWlFxemwyVWo3bFkzdVZvM2hKTHVndEtSUVdrZm81ekFGWS13d21IVXFaZ2xyTDdFc1BsaHVUd3ZIRk1RM19KVE5EdUc5OGIxMXdlYXZBNUUwdVFfWHBKZDFybDBUd1BiUTFwSmxTRlkxM05OVy1lYTFmZzBZTDZpYzAtZHl4YVVFamtIWXM0eUtNWlp5SzUybm4tTXFGOU5RcnhrUnBQdWF0Z3B6ZjRRYnMyX3dmdXZHaFhWQ0pKX0ZOZHpBbURKRE1iWm1oTUEzZWpvY1JrdUZuV0RNZFBxVTAyLWdWNlF4YUF3QzUxQ29jQ3lEWFpnV1pWY2dyLTN6NkU4Y0xsZVFBd1F5T1ZNZGRjeW42S2JRM3dHa3BDWkxDNWoxT2thVEh2TzI4emtnTFBtOFVWaEtjVm9LVkdCY0lvNWpuZUhrTGM?oc=5)
 - ⚪ [跌破百元照樣挺！國泰金EPS預估下修至8.55元仍獲外資167億力挺奪買超王「這檔」明年股利有望超越2.5元成焦點 - Yahoo股市](https://news.google.com/rss/articles/CBMiqgRBVV95cUxPQlhDc2t2ZEF1Y1ExS1hfTFZlQUY4b1lVS0JQQ2JaNzFvcWNkUDJxdGVRc0Z5UEtYNW5HX3NnY2RPd2VLWXhpYV9pY0VtdmJwX3lDRDNHSV96RmxNYlFhZXoyNk1GUVRiTXdNeXkzbWdScy1oNk0yOWlKamI4LThiV3ZEeFpDa000TEw4LVBwVDJrSmhwOWFOY3lxeWZnT1N4bHd4RXNwYXV4bk9JVWVTMUUySmdjYWxMUHBHTmlCVEE0ZXhfa2U1RnpKVlZ2THF3QjVjZFVQRldfQ3Zka2FyS0gxblF5S1BiZ1V2Y0JoSGVkY1ludHc5X1NUVENsUmVodG5uQnVLQ0xSQmY4WFhXb0ktMXZpSEpIMFRIU3l3Ny1zdGVmWUZONjNWc0pLWGVac2U4MU5KcGRCZE8xVF9lM3pWYkFLV0dRV0pQenk0bTR3MFFaNkRjN3BPdk5yc2p2Y2ZhMXVkWUU1ZHRqVnpCNU1IWlZwdEZ2c25fbWNNYUh4UlFFTmtmdm8tbkhZVkNRNFQyVDVjc2ZvQzE4eTlXYW56ZWZYVmZNaVFjM1ZmWUVfUWhyWl8yY3dhUlVxTXMtMnNBNVVjSWk1OWl2Ny1td3J0STIwM3BlaWZCMWw5U1p2dXJ3X1o4MGNIRFUtVG5ZU0hqUlgybVdmdDNDUDBGZElabnRUdFVCUWNsVHF0QkhmNDgzVVhiN2Y3X1V5dEIyZFFEcnRHTldaQQ?oc=5)
 - ⚪ [GDP飆13.28%創48年新高、鴻海營收破10兆！卻藏「消費跌破四成、外資持股創20年新低」隱憂 揭密台灣產業經濟雙面鏡 - 台灣新聞雲](https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2Tk1xMG1lMzduMjNTem1sQWdEZUx6ZEctc05WM1dVYzY5TGcxN0xUczk5X2VNMGVoUXZEbnFsaTJCMUhPVi1z?oc=5)
 - 🟢 [韓國出口創高卻備戰證安基金 外資倒貨引爆金融矛盾 - Yahoo股市](https://news.google.com/rss/articles/CBMi8AJBVV95cUxOaU9zSmtMbmFDX1pYOXZZMEJZMnBzTE5lNEVFZ0R6NG5laV9pU2hRMHJ0TnAydXVQSXlUbUs3RU4tSzBJV2psUURCUUMyVUNBbDgxUnRTREJqbkpzN3ptc3pYaV9PT0VhaTRpV0Z4WXVBMnhSblh2SERRNVhESUZlVEVRSkViY3c3eEtaNTZrZnlvSEs5RllXWE5iN0dHdnN1UWlLN2ZCXzYybktQMkxPNVJYU1Qyd1RLRDBaWmVVajdDb1plSFpsT2FvTE41MEJNQWt3S0lwU1JEZ1cyc3UwSXVBWWZiclU0d1hPZEJqRXJpNVVuQkg2bW56dlYwTzR0SGRsa0ZFNHdaT2o2VW5JWm5nWTZXQWltQUIzQWI4UVd5b2t4LWdFM1R5ZTFDaUtQbVk1Y1phMWI5WXJabmxhdkUxUjZSb0xKVF9MS2JMXzV0QWJpWmlkNVpRY0FiWUlzaDkwTERfTG5WSkQ2STc0ZQ?oc=5)
-- 🟢 [明年股利拚逾2.5元！中信金前十月可配股EPS達7.57元利多仍被外資賣「這金融」爆土洋對作遭砍19萬張淪賣超王 - Yahoo股市](https://news.google.com/rss/articles/CBMiuwNBVV95cUxQMGdWTjdTRzVpRWhBTzZ1MWpxN0NFRmx3Sml5X2JpTExOc0V3Rm1JWFI4cUx3VEt4WEJGejJZMWEwYk1hLWx0a29IV2tLZlMteDdmX1g4NjI4Y3FyWXpjemtGUU9TMU9CTC1SdVlrVUtjNHN0Y1hhRWRmR1l0R2FOVVpQMnJFb0ZEa1ZqbC02N1VmQWY3ME1fVWw1WnBUSnAzU1FGUUZjNHVtUlJyT0NBNldlYmhISGV3dWJlNE9HOENlVkJjZ1kxUWFZUHNUV3hzS0JXNnJPTXFBcnZhSEY5Z0JUX3BwSW5GSFdxSWhmY29xX29uQkU3MXFoWHliMzJQYkhiZ3hZd2N4MmhHSEpsLVlyTmh4NXBqTEoxem5aUVBQVmotY0drX1VJY205VXo3akNFczQ3cTA1cm0wYkJmQUdWSUJFZ1hGU3J6VHoyVkEtRlQ2eDZYTDRDMWxsZ0xad0JMOE5Vd1dkdjZuek1SZGQ1X01ZbHFKVGEtV1FiZ2tZUWlaTDdNRXk2VTQ4SlNVd2ZKMEMxTjlPV3RCN3hRVThucW1nZkZvRE9XR0Y2cmk3bDdXRmw5TW85TQ?oc=5)
 - ⚪ [人均GDP破4.6萬美元超車日韓、台幣卻成最弱亞幣！揭密台灣「經濟亮眼、體感貧窮」的K型結構雙面鏡 - 台灣新聞雲](https://news.google.com/rss/articles/CBMiR0FVX3lxTE14dkZObkZySFZXamZEbHJHcmR0c05wdWhDel9DbHYyQ2l3X3pHQ3lrckdmazJEVHBESF9tZ04zbU5QY1hQMHZR?oc=5)
 - ⚪ [中經院董事長曹添旺 獲頒台灣經濟學會傑出貢獻獎 - 中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE42YkllZnBQY280UFMtRUFfUkNOejliaVkwazRyOWxfSWQ3a2VSUE1CcmZQWGh1UVZPSDZwanBnUlhYYlJWTXpNVHlKZXdlSzkxRFpzUjN3ekVZdXMxOGlNMXF4UUxqdWc1WjZlZlJn?oc=5)
 - 🟢 [下週台股反彈？「國家隊在顧」完整名單來了 狂掃13檔績優股 - Yahoo新聞](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNSHYxaEhkUk9aYkowa0dndDZ3YkFZbjgtUDE3V1B2ZzRNQnRhQVFVMG84OVE1dlBXSGZLWlNTVm9ZWWRRRkhUOXNTdFJ2SnhFcEljR3BPMVVtOVVBZkJVUmZ2SVBsbUJ2Q0dWUjEtN3N1VDVQdzlXVGFySWg5NlJuWGpFanF3cE9HRFl0dVdQajlGUlRSWFVCY1RYSW41VndCS0s1ZEVsOU4ta3RhQ0MzbGZjUjRsN0hqbEVDWTVJb0NWaTFZZG5FQ1hMZUdTdEtqMUxCek1Zd20tZW01WXBEbUs4MUlrZlg0TmR3UXRKUS1kTXl2dUJiZWd3REszdTgtcDJyeEk1WDVqTDlscTBhSF9qcVd6ZHUwWVpMaVR2YlJQX0VEMHFEMXFEQ0VGM0RnRzlaTUtlSGFMSFR4dERKWG16ZDlVdDZfZUk4STZfZWNvZnlYNnUxTWs1cnhxcU1fVUQ1VFprNmNqVzhXZWc?oc=5)
-- 🔴 [台股重挫1079點！AI股掀拋售潮 資安概念股逆勢突圍 - Yahoo股市](https://news.google.com/rss/articles/CBMiygJBVV95cUxObXhNM1lDNEJ5QmMtV0RPbHFnQnNMaHJZUl9nX3N5TUp2akdiaFMtaUxTaUNXdjlqak1EZUx6bGpIYjlNSk1SZjJ0N0NuYks1cEpBQ2pfYWJnTDVCcTJBaENvQkRaUkFSNENoZ0VaeG4td2xqSE04cUszUFhWeFlZSFJWTDNsV3ZIWjdSanlpS3J4SjJuRXYtMEs3YjFIZzZzSDBfX3hWZmVldlJyY3R6X1hzaERadjluVUJ4WFlaZWN5b3hYMS14ZnlBelE2b1ROQnBSSVNkd2lFeEl2a0VSVzI0ZkJWeWJBNnU5Q1hnTkhhOEx3U2hxUGV0OWMwV3FzWEtvUkF3ZHZod3pRdmdqQW9FWTdVUzRGOGJHODdHWHd1OTJIejE4MUZKM2V0WC0xUGxjVVRBVWowVzRNek9RSzdjM2dUTTBaeEE?oc=5)
+- 🔴 [輝達風波升級！傳要求「台廠這檔」暫停AI伺服器出貨遭外資提款第一金獲納00878仍被狠砍10日淪賣超王 - Yahoo股市](https://news.google.com/rss/articles/CBMimwNBVV95cUxPeFBTaEpIMlZISjJtdGN1eWFSRzB1dGtmZ1VZZE1xbmZsYU9NS1dSMFNxa053MDUwZGc4NlA1NUlxS0pCNXhKN21KUTN2aXdZa2taZjJjNG5kNW9BeDBxVGZrbGtqQVhrOUVyLUJCRy1SMVc3WTY2T2hRQWQ3WmE0Q0p4LU1NSEFPNDdUT0hKWnExLTlXc3NMYzhWc21wSERpNVAwblpwZ1RRTGxpNi1va2FYMzlxTTJ1QkFHc1Y4YzcxU1N2b0Zib1RXczE1dGFZczBvTDUtSFIzbHNrMjNNZk9TTUszTGFlZ2Y5b3hCSS04clV6OXdFQjZ3RXgtd18zbXVkM2JwSVo2SkZURjl0a09ndFFGdF8yOGduME9jWloxLXBQWjZXS0tYeTNtNDJmWTNhMFJrcDhPbEpxWDdhX01IUjlFcWxORHVpVHRqakg3UzU1VkdTb25HMHF5MmRSNzJaUWpxM1dPb0FjRTNSdGpWUHJPMkJFSmE5NU5kTDBYWGhWY1ZfcXNTRTBTcTNmajNya3k5cWdlTzg?oc=5)
 
 ## 美國股市
 
 - **大盤**：S&P 500 7,297.07（今日 -1.47%，20 日 -0.77%）
 - **股價時間**：12/05 05:00 台北時間，當地 12/04 16:00（休市（週末），報價約延遲 15～20 分鐘）
-- **市場看法**：中性偏空：控制持股、設好停損（市場分數 -0.22，新聞情緒 -0.04）
+- **市場看法**：中性偏空：控制持股、設好停損（市場分數 -0.21，新聞情緒 -0.03）
 
 | 代號 | 名稱 | 價格 | 今日 | 20日 | RSI | 主題 | 分數 | 建議 | 信心 | 主要理由 |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|---|
-| TSLA | Tesla | 410.65 | -3.32% | +19.48% | 57 | -0.09 | +0.23 | **買進** | 中 | 股價站上 20/50 日均線，多頭排列；位於 200 日均線之上（長多）；近 20 日上漲 19.5% |
-| AAPL | Apple | 345.87 | -0.28% | +0.57% | 47 | -0.20 | -0.06 | **持有觀望** | 低 | 位於 200 日均線之上（長多）；受壓主題：關稅與貿易戰（-0.42）；受壓主題：科技巨頭監管（-0.15） |
-| META | Meta | 625.70 | -0.29% | +3.41% | 49 | -0.14 | -0.12 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：科技巨頭監管（-0.25） |
-| GOOGL | Alphabet | 285.39 | -2.17% | +1.00% | 46 | -0.14 | -0.12 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：科技巨頭監管（-0.25） |
-| AMZN | Amazon | 254.52 | -1.65% | -2.19% | 48 | -0.18 | -0.17 | **減碼** | 低 | 位於 200 日均線之上（長多）；MACD 死亡交叉；受壓主題：關稅與貿易戰（-0.21） |
+| TSLA | Tesla | 410.65 | -3.32% | +19.48% | 57 | -0.10 | +0.23 | **買進** | 中 | 股價站上 20/50 日均線，多頭排列；位於 200 日均線之上（長多）；近 20 日上漲 19.5% |
+| AAPL | Apple | 345.87 | -0.28% | +0.57% | 47 | -0.20 | -0.06 | **持有觀望** | 低 | 位於 200 日均線之上（長多）；受壓主題：關稅與貿易戰（-0.42）；受壓主題：科技巨頭監管（-0.14） |
+| GOOGL | Alphabet | 285.39 | -2.17% | +1.00% | 46 | -0.15 | -0.11 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：科技巨頭監管（-0.24） |
+| META | Meta | 625.70 | -0.29% | +3.41% | 49 | -0.15 | -0.12 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：科技巨頭監管（-0.24） |
+| AMZN | Amazon | 254.52 | -1.65% | -2.19% | 48 | -0.19 | -0.17 | **減碼** | 低 | 位於 200 日均線之上（長多）；MACD 死亡交叉；受壓主題：關稅與貿易戰（-0.21） |
 | SPY | S&P 500 ETF | 728.08 | -1.50% | -0.67% | 45 | -0.10 | -0.21 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.17） |
-| MSFT | Microsoft | 450.00 | -3.66% | -15.87% | 27 | -0.10 | -0.23 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之上（長多）；跌破布林下軌，短線超跌 |
-| NVDA | NVIDIA | 138.81 | -7.81% | -23.44% | 35 | -0.05 | -0.28 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；近 20 日下跌 23.4% |
+| MSFT | Microsoft | 450.00 | -3.66% | -15.87% | 27 | -0.11 | -0.23 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之上（長多）；跌破布林下軌，短線超跌 |
+| NVDA | NVIDIA | 138.81 | -7.81% | -23.44% | 35 | -0.04 | -0.28 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；近 20 日下跌 23.4% |
 
 ### 盤整預估
 
@@ -81,8 +81,8 @@
 |---|---|---|---|---|---|
 | TSLA | Tesla | 盤整中（71 天） | 1～5 個交易日後脫離盤整 | 12/07～12/11 | 低 |
 | AAPL | Apple | 盤整中（76 天） | 1～5 個交易日後脫離盤整 | 12/07～12/11 | 中 |
-| META | Meta | 下跌趨勢（56 天） | 1～5 個交易日後進入盤整 | 12/07～12/11 | 中 |
 | GOOGL | Alphabet | 盤整中（4 天） | 5～11 個交易日後脫離盤整 | 12/11～12/21 | 低 |
+| META | Meta | 下跌趨勢（56 天） | 1～5 個交易日後進入盤整 | 12/07～12/11 | 中 |
 | AMZN | Amazon | 盤整中（70 天） | 1～5 個交易日後脫離盤整 | 12/07～12/11 | 低 |
 | SPY | S&P 500 ETF | 下跌趨勢（5 天） | 24～56 個交易日後進入盤整 | 01/07～02/22 | 低 |
 | MSFT | Microsoft | 盤整中（19 天） | 1～5 個交易日後脫離盤整 | 12/07～12/11 | 低 |
@@ -93,13 +93,13 @@
 | 主題 | 訊號 | 熱度 | 相關個股 |
 |---|---:|---:|---|
 | 關稅與貿易戰 | -0.42 | 100% | Apple、Tesla、Amazon、NVIDIA、S&P 500 ETF |
-| 科技巨頭監管 | -0.25 | 100% | Alphabet、Meta、Apple、Amazon、Microsoft |
+| 科技巨頭監管 | -0.24 | 100% | Alphabet、Meta、Apple、Amazon、Microsoft |
 | 金融與壽險 | +0.17 | 100% | S&P 500 ETF |
-| 兩岸與地緣政治 | -0.10 | 100% | Apple、NVIDIA |
-| 半導體景氣 | +0.09 | 100% | NVIDIA、S&P 500 ETF |
+| 半導體景氣 | +0.15 | 100% | NVIDIA、S&P 500 ETF |
+| 利率與央行政策 | -0.10 | 100% | Tesla、S&P 500 ETF、NVIDIA、Amazon、Meta |
 | 電動車 | +0.09 | 100% | Tesla |
-| 利率與央行政策 | -0.07 | 100% | Tesla、S&P 500 ETF、NVIDIA、Amazon、Meta |
-| iPhone 與消費電子 | -0.03 | 100% | Apple |
+| 兩岸與地緣政治 | -0.09 | 100% | Apple、NVIDIA |
+| iPhone 與消費電子 | -0.04 | 100% | Apple |
 | AI 伺服器與算力 | -0.02 | 100% | NVIDIA、Microsoft、Alphabet、Amazon、Meta |
 
 ### 國家重點新聞
@@ -115,7 +115,7 @@
 
 ## 國泰世華牌告匯率（台幣）
 
-資料時間：2026年12月06日 00:04:48
+資料時間：2026年12月06日 01:01:40
 
 | 幣別 | 即期買進 | 即期賣出 | 數位優惠買進 | 數位優惠賣出 | 現鈔買進 | 現鈔賣出 | 較上次 |
 |---|---:|---:|---:|---:|---:|---:|---:|
