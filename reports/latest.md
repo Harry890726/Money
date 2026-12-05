@@ -1,6 +1,6 @@
 # 台美股投資建議報告
 
-更新時間：2026-12-06 02:57（台北時間）
+更新時間：2026-12-06 03:55（台北時間）
 
 > 本報告由演算法依技術指標與新聞情緒自動產生，僅供參考，不構成投資建議。投資有風險，請自行判斷。
 
@@ -8,18 +8,18 @@
 
 - **大盤**：加權指數 40,963.46（今日 -2.57%，20 日 +3.18%）
 - **股價時間**：12/04 13:30 台北時間（休市（週末），報價約延遲 15～20 分鐘）
-- **市場看法**：中性偏空：控制持股、設好停損（市場分數 -0.10，新聞情緒 -0.07）
+- **市場看法**：中性偏空：控制持股、設好停損（市場分數 -0.10，新聞情緒 -0.08）
 
 | 代號 | 名稱 | 價格 | 今日 | 20日 | RSI | 主題 | 分數 | 建議 | 信心 | 主要理由 |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|---|
-| 2330.TW | 台積電 | 2,260.00 | -2.38% | +5.85% | 50 | -0.07 | +0.14 | **持有觀望** | 低 | 位於 200 日均線之上（長多）；受壓主題：關稅與貿易戰（-0.25）；受惠主題：半導體景氣（+0.10） |
+| 2330.TW | 台積電 | 2,260.00 | -2.38% | +5.85% | 50 | -0.07 | +0.14 | **持有觀望** | 低 | 位於 200 日均線之上（長多）；受壓主題：關稅與貿易戰（-0.25）；受壓主題：兩岸與地緣政治（-0.09） |
 | 2454.TW | 聯發科 | 3,850.00 | -3.63% | +13.57% | 49 | -0.07 | +0.09 | **持有觀望** | 低 | 位於 200 日均線之上（長多）；近 20 日上漲 13.6%；受壓主題：關稅與貿易戰（-0.21） |
 | 2308.TW | 台達電 | 1,200.00 | -2.83% | +13.74% | 49 | -0.08 | +0.07 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；近 20 日上漲 13.7%；個股新聞偏正面（+0.31） |
 | 2412.TW | 中華電 | 161.00 | +0.94% | -1.53% | 50 | -0.08 | -0.03 | **持有觀望** | 低 | 位於 200 日均線之上（長多） |
-| 0050.TW | 元大台灣50 | 96.40 | -2.82% | +4.22% | 48 | -0.07 | -0.03 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.21）；受壓主題：兩岸與地緣政治（-0.09） |
-| 2317.TW | 鴻海 | 223.00 | -2.19% | -0.67% | 47 | -0.13 | -0.18 | **減碼** | 低 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.41） |
-| 2881.TW | 富邦金 | 130.50 | -4.04% | -11.82% | 36 | +0.10 | -0.20 | **減碼** | 高 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之上（長多）；近 20 日下跌 11.8% |
-| 2382.TW | 廣達 | 270.00 | -2.88% | -7.06% | 42 | -0.16 | -0.29 | **減碼** | 高 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.33） |
+| 0050.TW | 元大台灣50 | 96.40 | -2.82% | +4.22% | 48 | -0.08 | -0.03 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.21）；受壓主題：兩岸與地緣政治（-0.09） |
+| 2317.TW | 鴻海 | 223.00 | -2.19% | -0.67% | 47 | -0.14 | -0.19 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.42） |
+| 2881.TW | 富邦金 | 130.50 | -4.04% | -11.82% | 36 | +0.07 | -0.23 | **減碼** | 高 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之上（長多）；近 20 日下跌 11.8% |
+| 2382.TW | 廣達 | 270.00 | -2.88% | -7.06% | 42 | -0.17 | -0.28 | **減碼** | 高 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.33） |
 
 ### 盤整預估
 
@@ -38,40 +38,40 @@
 
 | 主題 | 訊號 | 熱度 | 相關個股 |
 |---|---:|---:|---|
-| 關稅與貿易戰 | -0.41 | 100% | 鴻海、廣達、台積電、台達電、聯發科 |
-| 金融與壽險 | +0.23 | 100% | 富邦金、元大台灣50 |
-| 半導體景氣 | +0.10 | 100% | 台積電、聯發科、元大台灣50、台達電 |
+| 關稅與貿易戰 | -0.42 | 100% | 鴻海、廣達、台積電、台達電、聯發科 |
+| 金融與壽險 | +0.16 | 100% | 富邦金、元大台灣50 |
 | 兩岸與地緣政治 | -0.09 | 100% | 台積電、元大台灣50、鴻海、聯發科、廣達 |
-| 利率與央行政策 | -0.08 | 100% | 元大台灣50、台積電、富邦金(反向)、中華電 |
+| 半導體景氣 | +0.09 | 100% | 台積電、聯發科、元大台灣50、台達電 |
 | 電動車 | +0.07 | 100% | 台達電、鴻海 |
+| 利率與央行政策 | -0.07 | 100% | 元大台灣50、台積電、富邦金(反向)、中華電 |
 | iPhone 與消費電子 | -0.06 | 100% | 鴻海、台積電、聯發科 |
-| AI 伺服器與算力 | -0.00 | 100% | 廣達、台積電、鴻海、台達電、元大台灣50 |
+| AI 伺服器與算力 | -0.01 | 100% | 廣達、台積電、鴻海、台達電、元大台灣50 |
 
 ### 國家重點新聞
 
+- 🔴 [台灣面對算力管制與新地緣經濟的策略- 日報 - 工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NElqVDRVVEpFZ3o5VHMxSUZ5d2pCQXVLczhiQ3k0OERXenpEX25JR1BBNUkzVFViQlNZd1JXTTYtX2pKZ3U1ODBkR3E1N0dsMFJPZXJjZkFzZGIyNy1V?oc=5)
+- ⚪ [經濟日報社論／美股邁入23小時交易 台灣的挑戰 - UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xUTN3OE14eHR5aFgwYnFvUW1SZFIybmR3a1VvZ1RyLXY3X0RkYV82eFpDcEdCVDdVd0Y5eVBEUnBQemJ2RHV2U1hBTzVGR3M3VDYtd2Fn0gFWQVVfeXFMT0UzcmNpaTQ0UXN3dUpmekZqRnBZNzg2dWVaem02WWFHOTluWFB2LUNfOG1tWlNLUWp5Q2ZBN25sdG1wdktPQ05LSXhfNG9QVXY5S0s2ZlE?oc=5)
 - 🔴 [印度央行升息2碼基準利率達6% 房市平價住宅首當其衝 - Yahoo股市](https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUUEwMDVWdHFHVnhlZlZzYTdyRXhReFhtalpjTWhxWElfM3JSSExMWGdJUHF5eU1DZ1czRUpWeTFtWmJtNGhhMG42NlZrQ1lHMUNHOVBvYjJadmo0VjFuanBqZGdqQThiNjExb3R1TmExdl9QYnZrUXNFenplRFBBaHBJNDZRZWlDdlZnSG0xa2ZDZk13NnBaOVdFbFBLNVRPaldoZFQ3dzE3cFlJRmZEZ0ZSbDVPTzhUdkFzZkc4aDNDd21COGMtYTN3cmdnWmZuUFFxeTN3TmYydDhrSEFOcUhkeUp1ME9JVld2NHVWNldmMk0wOGpaaS15UUhScDdMU0VIMno1OW1adFV5ZjRacWtzNHR3aEcwOGFkUzc1OHJEbERjaC1KOVh0ckxvNTlxU3lNSThqQ1JIaVg2eVFzdFN0TE1NYnVqaTRSUzhITW41UnV5eURNUVNMcEh1TVJ0OE5ZVzBvRQ?oc=5)
 - ⚪ [「晶片美元」超越中東石油收益 台灣與南韓順差突破百億美元 - 商傳媒](https://news.google.com/rss/articles/CBMipwNBVV95cUxPTFk1RjQ5VGM5eEtjRndRYkgyemVURUQzQ3l4VlpMSC1SUlZHRjE4dUpLQ3pTTW9CMHpCZEdISXFVX2RLMVJzM0dLVEZsZDFxalNnS190R05ZWXB1MGY5bnlTUWFYWlFxemwyVWo3bFkzdVZvM2hKTHVndEtSUVdrZm81ekFGWS13d21IVXFaZ2xyTDdFc1BsaHVUd3ZIRk1RM19KVE5EdUc5OGIxMXdlYXZBNUUwdVFfWHBKZDFybDBUd1BiUTFwSmxTRlkxM05OVy1lYTFmZzBZTDZpYzAtZHl4YVVFamtIWXM0eUtNWlp5SzUybm4tTXFGOU5RcnhrUnBQdWF0Z3B6ZjRRYnMyX3dmdXZHaFhWQ0pKX0ZOZHpBbURKRE1iWm1oTUEzZWpvY1JrdUZuV0RNZFBxVTAyLWdWNlF4YUF3QzUxQ29jQ3lEWFpnV1pWY2dyLTN6NkU4Y0xsZVFBd1F5T1ZNZGRjeW42S2JRM3dHa3BDWkxDNWoxT2thVEh2TzI4emtnTFBtOFVWaEtjVm9LVkdCY0lvNWpuZUhrTGM?oc=5)
 - ⚪ [美光與桃園工會調解再破局- 台灣經濟- 新聞 - 華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYVWYxWGFSbkw1ZHNDMkhIRDJIS05uTHFGakhwRlo4TFdJNU9iQjRybTNGRWlVWHJWMDJzNHg2RHhTTXF0d2gtSkhtRW1TX0lNT3dGUndlbk5OcWRPZWUxN25FODJvQQ?oc=5)
 - ⚪ [台股 ETF 科技類型表現帶勁 台新臺灣 IC 設計單周漲逾12% - 經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wTV9GUEJ6anRiM3Njend6ajJnMTBUeEZGRDN4d3lIeWxwWWRQdUs0bHBFbnZyRG9uaDJLMjg3bmpJR3pjcGNGVjA3dU0yaVU0RmFzVmxiOF9od9IBX0FVX3lxTE0yY3AxV0ZXdXd2anZ3MzcxNWJzZWhTeUk0Sjlha00tQWMxTUR4Nm9ocVZFWktqYUFLRmRKSVk0UF93d3VkblhYa3dMWVFmRGVlZWtLSnBHMXZwUmVZZVl3?oc=5)
 - ⚪ [GDP飆13.28%創48年新高、鴻海營收破10兆！卻藏「消費跌破四成、外資持股創20年新低」隱憂 揭密台灣產業經濟雙面鏡 - 台灣新聞雲](https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2Tk1xMG1lMzduMjNTem1sQWdEZUx6ZEctc05WM1dVYzY5TGcxN0xUczk5X2VNMGVoUXZEbnFsaTJCMUhPVi1z?oc=5)
 - 🟢 [韓國出口創高卻備戰證安基金 外資倒貨引爆金融矛盾 - Yahoo股市](https://news.google.com/rss/articles/CBMi8AJBVV95cUxOaU9zSmtMbmFDX1pYOXZZMEJZMnBzTE5lNEVFZ0R6NG5laV9pU2hRMHJ0TnAydXVQSXlUbUs3RU4tSzBJV2psUURCUUMyVUNBbDgxUnRTREJqbkpzN3ptc3pYaV9PT0VhaTRpV0Z4WXVBMnhSblh2SERRNVhESUZlVEVRSkViY3c3eEtaNTZrZnlvSEs5RllXWE5iN0dHdnN1UWlLN2ZCXzYybktQMkxPNVJYU1Qyd1RLRDBaWmVVajdDb1plSFpsT2FvTE41MEJNQWt3S0lwU1JEZ1cyc3UwSXVBWWZiclU0d1hPZEJqRXJpNVVuQkg2bW56dlYwTzR0SGRsa0ZFNHdaT2o2VW5JWm5nWTZXQWltQUIzQWI4UVd5b2t4LWdFM1R5ZTFDaUtQbVk1Y1phMWI5WXJabmxhdkUxUjZSb0xKVF9MS2JMXzV0QWJpWmlkNVpRY0FiWUlzaDkwTERfTG5WSkQ2STc0ZQ?oc=5)
-- ⚪ [人均GDP破4.6萬美元超車日韓、台幣卻成最弱亞幣！揭密台灣「經濟亮眼、體感貧窮」的K型結構雙面鏡 - 台灣新聞雲](https://news.google.com/rss/articles/CBMiR0FVX3lxTE14dkZObkZySFZXamZEbHJHcmR0c05wdWhDel9DbHYyQ2l3X3pHQ3lrckdmazJEVHBESF9tZ04zbU5QY1hQMHZR?oc=5)
-- ⚪ [中經院董事長曹添旺 獲頒台灣經濟學會傑出貢獻獎 - 中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE42YkllZnBQY280UFMtRUFfUkNOejliaVkwazRyOWxfSWQ3a2VSUE1CcmZQWGh1UVZPSDZwanBnUlhYYlJWTXpNVHlKZXdlSzkxRFpzUjN3ekVZdXMxOGlNMXF4UUxqdWc1WjZlZlJn?oc=5)
 
 ## 美國股市
 
 - **大盤**：S&P 500 7,297.07（今日 -1.47%，20 日 -0.77%）
 - **股價時間**：12/05 05:00 台北時間，當地 12/04 16:00（休市（週末），報價約延遲 15～20 分鐘）
-- **市場看法**：中性偏空：控制持股、設好停損（市場分數 -0.22，新聞情緒 -0.04）
+- **市場看法**：中性偏空：控制持股、設好停損（市場分數 -0.21，新聞情緒 -0.03）
 
 | 代號 | 名稱 | 價格 | 今日 | 20日 | RSI | 主題 | 分數 | 建議 | 信心 | 主要理由 |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|---|
 | TSLA | Tesla | 410.65 | -3.32% | +19.48% | 57 | -0.10 | +0.23 | **買進** | 中 | 股價站上 20/50 日均線，多頭排列；位於 200 日均線之上（長多）；近 20 日上漲 19.5% |
-| AAPL | Apple | 345.87 | -0.28% | +0.57% | 47 | -0.20 | -0.05 | **持有觀望** | 低 | 位於 200 日均線之上（長多）；受壓主題：關稅與貿易戰（-0.41）；受壓主題：科技巨頭監管（-0.14） |
-| META | Meta | 625.70 | -0.29% | +3.41% | 49 | -0.14 | -0.09 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：科技巨頭監管（-0.24） |
+| AAPL | Apple | 345.87 | -0.28% | +0.57% | 47 | -0.20 | -0.05 | **持有觀望** | 低 | 位於 200 日均線之上（長多）；受壓主題：關稅與貿易戰（-0.42）；受壓主題：科技巨頭監管（-0.15） |
+| META | Meta | 625.70 | -0.29% | +3.41% | 49 | -0.14 | -0.11 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：科技巨頭監管（-0.24） |
 | GOOGL | Alphabet | 285.39 | -2.17% | +1.00% | 46 | -0.14 | -0.12 | **持有觀望** | 低 | 位於 200 日均線之下（長空）；受壓主題：科技巨頭監管（-0.24） |
 | AMZN | Amazon | 254.52 | -1.65% | -2.19% | 48 | -0.18 | -0.17 | **減碼** | 低 | 位於 200 日均線之上（長多）；MACD 死亡交叉；受壓主題：關稅與貿易戰（-0.21） |
-| SPY | S&P 500 ETF | 728.08 | -1.50% | -0.67% | 45 | -0.09 | -0.21 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.17） |
+| SPY | S&P 500 ETF | 728.08 | -1.50% | -0.67% | 45 | -0.09 | -0.21 | **減碼** | 低 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；受壓主題：關稅與貿易戰（-0.17） |
 | MSFT | Microsoft | 450.00 | -3.66% | -15.87% | 27 | -0.09 | -0.23 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之上（長多）；跌破布林下軌，短線超跌 |
 | NVDA | NVIDIA | 138.81 | -7.81% | -23.44% | 35 | -0.05 | -0.28 | **減碼** | 中 | 股價跌破 20/50 日均線，空頭排列；位於 200 日均線之下（長空）；近 20 日下跌 23.4% |
 
@@ -92,30 +92,30 @@
 
 | 主題 | 訊號 | 熱度 | 相關個股 |
 |---|---:|---:|---|
-| 關稅與貿易戰 | -0.41 | 100% | Apple、Tesla、Amazon、NVIDIA、S&P 500 ETF |
+| 關稅與貿易戰 | -0.42 | 100% | Apple、Tesla、Amazon、NVIDIA、S&P 500 ETF |
 | 科技巨頭監管 | -0.24 | 100% | Alphabet、Meta、Apple、Amazon、Microsoft |
-| 金融與壽險 | +0.23 | 100% | S&P 500 ETF |
-| 半導體景氣 | +0.10 | 100% | NVIDIA、S&P 500 ETF |
+| 金融與壽險 | +0.16 | 100% | S&P 500 ETF |
 | 兩岸與地緣政治 | -0.09 | 100% | Apple、NVIDIA |
-| 利率與央行政策 | -0.08 | 100% | Tesla、S&P 500 ETF、NVIDIA、Amazon、Meta |
+| 半導體景氣 | +0.09 | 100% | NVIDIA、S&P 500 ETF |
 | 電動車 | +0.07 | 100% | Tesla |
+| 利率與央行政策 | -0.07 | 100% | Tesla、S&P 500 ETF、NVIDIA、Amazon、Meta |
 | iPhone 與消費電子 | -0.06 | 100% | Apple |
-| AI 伺服器與算力 | -0.00 | 100% | NVIDIA、Microsoft、Alphabet、Amazon、Meta |
+| AI 伺服器與算力 | -0.01 | 100% | NVIDIA、Microsoft、Alphabet、Amazon、Meta |
 
 ### 國家重點新聞
 
-- ⚪ [Federal Reserve 'Two trophies!' [★Photo] - 스타뉴스](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBdm40NE5tZGJyZUxzVnFRY3JGNGN0b291QlZ2MjRlcnRidURmX0xLbG1iSFNDeGRSUWI5S3B4Qi14LVozdkE2N1l0NUZqQU1XVWRjcEpLaHNSX1AxX3NtSkpMcTZEaVR3c0xnVlc2a2doVU1vZV9QTw?oc=5)
 - 🔴 [Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. - Nasdaq](https://news.google.com/rss/articles/CBMivgFBVV95cUxPanY1U0JRWE1DLXo0blF5T2FlbU1jSmZMM0h3RHE3R1ZaeVBORWZUOGZuNm4zc0VvbmpqQmhRdnlhTk9STEVubWpqWDc4WWVUNlpoVmRSVWNOd0dlMF82ZWRSYzdwMWJraDdUUHpnclVVenFUY3g5bGZDczk5c3BIQkR4bElraTBFUThhU3VzVkVlUE4xY1NYcDFFT2Rmd1NEeHV2X29kcFduaE9XNlRwOWtKS3JpWTdhN3F6WFdB?oc=5)
-- ⚪ [Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up - WSJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZEYyUFlXbXY1ZXlsSWljVl8takJqWEIyWHRpTEhnZnM1WmxPWHB1WjN2WFEwRTZKX1RYS281aTFQeHpkQWFSaFgtZFY0SFcyNk4yRWd1WThOMm9vekhhQURxMzJtMlV2U0xnUTlSYVc2c2pCUGZmbXJfOXFoOTJTUnJodkl1NjhwMnR6eUJ3bllnX3lSbXhRT0R3LWlOdzBMN3MzV0tR?oc=5)
+- 🟢 [U.S. Stocks Rise on Continued AI Strength - WSJ](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXZIS3BYYkNMOENvVkJxTEJhdU9UckptVUxXdU1vdHBQOVFYTjk0Vk9mMXRGMXFpR3NfMVZxZlU4MDRaMGt5Tk5EbEpDRzJhcE9KYV9yNXp3VlI0UUV3MjdQYUNRYUIyallmQ1c0bjZuR0NnY2VILXd3ZDJxVTlLWFBMMjdDeFU2ckJKSQ?oc=5)
 - 🟢 [Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says - WSJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQlBSZFJfdkI3eE5XejFycHZmcUxWT2tmUmpJb0Yxc3ZhaEtRcnllc085ZTRvTkh4UnRnc3dDd0xmaFZtd3dXV09pN3BFWV9pYWZjT1F0a1dESkNxYXpYbGJPUnRWNU1UazRaek1wb3k2dFN1WGNXMzRvN29hWWdiVWRaVWpJUGE4bTU3cmRRUE91UTdwSE9lME5DX1RUYVItMTR1OEVydHNoMlFQWGxtZ1ByUjhNNHZNdEdvd1Fxbw?oc=5)
-- 🔴 [The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - TelegraphHerald.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYndaenY0VGd4bXpMRzRrX0pVaFRZQTVkWEE3emxDb0hqWUoxMHJRdktkRnpGQ2t4WU9aeklTb3ZIWEJVZ0sxRVQ4Y1c4M2UxT3BYMTRzNVN3emRmNkoxOUNTQ0JWT1JKd1NSaFVxaENSWHM4RjRRU1dRUTFVN3pGOWpOS0lKUjc4NFRwQWFVYlBpMzQ2RlhBd05UTG1acm9mWWtV?oc=5)
 - 🔴 [The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Eagle-Tribune](https://news.google.com/rss/articles/CBMilwJBVV95cUxOOGdIQ2VraklqYkxPSUpLOUNDbVZ4bzVpU2xCN0IwSFhPcVc5OVFrZ19mUnkzZ1NzVjM3VG1IZmNMa1k0cWpXZ2hkRDF6OTVnUzQ3eGZxSXJNZWpjS2cxbUN2RjMzajNHYXRTaXdnZVYyTEt4YlhtTVdHcHY0RWQ5YVBKVmVBWEh4dDFQY1RxN1h0eWxPMk1md25OS3FwdnFJWm9mZ0htMzhaTDlIMzZWUUlNWk93WkJneXlGbldIY0JqN1V3LUQ3Q0Ffd3NNVG56Mks4Tnp2R1Jueld5VkJyZ0JmcnVoekw2Unh3amtJRTEtTnVacWhTYWFwX3dOcjhHRE13M0dVVTdCcG9idzFYaUtMZGYwaVE?oc=5)
 - ⚪ [Trump and Semiconductors, Medicaid Cuts in Boston, Wall Street's New Trading Hours - NPR](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdm9UY3BrRlh0Y3RyeldMc3h3RlFoTzJaY3JaenE0ZFQyeExUOUFPWHU0bDRqTF9wVXk2WjlnbG9mdTQ3RnBqSm9HemdQcU54SDFSZWFTSTYtc0JDWjF6QWhqT05saGx5QTNQQVBXLWVRUmxhajA4ejBVNmZPUk50OU9SdG9kcWhLMGc4UlhUNVJ4UnFmRGg1a1hFYkxJa0NOMHBEZ3hwX0FnczR3SkJmdG0wcEZwV1FOVDBDLVhFaWJ1Zw?oc=5)
 - 🔴 [economists expect another Federal Reserve rate hike - Startup Fortune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZkRrT1BFd0tTdkRiVS1GQkdVVmNoN0tSZVc2Smd0MEZ3QjNucEN5YXo1UEw0aUFXWUdRbEcwZ1FGZFRFMm56Z182dGVELTgzNTROZjhKOHRabm1pSTljWnhxanZRb2RDUjZBM2JoNXgtakdpVUhRLWtpZWlGV2tpVHR4VHdueGdWREI4?oc=5)
+- ⚪ [Warren Buffett and the origin of TKer Stock Market Truth No. 1 🤔 - TKer by Sam Ro](https://news.google.com/rss/articles/CBMieEFVX3lxTE42eUR1MkZxU2N0d2l0OXZmZXRGVVpEUUdYeU5rZjczeXBwSUVoVFY1Vlc0dzFBV0F6ajhpb3k1cnNvSW5CS09ZQUF5NE5RbTNJNFMxT2M2dUtYVE81UEJRYjJBbkJrblVuU3NDSzMyMUQ3eWRMZXBSOA?oc=5)
+- ⚪ [The Toll of Caring for Both Your Parents and Children - WSJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRl9OSDUtOERBM1hqNllfNWlReEpJVGpMTG9mQ0J4V0h5NFlxSTVnZnVybzhidEpyMTh2dkpmcDdaZnFZcHM1SFRjYjdkcWdqQWR0NmktYVdYek9oMWN5V3k0OFE1YjJJbVAzbENHVjJ5cE5uZENXZ2lEZU9fSzNxcDQtUTVrQnE3M2xBTUxoRG1rMGhRTzFaTTJGSC10bWM?oc=5)
 
 ## 國泰世華牌告匯率（台幣）
 
-資料時間：2026年12月06日 02:57:58
+資料時間：2026年12月06日 03:55:41
 
 | 幣別 | 即期買進 | 即期賣出 | 數位優惠買進 | 數位優惠賣出 | 現鈔買進 | 現鈔賣出 | 較上次 |
 |---|---:|---:|---:|---:|---:|---:|---:|
